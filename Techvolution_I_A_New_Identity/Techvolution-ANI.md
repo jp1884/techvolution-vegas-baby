@@ -1743,7 +1743,7 @@ You might not even like your job. Even if you do, you work for the paycheck that
 
 That's fair enough. Your ancestors wanted the same thing, and felt the same fear. All of them, from your grandparents back to the first people who chipped a stone into a tool. Wanting resources isn't cowardly or selfish. It's what the Game of Life is all about.
 
-As we already know, the coach decides who stays in the game. But we've two kinds of selection, natural and artificial, each with its own standards. Does that mean there are two coaches?
+As we already know, the coach decides who stays in the game. But we've met two kinds of selection, natural and artificial, each with its own standards. Does that mean there are two coaches?
 
 Most definitely. The natural coach, true to its name, is unbiased, certain, and eternal, while the artificial coach is elusive, fickle, and hard to locate.
 
@@ -1755,7 +1755,7 @@ Individual selection isn't the only force. Kin selection favors helping relative
 
 We've seen this throughout the book. A dark peppered moth on a sooty tree trunk survived the birds; the pale moth beside it didn't. I went to speech therapy, or I didn't. My insureds ran a red light, or were hit by someone who did. In Milgram's experiment, each teacher sat alone at the switch, and any one of them could have found the learner a pencil.
 
-Because individuals are selection's most common target, the systems that empower them tend to win. A flock of starlings is hard for a falcon to target, yet the birds have no leader; each bird keeps the flock moving by only watching its nearest neighbors. A forest has no manager; each tree, squirrel, and mushroom works its own patch, and each stranger is better off because each member can read the field and act on its own.
+Because individuals are selection's most common target, the systems that empower them tend to win. A flock of starlings is hard for a falcon to target, yet the birds have no leader; each bird keeps the flock moving by only watching its nearest neighbors. A forest has no manager; each tree, squirrel, and mushroom works its own patch, and the forest grows from all of them. Even a group of strangers is better off when each member can read the field and act on its own.
 
 Same goes for us.
 
@@ -1773,7 +1773,7 @@ However complex a lifeform gets, it falls apart without a steady resupply of cla
 
 Natural selection favors those whose makeup lets them gather what they need to survive and reproduce. A polar bear's fur and fat fit the Arctic. A camel shouldn't be walking in the Amazon. A lifeform that can't meet its number is a poor match for its ecosystem. The more easily a player meets it, the more energy is left for offspring, and the better its score.
 
-Natural selection is cold, hard mathematics that creates bountiful life. The natural coach is a counter. We need roughly 2,000 calories a day and a long list of nutrients. Fall short on iron, and you get anemia. Miss out on vitamin C, and you get scurvy. Natural selection shaped your recipe, and requires you keep it correct. If a lifeform misses too many pieces, it falls behind, and others take its place.
+Natural selection is cold, hard mathematics that creates bountiful life. The natural coach is a counter. We need roughly 2,000 calories a day and a long list of nutrients. Fall short on iron, and you get anemia. Miss out on vitamin C, and you get scurvy. Natural selection shaped your recipe, and requires that you keep it correct. If a lifeform misses too many pieces, it falls behind, and others take its place.
 
 So, that's the natural coach. It's an ongoing calculation. A test with no teacher. You meet your natural coach every time you have a health problem, feel hunger, lose your bearings, or get into a car crash. You meet the natural coach all day every day. You get to know it by getting to know your needs and what your environment can supply.
 
@@ -1795,7 +1795,7 @@ In this environment, Andropov admitted to the Party leadership, "We don't know t
 
 In 1985, Andropov's protégé Mikhail Gorbachev took charge as more and more people began asking aloud: Where was their utopia? What had they been building all these decades of sacrifice? The new leader launched glasnost, opening up information, and perestroika, sweeping reforms that loosened central planning and let farm and factory managers make more of their own choices.
 
-It wasn't enough. Like astronomers who clung to an Earth-centered universe, the regime couldn't question its core assumption: that ideologically correct plans and people would outperform greed-prone individual initiative. Its leaders couldn't see that because individuals are the ones selected, individuals should, more often than not, be the ones selecting as the West did through free markets and democracy. Those systems aren't perfect, as we've seen, but they work better because they moderate between genotype and phenotype, mass production and diversity.
+It wasn't enough. Like astronomers who clung to an Earth-centered universe, the regime couldn't question its core assumption: that ideologically correct plans and people would outperform greed-prone individual initiative. Its leaders couldn't see that because individuals are the ones selected, individuals should, more often than not, be the ones selecting, as the West did through free markets and democracy. Those systems aren't perfect, as we've seen, but they work better because they moderate between genotype and phenotype, mass production and diversity.
 
 Here we can watch artificial selection in action. Soviet citizens began playing two games: the official one, and the real one the natural coach was scoring.
 
@@ -1819,91 +1819,83 @@ That comparison is your job, because you are the principal object of selection. 
 
 A new identity is a belief: a filter that helps the mind see the difference between natural and artificial selection, and recognize that the second should match the first as closely as possible. The trick is to see through the stories of our beliefs and notice when the results on the board say something is wrong.
 
-So, how do you meet the artificial coach? You are the coach. Or better said, you coach yourself, whether you realize it or not. The Game of Life is not the Game of You, but it is played by you. You have your own gameboard, your own sandclock, your own custom clay. Add your choices and beliefs, and together they make up every selection you make as you play against the sandclock, in the time and place only you live in.
+So, how do you meet the artificial coach? You are the coach. Or better said, you coach yourself, whether you realize it or not. The Game of Life is not the Game of You, but it is played by you. You have your own gameboard, your own sandclock, your own custom clay. Add your choices and beliefs together they make up every selection you make as you play against the sandclock, in the time and place only you live in.
 
-If you insist your playbook is right regardless of the results on the gameboard, you're coaching badly. If you judge human name-tags by the standards of natural selection, you're coaching well.
+If you insist your playbook is right regardless of the results on the gameboard, you're coaching yourself badly. If you judge human name-tags by the standards of natural selection, you're coaching well.
 
 Remember, life grows in nearly random directions. Natural selection doesn't pick winners; it selects out the paths that aren't working. Your job is the same: notice what isn't working, and drop it. Your belief system must allow for it, and your identity should embrace it.
 
-Our new identity is being a self-aware selector inside a technological ecosystem: someone who knows everyone must meet a number, understands others by it, and works with them to meet it more efficiently, freeing energy for the rest of life. The artificial coach often picks allies by history and name-tags. The natural coach rewards a different alliance: boardmates who share a supply chain. It's the identity techvolution offers, and the self-understanding Maria never had.
+Our new identity is being a self-aware selector inside a technological ecosystem: someone who knows everyone must meet a number, understands others by it, and works with them to meet it more efficiently, freeing energy for the rest of life. The artificial coach often picks allies by historical narratives or authoritative name-tags. The natural coach rewards a different alliance: individuals who share a supply chain and therefore are boardmates to their mutual survival. It's the identity techvolution offers, and the self-understanding Maria never had.
 
 You've already met a team of coaches. Remember Maria's customers. No law shut down her DVD stores, and no one voted on it. Millions of ordinary people, one evening at a time, chose to stay home and press play instead of driving to the store. Each choice was small. Together, they selected the DVD out of the game and selected streaming in. That is what good coaching looks like: not a speech, not a belief, just a choice of tool, repeated until the board changes.
 
-<!-- here -->
+And the energy they saved didn't vanish. It fueled an untapped niche: an explosion of video on demand, from classic movies to instructional videos on how to install a toilet, and soon, video calls with grandma from across the world.
 
-Many of today's problems share a disguise. Rising rents, longer commutes, jobs that don't match the people looking for them, managers chasing the bell instead of the work: each is a gap between our name-tags and our numbers. It's the same kind of gap that emptied Soviet shelves, if far less severe. The natural coach counts numbers. Our societies still hand out name-tags.
+Maria, like all of us, was confused by how quickly technology comes and goes. We're like fishermen unsure whether the fish will return, or whether our old nets will work next time. And that's where we are: at a riverbank with nets made for a different river, on a beach before an ocean with no boat, at a field we don't yet know how to till into a farm.
 
-And like the generals of the First World War, we answer with waves of more inputs: more fuel, more hours, more debt. Meanwhile, left and right each guard one half of life's recipe, mass production or diversity, and as the postwar bounty thins, each demands the other side make the sacrifice.
+Many of today's problems share a disguise. Rising rents, longer commutes, endless job hunts, managers ringing the bell instead of solving the problem: each is a gap between our name-tags and our numbers. It's the same kind of gap that emptied Soviet shelves, if far less severe. The natural coach counts numbers. Our societies too often chase name-tags instead.
 
-Combined arms won by putting better tools in frontline hands. Our ecosystem works the same way. So judge every promise, from any side, by the tool it puts in your hands. And don't wait for the other side to change first. No one can keep an old name-tag and expect the rest of the board to fix itself.
+And like the generals of the First World War or the Soviet planners, when we face a problem, we respond with waves of more inputs: more fuel, more labor hours, more debt.
 
-So will AI take your job?
+The decades after the Second World War are often called the Long Peace. Despite the Cold War's nuclear threat and bloody proxy wars, no two great powers fought each other directly, thanks in part to nuclear deterrence and growing trade. Those years were also history's greatest building boom. We built so many roads, factories, hospitals, and data centers that technomass now outweighs all living things on Earth.
 
- - holding tech back killed a superpower....
+Two inputs primarily powered that boom: hydrocarbon energy and a growing supply of labor hours. The cheaper both became, the more we could build. Growth became the measure of success, and the Soviets learned too late that growth on paper isn't goods on shelves.
 
-It will take many name-tags. But it can't take your real job, because your real job was never a name-tag. It's the job every ancestor had from the dinosaurs to the stage-coach driver: find resources, and adopt whatever tools, new or old, keep you ahead of the natural coach. Social ranks, manager labels, belief systems and AI, are just tools for that.
+But growth can't last forever. In nature, when a population fills its environment, it begins to speciate, customizing its bits to better fit each local niche's available nutrients and energy. That step is one we haven't yet learned to embrace.
 
-So the better question is: will I latch onto a artificial label of programmer, mathematcian, paper supply regional manager, or learn where to AI to do my real job?
+The postwar culture of more cars, bigger houses, and longer commutes was built for cheap fuel and a growing workforce. But the number needed to keep up the modern consumer's life, in energy, materials, and upkeep, is more than the environment can renewably and reliably supply. You may already feel it in rising car payments, mortgages, and insurance costs.
 
-Ask the coach. That means you, and the people your work serves. Not the boss with the title, but the customer who calls you for help.
+Instead of acting as boardmates, finding new tools to harvest the untapped energy and resources within everyone's reach, we're offered an apparent choice between left and right. Each insists that one half of life's recipe, mass production or diversity, is the path to prosperity. And as the postwar bounty thins, each demands that the other side make the sacrifice. I'll leave it to the reader to notice examples of the extremes, in their own lives.
 
-Don't wait for a pundit's prediction. You don't need a prediction any more than you need a promise from a doctor, mechanic, or claims adjuster. You need the number.
+Imagine the dinosaurs had seen the asteroid coming years in advance. They couldn't have done anything about it. Even setting awareness aside, the natural coach only rewards what works now. Any dinosaur that changed its number to prepare for a future world would have been outcompeted by those that didn't, long before the asteroid arrived. Investing in the future means spending energy today, and only a self-aware coach can choose to do that.
 
-Once you see that the Game of Life applies to us, finding that number is possible. It means assessing the ecosystem, noticing untapped energy, and capturing it as your niche.
+Well, let's ask it this way. Who are you working for? Who has the authority?
 
-This of this, before re-introducing wolves into Yellowtone, biologists did much prep work. They calculated how many wolves the park could carry based on prey biomass. They modeled how quickly packs would grow. As the wolves bred successfully and formed a self-sustaining population. The ecosystem effects were elk behavior and numbers changed, which is widely linked recovery of some willow and aspen stands.
+The gameboard. Here, natural selection is our coach and educator. We study its causes and effects, its energy flows and roles. We observe, experiment, clarify, and repeat to get ever more accurate answers. We look for ecosystems that mass-produce many different kinds of pencils, each finding new ways to harvest untapped energy. Job security comes from the boardmates we work with, knowingly or not, to keep the game going.
 
-Biologits did all this work for 100 wolves.
+The story. Here, authority lives in narratives, ideologies, and name-tags. People learn to test one another by them. When problems arise, villains are blamed and the ideology is defended. Job security comes from deferring to the storytellers. Where the gameboard is governed by natural laws, this world is The Lion King: reality becomes a narrative full of heroes and villains, depending on who's telling it.
 
-We have millions of people guessing if their ecosystem has space to reliably and sustainably provide food, shelter, and other needs.
+Humans will always have elements of both. The decision is not an easy one, because the story is mentally comforting, while the gameboard is always challenging.
 
-As least your ancestors could reasonably predict seasonal rains, bird migrations, fruit trees. Today, we do not have that in our technological ecosystem.
+If you want my answer: holding technology back helped bring down a superpower, so that is never a good answer. Yet today, we often meet new tools with hopes, dreams, and ideological anger, trying to protect the wealth we have instead of seeding a new ecosystem for the Internet Age.
 
-So will AI take your job?
+AI, and every technology after it, will always take some of our name-tags. But your real job was never a name-tag. It's the job every ancestor had, from the first mammals to the stagecoach driver: find resources, and adopt whatever tools, new or old, keep you ahead of the natural coach. Social ranks, job titles, belief systems, and AI are all just tools for that.
 
-I don't know. That is a question for natural selection. Squirrel and oak have no communication. Because an oak tree must fuel its planters to survive. If you don't assign/discover your required number, it's not someone else job to do it for you.  If they do, they'll use myth of ideology (as of now) and short-change or over-give.
+So the better question is: will I latch onto an artificial label, like programmer, mathematician, or paper supply regional manager, or learn where to use AI to do my real job?
+
+Ask the coach. That means you, and the people your work serves. Not the boss with the title, but the customer on the board who calls needing help.
+
+Don't wait for a pundit's prediction. You don't need a prediction any more than you need a promise from a doctor, mechanic, or claims adjuster. You need the correct number of medications, car parts, or forms.
+
+Once you see that the Game of Life applies to us, finding that number throughout our ecosystem is possible. It means assessing the environment and its carrying capacity, noticing untapped energy, and capturing it as your next job.
+
+Think of this. Before reintroducing wolves to Yellowstone, biologists did years of preparation. They estimated how many wolves the park could carry, based on the biomass of elk and other prey available. They modeled how quickly packs would grow. When 31 wolves were released in the mid-1990s, they bred successfully and formed a self-sustaining population. Elk numbers and behavior changed, and some studies link that to the recovery of willow and aspen stands, though how much is still debated.
+
+Biologists did all this work for about a hundred wolves.
+
+Meanwhile, millions of people are left guessing whether their ecosystem has room to reliably and sustainably provide their food, shelter, and other needs.
+
+At least our ancestors could reasonably predict seasonal rains, bird migrations, and ripening fruit trees. Today, we can forecast tomorrow's weather to the hour, but not which jobs our technological ecosystem can carry or needs.
+
+So, back to the question: will AI take your job?
+
+If you want it to, it may. If you don't, it still may. When and where is either a question for natural selection or for yourself. Just remember: the squirrel and the oak never talk. The oak survives because it feeds its planters, and the squirrel survives because it finds the oak. No one hands either one its number. If you don't discover the energy and nutrients you need, it isn't someone else's job to do it for you. Find better boardmates, and you'll find your answer.
 
 Take the tasks your job is made of and try them with AI. Where it does a task faster and cheaper, that task will likely go, the way the drive to the video store went. That can hurt, but it isn't the end of you. It's energy freed up. The label on your job may expire, but the role underneath it, getting food, warmth, transport, or stories to people, doesn't. And where AI can't do the task, you've found the part of your job the board still needs from you. A defended label has a limited lifespan. A role in the energy flow never expires. Our understanding of gravity, the stars, and life itself kept improving because people let old labels go.
 
 Of course, this leaves big questions. How do I learn to assess, drop, and pick up tools regardless of the stories surrounding them, me, and my boardmates, friend or foe? How will I earn a living if I embrace the change that seems to threaten it? And how can society learn to keep mass-producing the diverse tools we need for prosperity?
 
-- as natural selection shows our supply chain is faltering, we have too much extremes. too much mass-production, too much diversity, too much identity by genotype, another phenotype, short-changes workers and customers the over-gives to its subjects. the fundamental problem is neither side can compromise because they think roads, office buildings, cars, insurance plans are bunkers....
+We've answered questions like these before. Each society's religion was once its universal truth, and jobs were often assigned at birth. We learned to live alongside many faiths and to change careers. The philosopher Auguste Comte saw this as a pattern: our understanding moves from stories, to philosophy, to science. Astronomy and biology have made that journey. Politics and economics are next. Book II, Mixed Ideological Politics, and Book III, Bumblebee Economics, take up these questions with the same reason and science.
 
-We've answered questions like these before. Each society's religion was once its universal truth, and jobs were often assigned at birth. We learned to live alongside many faiths and to change careers. Book II, _Mixed Ideological Politics_, and Book III, _Bumblebee Economics_, take up these questions with the same reason and science.
+Think back to the box under the tree: a rulebook, a gameboard, a sandclock, some clay, a scoreboard, and a blank booklet. You know what each piece does now. The rules don't bend. The board keeps changing. The sand keeps falling, and it was always the only real opponent: not the other party, the other job, or the other side. Life keeps reshaping its clay, the scoreboard keeps counting, and your booklet holds what you learn to pass on. But one piece was never in the box, because it was the one opening it. As you now know, the coach was you all along.
 
-Think back to the box under the tree: a rulebook, a gameboard, a sandclock, some clay, a scoreboard, and a blank booklet. You know what each piece does now. The rules don't bend. The board keeps changing. The sand keeps falling, and it was always the only real opponent: not the other party, the other job, or the other side. Life keeps reshaping its clay, the scoreboard keeps counting, and your booklet holds what you learn to pass on. But one piece was never in the box, because it was the one opening it. As you now know, the coach was you all along
-
-Now that you know who the coach is, let's watch the Game of Life play out.
-
-
-
-- If dinos saw the meteor years in advanced, they would have done nothing. and better yet, could have done nothing. nevermind the inherent lack of awareness, because individuals are the principle object of selection, anyone who did change their "numbers" to match the expeced future environment would still be outcompeted by those who didn't. to invest in the future takes pre-modifying modern energy use.
-
-- if you don't assign/discover your unmber, it's not someone else job to do it for you. if they do, they'll use myth of ideology (as of now) and short-change or over-give. Squirrel and oak don't because there is no communication. only actions. to get planted a oak tree must fuel too.
-
-- env. variables set the best numbers to have.
-
-
+Now let's watch the Game of Life play out.
 
 ==========
 
 
-
-
 Wolfram, Craig Reynolds. Just as the gameboard is an emergent property, so is life as it follows these basic tenants...
 Sandbox, its not he Game of You, but it's played entirely by you. Your gameboard, clock, bits, and now your choices, make up the selections you make.
-
-These mistakes evolve. We learn from them. We get wiser as we grow up....
-
-
-
-
-
-A artificial coach knows nature doesn't read name-tags. 
-
-
-
-
 
 - the energy bloom of the industrial age is ending and people are fighting for a spot on what's left. who will be the leader, who gets the the film lead, who gets a spot....
 

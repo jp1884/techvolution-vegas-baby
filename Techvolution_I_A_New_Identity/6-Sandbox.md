@@ -6769,3 +6769,17 @@ Think back to the box under the tree: a rulebook, a gameboard, a sandclock, some
 Now that you know who the coach is, let's watch the Game of Life play out.
 
 ===
+
+The lesson is, the label of consumer is misleading name-tag. Consumers in nature face down lions and outrun wolves. They have horns, are vegetarian, and often self-organize into herds for self-protection. The labelled modern consumer is a end point for the excess of growth. Underneath the label are a producer, plant-eater, scavenger, tester, and decomposer.
+
+===
+
+- As natural selection shows our supply chain is faltering, we have too much extremes. too much mass-production, too much diversity, too much identity by genotype, another phenotype, short-changes workers and customers the over-gives to its subjects. the fundamental problem is neither side can compromise because they think roads, office buildings, cars, insurance plans are bunkers.
+
+- If dinos saw the meteor years in advanced, they would have done nothing. and better yet, could have done nothing. nevermind the inherent lack of awareness, because individuals are the principle object of selection, anyone who did change their "numbers" to match the expeced future environment would still be outcompeted by those who didn't. to invest in the future takes pre-modifying modern energy use.
+
+- if you don't assign/discover your number, it's not someone else job to do it for you. if they do, they'll use myth of ideology (as of now) and short-change or over-give. Squirrel and oak don't because there is no communication. only actions. to get planted a oak tree must fuel too.
+
+- env. variables set the best numbers to have.
+
+- Combined arms won by putting better tools in frontline hands. A good biological or technological ecosystem works the same way. So judge every promise, from any side, by the tool it puts in your hands. And don't wait for the other side to change first. No one can keep an old name-tag and expect the rest of the board to fix itself.
