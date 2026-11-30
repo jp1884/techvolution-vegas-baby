@@ -67,7 +67,9 @@ We don't even have a name for Maria's fate, or yours. She was moving DVDs, but w
 
 And it's bigger than any one person, job, or company. Housing, healthcare, education, and childcare have consumed a growing share of the median paycheck for forty years, through boom and bust, whichever party held power. Young people have been priced out of homes, retirees worry about money, and workers from healthcare to construction are held back from their jobs by mountains of administrative paperwork.
 
-Meanwhile high-speed internet, automation, and AI keep getting better. How can people be concerned for their future while using ever improving technology? Forest dwellers don't worry when there's more leaves to feed the ecosystem. That is Maria's uncertainty, scaled up to all of society.
+Meanwhile high-speed internet, automation, and AI keep getting better. How can people be concerned for their future while using ever improving technology? Forest dwellers don't worry when there's more leaves to feed the ecosystem. Yet our jobs are committed to a certain toolset, so our livelihoodss are under threat when technology changes. How do we adapt to to embrace the evolutionary change that on one side is so helpful, but then also so threatning.
+
+That is Maria's uncertainty, scaled up to all of society.
 
 We've been drowning in proposed answers, every day another ocean of speeches, articles, and posts promising the fix. We've listened, and our frustration has curdled into a growing hatred of our own countrymen. Decades of voting in new leaders and switching parties have not brought enough solutions, not because we tried too little, but because we were aiming at the wrong target.
 

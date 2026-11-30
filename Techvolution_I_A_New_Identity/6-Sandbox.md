@@ -6783,3 +6783,54 @@ The lesson is, the label of consumer is misleading name-tag. Consumers in nature
 - env. variables set the best numbers to have.
 
 - Combined arms won by putting better tools in frontline hands. A good biological or technological ecosystem works the same way. So judge every promise, from any side, by the tool it puts in your hands. And don't wait for the other side to change first. No one can keep an old name-tag and expect the rest of the board to fix itself.
+
+===
+
+
+The decades after the Second World War are often called the Long Peace. Despite the Cold War's nuclear threat and bloody proxy wars, no two great powers fought each other directly, thanks in part to nuclear deterrence and growing trade. Those years were also history's greatest building boom. We built so many roads, factories, hospitals, and data centers that technomass now outweighs all living things on Earth.
+
+Two inputs primarily powered that boom: hydrocarbon energy and a growing supply of labor hours. The cheaper both became, the more we could build. Growth became the measure of success, and the Soviets learned too late that growth on paper isn't goods on shelves.
+
+But growth can't last forever. In nature, when a population fills its environment, it begins to speciate, customizing its bits to better fit each local niche's available nutrients and energy. That step is one we haven't yet learned to embrace.
+
+The postwar culture of more cars, bigger houses, and longer commutes was built for cheap fuel and a growing workforce. But the number needed to keep up the modern consumer's life, in energy, materials, and upkeep, is more than the environment can renewably and reliably supply. You may already feel it in rising car payments, mortgages, and insurance costs.
+
+Instead of acting as boardmates, finding new tools to harvest the untapped energy and resources within everyone's reach, we're offered an apparent choice between left and right. Each insists that one half of life's recipe, mass production or diversity, is the path to prosperity. And as the postwar bounty thins, each demands that the other side make the sacrifice. I'll leave it to the reader to notice examples of the extremes, in their own lives.
+
+Imagine the dinosaurs had seen the asteroid coming years in advance. They couldn't have done anything about it. Even setting awareness aside, the natural coach only rewards what works now. Any dinosaur that changed its number to prepare for a future world would have been outcompeted by those that didn't, long before the asteroid arrived. Investing in the future means spending energy today, and only a self-aware coach can choose to do that.
+
+Well, let's ask it this way. Who are you working for? Who has the authority?
+
+The gameboard. Here, natural selection is our coach and educator. We study its causes and effects, its energy flows and roles. We observe, experiment, clarify, and repeat to get ever more accurate answers. We look for ecosystems that mass-produce many different kinds of pencils, each finding new ways to harvest untapped energy. Job security comes from the boardmates we work with, knowingly or not, to keep the game going.
+
+The story. Here, authority lives in narratives, ideologies, and name-tags. People learn to test one another by them. When problems arise, villains are blamed and the ideology is defended. Job security comes from deferring to the storytellers. Where the gameboard is governed by natural laws, this world is The Lion King: reality becomes a narrative full of heroes and villains, depending on who's telling it.
+
+Humans will always have elements of both. The decision is not an easy one, because the story is mentally comforting, while the gameboard is always challenging.
+
+If you want my answer: holding technology back helped bring down a superpower, so that is never a good answer. Yet today, we often meet new tools with hopes, dreams, and ideological anger, trying to protect the wealth we have instead of seeding a new ecosystem for the Internet Age.
+
+AI, and every technology after it, will always take some of our name-tags. But your real job was never a name-tag. It's the job every ancestor had, from the first mammals to the stagecoach driver: find resources, and adopt whatever tools, new or old, keep you ahead of the natural coach. Social ranks, job titles, belief systems, and AI are all just tools for that.
+
+So the better question is: will I latch onto an artificial label, like programmer, mathematician, or paper supply regional manager, or learn where to use AI to do my real job?
+
+Ask the coach. That means you, and the people your work serves. Not the boss with the title, but the customer on the board who calls needing help.
+
+Don't wait for a pundit's prediction. You don't need a prediction any more than you need a promise from a doctor, mechanic, or claims adjuster. You need the correct number of medications, car parts, or forms.
+
+Once you see that the Game of Life applies to us, finding that number throughout our ecosystem is possible. It means assessing the environment and its carrying capacity, noticing untapped energy, and capturing it as your next job.
+
+Think of this. Before reintroducing wolves to Yellowstone, biologists did years of preparation. They estimated how many wolves the park could carry, based on the biomass of elk and other prey available. They modeled how quickly packs would grow. When 31 wolves were released in the mid-1990s, they bred successfully and formed a self-sustaining population. Elk numbers and behavior changed, and some studies link that to the recovery of willow and aspen stands, though how much is still debated.
+
+Biologists did all this work for about a hundred wolves.
+
+Meanwhile, millions of people are left guessing whether their ecosystem has room to reliably and sustainably provide their food, shelter, and other needs.
+
+At least our ancestors could reasonably predict seasonal rains, bird migrations, and ripening fruit trees. Today, we can forecast tomorrow's weather to the hour, but not which jobs our technological ecosystem can carry or needs.
+
+So, back to the question: will AI take your job?
+
+If you want it to, it may. If you don't, it still may. When and where is either a question for natural selection or for yourself. Just remember: the squirrel and the oak never talk. The oak survives because it feeds its planters, and the squirrel survives because it finds the oak. No one hands either one its number. If you don't discover the energy and nutrients you need, it isn't someone else's job to do it for you. Find better boardmates, and you'll find your answer.
+
+Take the tasks your job is made of and try them with AI. Where it does a task faster and cheaper, that task will likely go, the way the drive to the video store went. That can hurt, but it isn't the end of you. It's energy freed up. The label on your job may expire, but the role underneath it, getting food, warmth, transport, or stories to people, doesn't. And where AI can't do the task, you've found the part of your job the board still needs from you. A defended label has a limited lifespan. A role in the energy flow never expires. Our understanding of gravity, the stars, and life itself kept improving because people let old labels go.
+
+===
