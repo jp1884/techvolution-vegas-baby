@@ -145,7 +145,7 @@ Our beliefs should lift us to new heights. They should tell us our limitations d
 
 Rousseau famously wrote that humans are born free, and everywhere we are in chains. The opposite is closer to the truth for the rest of nature: animals are born free, and everywhere they seem to be enjoying themselves.
 
-Nature is no doubt a tough place to be. Hunger, disease, thirst, and predation are always just around the corner. Yet, from the mighty grizzly bear to the tiny firefly, organisms fight hard to stay alive. In their own way, creatures seem to like playing the "Game of Life".
+Nature is no doubt a tough place to be. Hunger, disease, thirst, and predation are always just around the corner. Yet, from the mighty grizzly bear to the tiny firefly, organisms fight hard to stay alive and procreate and certainly don't take well to cages or chains. In their own way, creatures seem to like playing the "Game of Life".
 
 So, how does a life form get selected to become a player? There are three ways to get selected: genes, personality, and tools.
 
@@ -155,11 +155,11 @@ Consider the peppered moth for an example. During England's Industrial Revolutio
 
 This continuous process of genetic variation and environmental selection drives the incremental changes we observe in species over time—sometimes slowly, as geological change creates mountains or freezes oceans over eons, or suddenly with events like floods, eruptions, or factory soot. Regardless, as the environment changes, natural selection can only work with the life that already exists.
 
-That's why diversity is so important. It's what made the dark moth variant that let the species still prosper. But diversity needs a balance: without mass numbers, what difference could oddballs make?
+That's why variety is so important. It's what made the dark moth variant that let the species still prosper. But diversity needs a balance: without mass numbers, what difference could oddballs make?
 
 This is the pairing of two opposing halves that we saw described above in political terms. It is not a metaphor. It is how natural selection works. That's why, over time, species and ecosystems with greater genetic diversity persist only if they can reproduce in numbers. Too much of either is a failure: genetic variety with no volume goes nowhere, volume with no variety has nothing to offer when the trees turn black. A successful genotype needs both the oddball and the crowd.
 
-The next way a creature can stand out is its phenotype. The phenotype is akin to a life form's personality; the observable characteristics of an organism resulting from the interaction between its genetic makeup and environmental influences, encompassing physical traits, behavioral adaptations, and learned experiences. Think of two acorns, one planted in a tall forest, the other in an open meadow. The first grows lean and tall to reach sunlight, while the other grows bushier and more robust to withstand harsh winds. Same genes, different forms.
+The next way a creature can stand out is its phenotype. The phenotype is akin to a creatures form; the observable characteristics of an organism resulting from the interaction between its genetic makeup and environmental influences, encompassing physical traits, behavioral adaptations, and learned experiences. Think of two acorns, one planted in a tall forest, the other in an open meadow. The first grows lean and tall to reach sunlight, while the other grows bushier and more robust to withstand harsh winds. Very similar genes, two very different different forms.
 
 Phenotype reveals how organisms adapt to their surroundings and become products of their environment.
 
@@ -185,9 +185,9 @@ Now, in our quest to better understand ourselves, which of these creatures do yo
 
 The answer is the raccoon. Like them, we live, work, and exist in an ecosystem of tools without knowing how they work. This is why the thesis of this book is that humans are now primarily a technological species that is not yet self-aware of our new identity.
 
-In evolutionary terms, Maria wasn't a "distribution manager" at all—that's a cultural label. She was a physical-media seller dependent on several adaptations fitted to one niche, destined to rise and fall with it. That's what a species is. And around 2011, the environment changed, so her niche was going extinct, whatever she or others called herself.
+In evolutionary terms, Maria wasn't a "distribution manager" at all—that's a cultural label. She was a physical-media seller dependent on several adaptations fitted to one niche, destined to rise and fall with it. That's what a species is. And around 2009, the environment changed forever, so her niche was going extinct, whatever she or others called herself.
 
-Maria wasn't alone. _Home Improvement_ was one of America's most popular television shows in the 1990s. Week after week, tens of millions of families watched Tim "The Tool Man" Taylor host "Tool Time", a show only shown on Metro Detroit cable television that reviewed tools from his sponsor Binford Tools. Tim's famous phrase was "More power!" because he constantly over-engineered tools and projects, leading to spectacular (and often disastrous) results that the competent, mellow co-host Al must deal with.
+Maria wasn't alone. _Home Improvement_ was one of America's most popular television shows in the 1990s. Week after week, tens of millions of families watched Tim "The Tool Man" Taylor host "Tool Time", a show only shown on Metro Detroit cable television that reviewed tools from his sponsor Binford Tools. Tim's famous phrase was "More power!" because he constantly over-engineered tools and projects, leading to spectacular (and often disastrous) results that the competent, mellow co-host Al had to deal with.
 
 _Home Improvement_ was culturally aware enough to tackle the difficulties of drug addiction, infidelity, and job loss. Yet in eight seasons, technological identity never appeared on that list. Nobody, not even the Tool Man, asked what was powering his own show. He never asked what happens when technology, like telecommunications, changes and gets more powerful.
 
@@ -203,15 +203,15 @@ Because like Maria, we have no name for that part of our identity—the extended
 
 Among my genetic traits is the already mentioned speech impediment. Centuries ago a stutterer was taken for a simpleton and a candidate for neglect or worse. I can sympathize; in childhood I was thought to be one because I rarely talked. But the problem was identified at my elementary school, a therapist was assigned, and the shackles of my genetic heritage began to come off.
 
-The resulting shyness was harder. This part of my phenotype is like most people's story, with kids unconsciously adapting to their social environment as best they can. Years later a software company told me the impediment was still noticeable, so I resolved to fix it in a notoriously chaotic insurance claims call center. Within a year that sink-or-swim therapy had worked out most of my speaking tool's glitches.
+The resulting shyness was harder. This part of my phenotype is like most people's story, with kids unconsciously adapting to their social environment as best they can. Years later a software company told me the impediment was still very noticeable at times, so I resolved to fix it in a notoriously chaotic insurance claims call center. Within a year that sink-or-swim therapy had worked out most of my speaking tool's glitches.
 
-This is not unique. Many people face social anxiety, dyslexia, epilepsy. And we have numerous ways to address these issues. Science has mapped the human genome and offers genetic help while psychology's many therapies provide significant support. Human genotype and phenotype are well studied. Because of our mastery, selection has far less reason to remove us for having any of these traits.
+This is not unique. Many people face down social anxiety, dyslexia, epilepsy, and other conditions. And we have numerous ways to address these issues. Science has mapped the human genome and offers genetic help while psychology's many therapies provide significant support. Human genotype and phenotype are well studied. Because of our mastery, selection has far less reason to remove us for having any of these traits.
 
 As for the extended phenotype, before the Industrial Revolution, we were often like squirrels using tools made from the natural world. Technology still amazed us, but things such as sod houses, wood saws, and paper books are physical objects easy to hold, safe to smell, and natural to the touch. However, after the massive explosion of chemicals, materials, electricity, electronics, software, and so many other things over the past 150 years, we are now like raccoons who depend on things we do not truly understand.
 
 I know this in my soul. After my speech improved as a claims adjuster, I looked around and realized how valuable the job was. I processed more than 7,000 claims and spoke with more than 30,000 people from all walks of life. By getting into people's shoes when their furnaces died, cars crashed, or houses flooded, the job puts you at the pain center of the economy.
 
-For a political economy student being a claims adjuster was like living a daily experiment. It was an intellectual gold mine.
+For a political economy and history student being a claims adjuster was like living a daily experiment. It was an intellectual gold mine.
 
 The ultimate lesson was how many people struggle to understand modern technologies. We live in a world of increasing complexity but diminishing comprehension. From wealthy executives to blue-collar workers, everyone is equally perplexed by a car crash or a malfunctioning geothermal furnace. People rarely understand their own possessions or the rules governing their use, always one glitch away from asking, "Doesn't my insurance cover this?" to a person on the phone as if I had a magic wand to erase their problems.
 
@@ -339,7 +339,7 @@ Only a new identity will allow us to glimpse behind the curtain of evolution and
 
 ## Story—Handset
 
-When my buddy picked me up from work one day, he looked around and said, "What a dump." Coming from someone who visits offices, warehouses, and factories across the city, that review hit hard. He was right—and not just about the grimy 30-year-old carpet. This was the software employer where my boss told everyone (but me) I couldn't speak to clients because my stuttering was an embarrassment, then lied to my face that he didn't say that.
+When my buddy picked me up from work one day, he looked around and said, "What a dump." Coming from someone who visits offices, warehouses, and factories across the city, that review hit hard. He was right—and not just about the grimy 30-year-old carpet. This was the software employer that said my stutter was still noticeable. They eventually told me, for years my boss had told everyone (but me) I couldn't speak to clients because my stuttering was an embarrassment, then lied to my face that he didn't say that.
 
 The thing is, the jackass boss wasn't entirely wrong. In casual conversation, I was usually fine. But in professional settings, I struggled. The difference was honesty.
 
@@ -355,11 +355,11 @@ So I got a job at an insurance claim call center (I swear I thought it was a goo
 
 Insurance adjuster training was surprisingly simple. Every state or province has a policy contract and a set of crash fault rules that are written by governments, regulators, or the courts. Wherever they come from, they're always broadly similar. Finding them in the maze of government and company websites was harder than learning them. 
 
-I was happy. Being a politics and history student, I could learn and communicate this insurance stuff with confidence.
+I was happy. Being a political economy and history student, I could learn and communicate this insurance stuff with confidence.
 
 Still in training, my first claim was a crash at a gas station. My customer—who we call an "insured"—was hit while parked.
 
-But there was no video recording, so maybe he was moving, which would make the claim 50/50 at fault. After some back-and-forth with the other insurance company, I confirmed my insured was in fact parked and the other guy was moving. 0 percent at fault, the other driver 100.
+But there was no video recording, so maybe he was moving, which would make the claim 50% at fault. After some back-and-forth with the other insurance company, I confirmed my insured was in fact parked and the other guy was moving. 0% at fault, the other driver 100%.
 
 "God bless you," my insured responded to that news.
 
@@ -370,6 +370,8 @@ No lies, no uncertainty, no stuttering!
 "Why not?" I wondered.
 
 ## Chapter 1—Presents Under the Tree
+
+<!-- Maria should be wrapping the gifts, worried as heck, going through her options, extremism, label-making, the kid opens the gift in chapter 15 and then goes on the vignette journey while playing the game, in the end, he's the one facing down AI by using it, by being life, not a form/label. -->
 
 We have a long history of competing against each other. Numberless raids, wars, and conquests showcase that well enough. Even today, in our relative peace and prosperity, people vote their self-interests. From importers to manufacturers, oil drillers to solar panel installers, people do this, yet still often become confrontational when others do the same.
 
@@ -573,9 +575,9 @@ Sometimes people call from the crash scene. Sometimes they disappear for weeks. 
 
 - Day 21, Body shop emails. “Repair is done.”
 
-- Day 23, Insured leaves voicemail. “Why am I 50% at fault? And, I need a rental extension.”
+- Day 23, Insured leaves voicemail. “Why am I 50% at fault? And, I'm taking a rental extension.”
 
-- Day 24, Another adjuster gives the extension and sends the file to payment processing. I hope the insured didn't use up too much time arguing the fault determination.
+- Day 26, Another adjuster gives the extension and sends the file to payment processing. I hope the insured didn't use up too much time arguing the fault determination.
 
 A few months in, I finally felt like I was getting the hang of it. One day, I answered eight calls from the call-in queue. All eight went to payment—fully processed, fault, repair shops confirmed, tows arranged. I was so proud of myself. _I'm getting this. I got this. Let's go!_
 
@@ -1809,7 +1811,9 @@ Why didn't the factory just make 10,000 ball bearings? It never got the metal. M
 
 People were increasingly getting "in on it," because their lived experience had diverged from what they'd been promised. When forced to choose between satisfying the natural and artificial coaches, the natural eventually wins. People were learning to see Soviet ideology as one option among many, and a naive one at that.
 
-Ironically, part of communism's intellectual heritage comes from philosophers like Rousseau, who lived under royals claiming a divine right to rule. Then too, the artificial coach's messages had drifted far from what the natural coach demanded. Rousseau and others asked why a society that could afford palaces couldn't afford bread for everyone else. Rousseau argued that 'subjects' were really people with natural needs, so why would they agree to such a bad arrangement? Two centuries later, communism's own leaders enjoyed special apartments and stores while their citizens stood in line.
+ - mayr, unit of selection, is why levels of awareness matter so much. relgious awareness gets us from law of the jungle to respect for individuals, philosophic awareness lets us abstact princi...communists wanted a worker awarness, fascists a ethnic ones, which turned extreme because that was mostly all they wanted to promote. today we have voters, class, political parties, city dwellers, techvolution goes deeper and sees the individual as the person playing the game, who must meet a number of electricity to heat a home, gas to fill a car, cash to buy food, insurance payments to pay for care. this is the number a person must meet, and therefore how they, and you, should see each other.
+
+Ironically, part of communism's intellectual heritage comes from philosophers like Rousseau, who lived under royals claiming a divine right to rule. Then too, the artificial coach's messages had drifted far from what the natural coach demanded. Rousseau and others asked why a society that could afford palaces couldn't afford bread for everyone else. Rousseau argued that "subjects" were really people with natural needs, so why would they agree to such a bad arrangement? Two centuries later, communism's own leaders enjoyed special apartments and stores while their citizens stood in line.
 
 The lesson from both systems is that when a doctrine promises so much, it can't accept questions or setbacks, and thus rewards and promotes those who warp facts to keep critical eyes away.
  
