@@ -537,13 +537,15 @@ An insurance adjuster must do three things on every claim:
 
 1. Find out what happened and who was involved.
 2. Determine if what happened is covered by the policy.
-3. Calculate the cost to fix it.
+3. Calculate what's needed to bring an insured to her "pre-loss condition".
 
 Simple, right?
 
-Except no driver knows what to do after a crash. So, despite authorizing tens of thousands—sometimes hundreds of thousands—of dollars per day, getting the information we need for three seemingly easy questions was chaotic.
+I wish. Few people know what to do after a crash. May I ask, have you prepared for it? Do know which repair shop you trust, know to take photos of the other car, tell your insurance company, know which rules apply?
 
-There was no standard process. No production line. No patience. The answers arrived in a constant, random stream of intermixed calls, emails, voicemails. And people don't want to be at fault and they really need their cars, so emotions are high.
+I hope so but doubt it. Then one day, at random you're in the situation, at the side of the road, it's dark, and you're being tested. 
+
+Every person has different behavior after a crash. So, adjusters looking to answer three simple questions have no standard process. No production line. The answers arrived in a constant, random stream of intermixed calls, emails, voicemails from people who don't want to be at fault and really need their cars.
 
 "Why am I at fault?"
 _Because you hit a freaking tree!_
@@ -553,31 +555,37 @@ _Because you hit a freaking tree!_
 _That's... really specific._
 "Okay, I'll track one down for you."
 
-"How much will my rates go up?"
-_People ask this constantly._
-"Only an underwriter is trained for that information."
+"The other guy changed lanes, not me!"
+_He said, she said._
+"Unfortuantely the police report did not confirm either story."
 
-Sometimes people call from the crash scene. Sometimes they disappear for weeks. Sometimes they call back 10 times a day for an update. Sometimes they never call back at all. Mix in the occasional claim with divorcing parents, wayward kids, theft rings, hit and runs. Oh, and people lie constantly. An average claim worked like this:
+Sometimes people call from the crash scene. Sometimes they disappear for weeks. Sometimes they call back 10 times a day for an update. Sometimes they never call back at all. Mix in the occasional claim with divorcing parents, wayward kids, theft rings, hit and runs. An average claim worked like this:
 
 - Day 1, the crash, what adjusters call the "Date of Loss".
 
-- Day 2, The other insurer calls. "Do you have a claim open? No."
+- Day 3, The other insurer calls. "Do you have a claim open? No."
 
-- Day 4, Insured calls. “Somebody hit me at a light." He has collision coverage. Okay to proceed.
+- Day 4, Insured calls. “Somebody hit me at a light." Insured has collision coverage. Okay to proceed with claim.
 
-- Day 5, Call tow yard. The car is in their lot, $80/day.
+- Day 5, Call tow yard. The car is in their lot, $80/day. Arrange repair shop to pick up car.
 
 - Day 6, The other insurer calls. Their driver says our insured ran the red.
 
 - Day 7, Body shop emails estimate: $7,800. Storage is $700. Padded, but not by much. No time to argue. Approved.
 
+- Day 10, repair parts are delayed seven days. Maybe more.
+
 - Day 14, Police report uploaded. No witnesses. No cameras. 50/50 fault.
 
-- Day 21, Body shop emails. “Repair is done.”
+- Day 21, Body shop emails. “Repair is done.”  days longer than expected.
 
-- Day 23, Insured leaves voicemail. “Why am I 50% at fault? And, I'm taking a rental extension.”
+- Day 23, Insured leaves voicemail. “Why am I 50% at fault!? And, I'm taking a rental extension.”
 
 - Day 26, Another adjuster gives the extension and sends the file to payment processing. I hope the insured didn't use up too much time arguing the fault determination.
+
+Over several weeks, this claim information was intermixed with the thousands of others our department had open. This is what made insurance claims a nervous center of our economy. We wanted to answer the three question so badly but that meant feeling so many pain points. Drivers did so many random things. Every state, county, and city had different regulations, laws, contact information. Sometimes other other insurance was a giant corporation, small mutual, or was government run. All this meant different tow truck regulations, agreeing on rental car payments, tracking down car repair parts in a global supply chain.
+
+All the while many people have the idea that "the insurance company", me, is somehow suppose to answer all this easily. 
 
 A few months in, I finally felt like I was getting the hang of it. One day, I answered eight calls from the call-in queue. All eight went to payment—fully processed, fault, repair shops confirmed, tows arranged. I was so proud of myself. _I'm getting this. I got this. Let's go!_
 
@@ -585,7 +593,7 @@ Then I got an email from a manager:
 
 *"You answered 8 calls today. The average was 20. Expectation is you increase your answer rate."*
 
-I was learning there was a difference between doing the job and meeting targets. I needed to use my time differently. The mayhem was yet to really set in.
+How did they go so fast? How do I hurry up?
 
 ## Chapter 4—Sandclock: The Ever-Present Timer
 
@@ -865,7 +873,7 @@ Most people assume insurance adjusters succeed by underpaying claims. Lowball, s
 
 In car insurance claims, during my time at least, we routinely overpaid. Not out of generosity, but desperation.
 
-From my experience, here's why: where I was, we were not much measured on payment accuracy or customer satisfaction. But we were exactly measured on inbound caller hold time. Head office promised insurance brokers that customers wouldn't wait longer than 30 seconds—it makes for a great selling point. Brokers make commission on sales, not claims, so they just wanted their customers to be served promptly when making a claim. Importantly, we always knew (and were reminded) that an unhappy broker could send customers to other companies.
+From my experience, here's why: where I was, we were not much measured on payment accuracy or customer satisfaction. But we were exactly measured on inbound caller hold time. Head office promised insurance brokers that customers wouldn't wait longer than 30 seconds—it makes for a great selling point. Brokers make commission on sales, not claims, so they just wanted their customers to be served promptly when making a claim. Importantly, we always knew (and were reminded if need be) that an unhappy broker could send customers to other companies.
 
 So the inbound caller hold time became everything. 
 
@@ -873,21 +881,21 @@ To monitor it, the call-in queue was displayed on monitors for everyone to see. 
 
 When the bell rang too long, the public screen would go red. Then a manager would direct message: "ANSWER THE QUEUE." If that didn't work, they'd force calls through to us without warning—sometimes hanging up on whoever you were already helping.
 
-We had a lot of other work to do. Emails from waiting customers, calling police departments for investigations, making outbound calls to repair and rental stores. But none of that was tracked nearly as much. Just the bell.
+You already know we had to respond to emails from waiting customers, call police departments for drunk driver investigations, make outbound calls to repair and rental stores. But none of that was tracked nearly as much. Just the bell.
 
-Under that much time pressure, we adapted. Some worked on weekends. Others were very curt to customers. Some adjusters took the customer's word and didn't investigate fault. But the easiest time-saver was, as our managers would often say when money was reassonaly justifiable during a dispute, _"Just pay it"_.
+Under that much time pressure, we adapted. Some worked on weekends. Others were very curt to customers. Some adjusters took the customer's word and didn't investigate fault too much. But the easiest time-saver was, as our managers would often say when a little more money was reassonaly justifiable during a dispute with a customer, _"Just pay it"_.
 
 Anything to stop the bell.
 
-Adjusters' (and managers') personalities adapted too. Many became irritable, even withdrawn (usually those who tried to follow the rules exactly). Paramedics even visited a few times to cart coworkers away (medical histories are private, so I don't know why exactly). I had to massage my jaw on the drive home from stuttering through so many rushed conversations.
+Adjusters' (and managers') personalities adapted too. Many became irritable, even withdrawn (usually those who tried to follow the rules exactly). I had to massage my jaw on the drive home from stuttering through so many rushed conversations.
 
 We were often more stressed than the people who'd just been in crashes.
 
-All because someone in head office—who'd never done our job—made a promise about hold times and never looked further than that one metric. Economist Charles Goodhart spotted this pattern in 1975, and anthropologist Marilyn Strathern later summed it up: when a measure becomes a target, it ceases to be a good measure.
+It's reasonable to want shorter call-in wait times. Who likes waiting on hold after all. But as economist Charles Goodhart spotted in 1975, and anthropologist Marilyn Strathern later summed it up: when a measure becomes a target, it ceases to be a good measure.
 
 Fittingly, the company got what they measured: fast answer rates.
 
-They also got inflated claims, burned-out adjusters, higher claim payments, and a system that rewarded speed over quality.
+They also got inflated claim payments, burned-out adjusters, and a system that rewarded speed over quality.
 
 One more claim down. One less caller to make that freaking bell ring.
 
@@ -1866,6 +1874,8 @@ Think of this. Before reintroducing wolves to Yellowstone, biologists did years 
 Biologists did all this work for about a hundred wolves.
 
 Meanwhile, millions of people are left guessing whether their ecosystem has room to reliably and sustainably provide their food, shelter, and other needs. Think of my claims. Even we adjusters often couldn't see the full cost of a claim. Insureds didn't know what repairs their car needed, or what their policy even covered. And how much wasted time and fuel does one crash cause in the traffic behind it? This problem of not knowing runs through our home and work lives.
+
+- MARIA'S INSIGHT, FEELING PAIN, ANGER, HUNGER, THIRST, AND OERSEVERANCE, HOPE LOVE IS, AND ALWAYS WILL BE, THE HUMAN VALUE. SHE REALIZES THIS IS OUR JOB TO FEEL THE PAINS OF THE GAMEBOARD AND USE LOVE TO SOLVE THEM. THOSE WHO TRY TO ESCAPE THIS, WITH LABELS, ARE STARVING JUST LIKE THOSE WHO QUIT...
 
 So start where you are. Take the tasks your job is made of and try them with AI. Where it does a task faster and cheaper, that energy is freed for something new. Where it can't, you've found the part of your job the board still needs from you.
 

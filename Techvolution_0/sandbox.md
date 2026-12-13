@@ -12,3 +12,9 @@ Politics and economics can work the same way. Our ideologies are past sheet musi
 Creatures play that game in nature every day. We play it when we build our civilization. That's why this book starts by exploring what it takes to create anything at all, from a bird's nest to a city. Then it shows how to identify yourself by the fundamentals of the game: read the field, make your play, and when it fails, learn and try again. That's how we put an affordable supply of food, energy, and education back in our own hands, and cool the anger dividing us.
 
 So this is a book for people in the middle: people who want things to be more rational, level-headed, and future-focused, and who are willing to adapt to improve our imperfect world.
+
+===
+
+With this self-awareness Maria might worry about a different question: what if AI takes no one's job?" After all, being part of a technologically stagnant society is hardly a recipe for security. The internet faced stiff resistance from phone companies from its inception in the 1960s to the 1980s and could have died on the vine. It took decades for doctors to sterilize their surgical tools after germs were discovered. What pains in housing prices or insurance costs might AI heal if we only knew where to apply it?
+
+===
