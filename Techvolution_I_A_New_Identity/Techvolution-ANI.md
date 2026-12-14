@@ -59,21 +59,21 @@ I wanted a slice of pizza. Getting it required speaking, and I did not have the 
 
 The affliction kicks in when certain sounds trigger a stutter that feels like an electric shock whose severity depends on how hard I keep trying. Speaking to strangers makes it worse. Swearing offers blessed relief, but that solution only works among friends.
 
-Modern science has illuminated many of our biological conditions, providing detailed explanations and effective remedies. In that vein, I was very lucky to receive government-sponsored speech therapy. Therapy took me to the fundamentals: breathing, pacing, one slow word—called "turtutle-talk"—at a time. So although I was subject to a genetic misfire between thought and speech, I learned there was a field that had studied the problem and could help me fix it. I leaned I was not a broken person, just someone with a broken tool.
+Modern science has illuminated many of our biological conditions, providing detailed explanations and effective remedies. In that vein, I was very lucky to receive government-sponsored speech therapy. Therapy took me to the fundamentals: breathing, pacing, one slow word—called "turtle-talk"—at a time. So although I was subject to a genetic misfire between thought and speech, I learned there was a field that had studied the problem and could help me fix it. I was not a broken person, just someone with a broken tool.
 
-Maria, the DVD distribution manager we met in the Prologue, had no such field. Nobody had studied what was happening to her, so nobody could name it, and she met it without warning. I was given a path, teachings, therapy, and finally a graduation ceremony at an Italian restaurant.
+Maria, the DVD distribution manager we met in the Prologue, had no such help. Economists had described patterns for whole industries: old technologies fall and new ones rise, recessions come and go, and bubbles burst, as the internet's had in 2000. But which pattern was hers? Fresh out of the 2008 recession, her slump might pass. Or streaming might be hype, like the dot-com boom. She cut costs with new systems and pushed classic and art films, but it didn't work. I, on the other hand, was given a path, teachings, therapy, and finally a graduation ceremony at an Italian restaurant.
 
 I got to order anything I wanted. It was pizza, of course.
 
-The point of this story is that when a person confronts a problem today—from buying products to getting a job—we instinctively start with a genetic, cultural, or ethnic identity. Listen to any political speech; it will speak to "single mothers," "elderly voters," "new immigrants," or some other demographic group. I do not want to invalidate these identities, only to clarify something fundamental: in the realm of politics and economics, we are first and foremost users of tools.
+The point of this story is that when a person confronts a problem today—from buying products to getting a job—we instinctively start with a genetic, cultural, or ethnic identity. Listen to any political speech; it will speak to "single mothers," "elderly voters," "new immigrants," or some other demographic group. I do not want to invalidate these identities—each offers enrichment and guidance—only to clarify something fundamental: in the realm of politics and economics, we are first and foremost users of tools.
 
 Some of these tools are biological, like jogging or speaking, but with the explosion of electronics, software, and so many other devices, most of our interactions with the world involve at least some technology. Therefore, our primary identities should be defined by the tools we use and the roles we play, and acquiring better tools to live happier lives ought to be our first priority.
 
 Yet this perspective is almost entirely absent from public discourse—a technological identity is precisely what ideologies strip away from us.
 
-For example, an ideologue seeing a hungry kid outside a pizzeria window might attribute the kid's situation to a personal failing—being a freeloader or wasteful with money—or systemic injustices—like family poverty or discrimination by the shop owner. Both perspectives are possible, but the fact that the kid might be struggling with a "verbal wheelchair" rarely occurs to people today. The same thing happens when people call a government office or a corporate help line. They snap at the representative and assume it's “inefficient government employees” or “greedy corporations” at work, when the real culprit may be the outdated system the representative is stuck using.
+For example, an ideologue seeing a hungry kid outside a pizzeria window might attribute the kid's situation to a personal failing—being a freeloader or wasteful with money—or systemic injustices—like family poverty or discrimination by the shop owner. Both perspectives are possible and worth considering, but the fact that the kid might be struggling with a "verbal wheelchair" rarely occurs to people today. The same thing happens when people call a government office or a corporate help line. They snap at the representative and assume it's “inefficient government employees” or “greedy corporations” at work, when the real culprit may be the outdated system the representative is stuck using.
 
-This oversight happens not because people are unaware of disabilities or broken equipment, but because blaming people, through personal or ideological stories, is our default lens for seeing problems in society.
+This oversight happens not because people are unaware of disabilities or broken equipment, but because personal and ideological stories are our default lens for seeing problems and thus we cast ourselves and others as characters in these stories.
 
 That should not be too surprising. Our ideologies have guided our mindsets for generations. Given the massive technological ecosystem we now enjoy, they have done an admirable job. Yet conservatism (1790), liberalism (1859), progressivism (1890s) were conceived generations ago: playbooks written for an agrarian society learning to use and live with industrial technologies. The First Industrial Revolution (1760–1840) brought steam power and textile mills. The Second (1870–1914) brought electricity, mass production, and the assembly line. With each decade the established craft guilds, manorial farms, royal palaces were replaced with wage labor, mass migration, and urban poverty. Our current ideologies were born because existing political and economic frameworks were unable to navigate the new terrain of industrialization.
 
@@ -87,7 +87,7 @@ Progressives tend to question what already exists. They look for who and what th
 
 Viewed through a technological identity, these mindsets work best together. Diversity without mass production never scales, and mass production without diversity can't adapt.
 
-Every biological ecosystem is a mixture of different lifeforms harvesting energy to mass-produce as much growth and offspring as possible. But life also varies its offspring through mutation and by mixing parents' genes, and some may suit the latest environment better. Think of it like a dictionary: not every word needs to be common, but the more words we have, the more likely we are to find one that fits a new idea. When streaming arrived, combining two old words, “binge” and “watching,” let the world communicate what it suddenly started doing in its free time.
+Every biological ecosystem is a mixture of different lifeforms harvesting energy to mass-produce as much growth and offspring as possible. But life also varies its offspring through mutation and by mixing parents' genes, and some may suit the latest environment better. Think of it like a dictionary: not every word needs to be common, but the more words we have, the more likely we are to find one that fits a new idea. When Maria's shelves sat full of unrented DVDs, two old words, "binge" and "watching," combined to let the world name what it was suddenly doing with its free time.
 
 Conservatism describes how life populates its ecosystems; progressivism describes how it updates them. Together they populated the world with many different engines, factories, power stations, and other industrial wonders. Thus, rather than seeing left versus right as opposing forces, we can view them as complementary perspectives contributing to our collective technological evolution.
 
@@ -113,7 +113,7 @@ I don't need to cite any more numbers because you see this trend every month whe
 
 Just as the divine right of kings lost its hold when America's founders declared that governments derive their power from “the consent of the governed,” and lost even more ground as industrialization remade society, our ideological frameworks are falling out of date now. Out of touch, they can't offer a shared purpose, and so cannot mass-produce or adopt new tools in our new computer-powered environment.
 
-Industrial Age mindsets are simply not up for the task. Ideologues, pundits, and believers say their superior government policy can address our challenges. As each has proven ineffective we're told to blame the "other side". Growing extremism hasn't worked because evolution demands more: we must adapt by innovating new tools and adopting a new lifestyle.
+Industrial Age mindsets are simply not up for the task. Ideologues, pundits, and believers say their superior government policy can address our challenges. As each has proven ineffective we're told to blame the "other side." Growing extremism hasn't worked because evolution demands more: we must adapt by innovating new tools and adopting a new lifestyle.
 
 Before we can mass-produce new tools we must adopt a fresh mindset. One built from the lessons conservatives and progressives taught us when they conquered the Industrial Age. Consider a simple experiment: combine cold water and ice into a bucket. As you immerse your hand in the water, the cold steals your heat, and your body soon experiences intense pain. This visceral moment reveals a fundamental truth: no words, presentations, or promises keep you warm.
 
@@ -135,7 +135,7 @@ The everyday lesson is that loving the same music as someone else is great fun, 
 
 All lifeforms should work together because Earth is a massive version of an ice bucket—a vast gameboard shaped by immutable laws of physics, chemistry, and geology. Life produces new creatures constantly, and its partner, evolution, decides which keep playing. With the right team, Earth is an awe-inspiring oasis—a lone lifeboat in the galactic expanse.
 
-The story of life now involves technology. Its many gadgets, tools, and inventions are already changing the world. The purpose of this book is to help you see tools as the way we adapt to our environment. Along the way, it will ask you to look closely at your toolset and problems, and to judge every story and belief by how well it matches the two to keep you happy and healthy.
+The story of life now involves technology. Its many gadgets, tools, and inventions are already changing the world. The purpose of this book is to help you see tools as the way we adapt to our environment. Along the way, it will ask you to look closely at your tools and your problems, and to judge every story and belief by how well it matches the two to keep you happy and healthy.
 
 Our beliefs should lift us to new heights. They should tell us our limitations do not define us. A limitation is just a problem, and problems yield to better tools and allies. I learned that at a pizza counter, one pointed finger, one slice, and one slow word at a time. This book is about learning it at the scale of a civilization.
 
@@ -185,7 +185,7 @@ Now, in our quest to better understand ourselves, which of these creatures do yo
 
 The answer is the raccoon. Like them, we live, work, and exist in an ecosystem of tools without knowing how they work. This is why the thesis of this book is that humans are now primarily a technological species that is not yet self-aware of our new identity.
 
-In evolutionary terms, Maria wasn't a "distribution manager" at all—that's a cultural label. She was a physical-media seller dependent on several adaptations fitted to one niche, destined to rise and fall with it. That's what a species is. And around 2009, the environment changed forever, so her niche was going extinct, whatever she or others called herself.
+In evolutionary terms, Maria wasn't a "distribution manager" at all—that's a cultural label. She was a physical-media seller dependent on several adaptations fitted to one niche, destined to rise and fall with it. That's what a species is. And around 2010, the environment changed forever, so her niche was going extinct, whatever she or others called herself.
 
 Maria wasn't alone. _Home Improvement_ was one of America's most popular television shows in the 1990s. Week after week, tens of millions of families watched Tim "The Tool Man" Taylor host "Tool Time", a show only shown on Metro Detroit cable television that reviewed tools from his sponsor Binford Tools. Tim's famous phrase was "More power!" because he constantly over-engineered tools and projects, leading to spectacular (and often disastrous) results that the competent, mellow co-host Al had to deal with.
 
@@ -231,7 +231,7 @@ Our ancestors might have been eaten by a lion or left for dead because of a phys
 
 Yet, we rarely examine the "extended phenotype" part of ourselves. We remain barely conscious of our technological identities and fail to proactively develop skills that would satisfy evolutionary pressures. Far more people define themselves by gender, race, or heritage, compared to the tools they use to gather resources. Technological identity reveals who we truly are when we strip away labels—the tools we use, the problems we solve, and our ability to adapt and survive in a constantly changing world.
 
-Once we strip away labels like television host, distribution manager, even “raccoon,” and return to the fundamentals, we see what each one actually does in its ecosystem. The raccoon is a scavenger living off our leftovers. Tim was a local television star in a niche millions of YouTubers would soon fill. Maria was a distributor whose pivotal tool was getting left behind. Tim's and Maria's jobs were challenged by high-speed internet the same way a new locking waste bin challenges a raccoon.
+Once we strip away labels like television host, distribution manager, even “raccoon,” we see what each one actually does in its ecosystem. The raccoon is a scavenger living off our leftovers. Tim was a local television star in a niche millions of YouTubers would soon fill. Maria was distributing a tool few would soon need. Tim's and Maria's jobs were challenged by high-speed internet the same way a new locking waste bin challenges a raccoon.
 
 Seeing that is when “More power!” becomes real power.
 
@@ -335,7 +335,9 @@ However, until humanity intentionally plants and harvests the technological evol
 
 We mistakenly attribute our job losses or increasing bills to our self-identity or ideology when in reality, they stem from the unnoticed co-evolution, variation, and speciation of technological ecosystems, which occur continuously around us, indifferent to human-constructed identities, borders, and beliefs.
 
-Only a new identity will allow us to glimpse behind the curtain of evolution and learn to harness its powers, as we have already done in physics, chemistry, and medicine. The next step toward self-realization is to ask if we must cooperate like trees and squirrels do—then, who are we competing against in the Game of Life?
+Only a new identity will allow us to glimpse behind the curtain of evolution and learn to harness its powers, as we have already done in physics, chemistry, and medicine. The next step toward self-realization is to ask: if we must cooperate like trees and squirrels, then who are we competing against in the Game of Life?
+
+Late one night, Maria struggles with that question yet again.
 
 ## Story—Handset
 

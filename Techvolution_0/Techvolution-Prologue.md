@@ -91,7 +91,7 @@ We can understand this process. Our ancestors faced this many times, and their h
 
 Maria didn't need a prophecy. Her next niche would be easier to find if she realized we are no longer using tools to harvest from a wild nature, but rather building an entire technological ecosystem that sustains us. 
 
-There are many jobs in this future. After all, we have many pains to solve in housing, healthcare, and insurance, and how can we solve them if no one's job changes? New technology brings new problems for existing organisms, but it also opens new niches to evolve into. The faster telecommunications that killed the DVD also enabled online shopping, and powered an explosion of education, entertainment, and other streaming content on YouTube, Instagram, and Netflix. Years later, Maria would find herself shipping the very fiber-optic cable that carried these new stories to customers.
+There are many jobs in this future. After all, we have many pains to solve in housing, healthcare, and insurance, and how can we solve them if no one's job changes? New technology brings new problems for existing organisms, but it also opens new niches to evolve into. The faster telecommunications that killed the DVD also enabled online shopping, and powered an explosion of education, entertainment, and other streaming content on YouTube, Instagram, and Netflix. Soon, Maria would be navigating these options in search of a new career.
 
 We know biological evolution doesn't stop. Hoping technological evolution does stop just for your job isn't a plan. What Maria, and you, need is a map of the game all life is playing, and a compass to tell players which way the board is moving.
 
