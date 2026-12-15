@@ -375,13 +375,9 @@ No lies, no uncertainty, no stuttering!
 
 <!-- Maria should be wrapping the gifts, worried as heck, going through her options, extremism, label-making, the kid opens the gift in chapter 15 and then goes on the vignette journey while playing the game, in the end, he's the one facing down AI by using it, by being life, not a form/label. -->
 
-We have a long history of competing against each other. Numberless raids, wars, and conquests showcase that well enough. Even today, in our relative peace and prosperity, people vote their self-interests. From importers to manufacturers, oil drillers to solar panel installers, people do this, yet still often become confrontational when others do the same.
-
-We need to put our technological identity first. Not only because it's better in principle, but because it reveals our interests, making it easier to understand each other, compromise, and become like the squirrel and the tree whose self-interest still benefits both. Only when our self-interest works toward a shared purpose can we together overcome our true enemy.
-
 Who is our true enemy?
 
-It surrounds us every day. Even right now, it's working on you, me, and everyone. It has ultimate power over all creatures. Yet none of our ideologies names it. Our old identities cannot see it, so instead we see each other as the enemy. Our new identity is defined by it. I'll start to explain who or what our true enemy is with a short story from one of my most memorable claims.
+It surrounds us every day. It has ultimate power over all creatures. Even right now, it's working on you, me, and everyone else. Yet because none of our ideologies names it directly, we see each other as the enemy. I'll explain with a short story from one of my most memorable claims.
 
 It came in one cold December afternoon, a few days before Christmas.
 
@@ -393,33 +389,39 @@ Yet, while listening to the parents, it was clear they only cared about one thin
 
 Time to fight the Grinch and spread some cheer! 
 
-So, instead of the typical hotel stay, I got them a furnished condo and had it decorated for Christmas. I also expedited the claim payments to quickly replace their stolen presents.
+So, instead of the typical hotel stay, I got them a furnished condo with ample space for Christmas decorations. I also expedited the claim payments to quickly replace their stolen presents.
 
-Within a few days, the family had warm bedrooms, full kitchen, glistening tree, wrapped gifts, even milk and cookies for the big guy. Everything needed to make Hallmark memories. It felt a little like I helped create the ending of _Home Alone 2_ when the McCallister family woke up to many presents in their Plaza hotel room.
+Within a few days, the family had warm bedrooms, full kitchen, glistening tree, wrapped gifts, even milk and cookies for the big guy. Everything needed to make Hallmark memories. It felt a little like I helped create the ending of _Home Alone 2_ when the McCallister family woke up to many presents in their nice hotel room.
 
 The parents were very grateful. They even congratulated me on my recent promotion: "I can see why you got it" was really nice to hear. I received so much thanks because by getting them a home, their kids never stopped believing Santa would find them on Christmas Eve.
 
 Not all claims ended so well. I must admit I cherish this memory.
 
-Notice what actually happened there. The standard insurance playbook was a hotel room and a claim check. But their pain was somewhere else. Time was ticking on the special day that comes once a year. A different set of tools was needed.
+As we journey to better solve our problems by updating our self-identity, I want this story to put you in a unique frame of mind. One far away from the fighting so prevalent in our politics, or the angst of everyday life. I want you to remember the childish glee you had when holding a present for your birthday, graduation, or favorite holiday.
 
-As we journey to better solve our problems by updating our self-identity, I want this story to put you in a unique frame of mind. One far away from the fighting so prevalent in our politics, or the angst of everyday life. I want you to remember the childish glee you had when holding a present.
+Then I want to put you in the mind of the parent who fears her kids won't be getting the wonder that new things give a growing mind. 
 
-It could be your birthday, graduation, or favorite holiday. Whichever memory is your most precious, I invite you to embrace the feeling of getting a gift.
+Soon, your kids will be waking up and running downstairs hoping to connect their hopes and dreams with a new toy. And you have nothing. It wasn't the Grinch. Or perhaps it was. Weeks of uncertainty as another round of layoffs has hit.
 
-Because it's time to wake up and run downstairs to see something made just for you. It is wrapped in silver and gold with your name written in deep black ink.
+The first time, it was DVDs. You picked yourself up and regrouped. With youth and experience, you found a new career in telecommunications distribution, fiber-optic cable mostly. With everyone watching on phones and televisions, you often joke that you're moving more movies than MGM ever did.
 
-You lift the package into the air, clench it with a hug, tear apart the bow and wrapping paper, and toss open the box with pure unbridled joy. You can't wait to embrace the wonders of something entirely new.
+Your customers were regional construction companies wiring new and old homes. Then, seemingly out of nowhere, the AI boom sent data centers sprouting everywhere, and demand for fiber soared. But now AI software does the routing and order-taking you got so good at. With the fiber laid and the software humming, the company is announcing layoffs.
 
-This is the strange power of an unfamiliar tool. You never wanted it. How could you if you don't know what's inside? But you were ready for it. Whatever it turns out to be, some part of you is about to attach itself to the gift's capabilities, and wake you up to a world of new possibilities.
+You are Maria, and now you have three kids, two still young enough to believe in Santa and one kind enough to keep pretending.
 
-The box art shows the history of life on Earth as a spiral, and across the top it reads “Game of Life.” Inside you find:
+Carols play on the television, and the kids sleep upstairs. You sit at the kitchen table, buried in gifts and wrapping paper, a plate of milk and cookies set out for Santa. But what will he leave your beautiful kids?
 
-Rulebook, gameboard, sandclock, clay, scoreboard, booklet, pencil.
+You wrap and wrap, hoping a few last-minute bargain-bin toys, padded with socks and shirts, are worthy of the milk and cookies you're now sipping and nibbling yourself.
 
-Now you wonder: How do these seemingly ordinary objects reshape human identity and unite us against our common enemy?
+You feel like a failure. You try not to wonder who is to blame, or who did this to you again. It's not the season for that. Or is it? You can't help wondering. The sound of the ripping tape fills the silence.
 
-Overcome with curiosity, you pick up the rulebook, and...
+You snap out of the melancholy and hear the carols again.
+
+Then you see some striking box art: Earth as a spiral, showing the history of our planet. Across the top, it reads "Game of Life." You open it. Inside, you find a rulebook, a gameboard, a sandclock, clay, a scoreboard, a booklet, and a pencil.
+
+Will this make them smile?
+
+Curious, you pick up the rulebook...
 
 ## Chapter 2—Rulebook: The Rules to the Game
 
