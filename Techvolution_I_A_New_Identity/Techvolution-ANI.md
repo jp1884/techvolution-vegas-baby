@@ -373,15 +373,13 @@ No lies, no uncertainty, no stuttering!
 
 ## Chapter 1—Presents Under the Tree
 
-<!-- Maria should be wrapping the gifts, worried as heck, going through her options, extremism, label-making, the kid opens the gift in chapter 15 and then goes on the vignette journey while playing the game, in the end, he's the one facing down AI by using it, by being life, not a form/label. -->
-
 Who is our true enemy?
 
-It surrounds us every day. It has ultimate power over all creatures. Even right now, it's working on you, me, and everyone else. Yet because none of our ideologies names it directly, we see each other as the enemy. I'll explain with a short story from one of my most memorable claims.
+It surrounds us every day. It has ultimate power over all creatures. Even right now, it's working on you, me, and everyone else. Yet because none of our ideologies names it directly, we see each other as the enemy when we feel its attacks. I'll explain with a short story from one of my most memorable claims.
 
 It came in one cold December afternoon, a few days before Christmas.
 
-A young family's home had been robbed. Someone had broken in, stolen appliances, cash, jewelry, and even the presents under the tree. Sadly, the criminals didn't stop with theft. They heartlessly sprayed the entire house with a fire extinguisher. The white chemical powder that was supposed to save a house from burning down now covered every surface, and although it looked like fake snow, it was actually unsafe, especially for kids.
+A young family's home had been robbed. Someone had broken in, stolen appliances, cash, jewelry, and even the presents under the tree. Sadly, the criminals didn't stop with theft. They heartlessly sprayed the house with a fire extinguisher. The white chemical powder that was supposed to save a house from burning down now covered every surface, and although it looked like fake snow, it was actually unsafe, especially for kids.
 
 Days from the big night, a warm family home was turned into a cold, violated, unlivable space.
 
@@ -393,35 +391,39 @@ So, instead of the typical hotel stay, I got them a furnished condo with ample s
 
 Within a few days, the family had warm bedrooms, full kitchen, glistening tree, wrapped gifts, even milk and cookies for the big guy. Everything needed to make Hallmark memories. It felt a little like I helped create the ending of _Home Alone 2_ when the McCallister family woke up to many presents in their nice hotel room.
 
-The parents were very grateful. They even congratulated me on my recent promotion: "I can see why you got it" was really nice to hear. I received so much thanks because by getting them a home, their kids never stopped believing Santa would find them on Christmas Eve.
+The parents were very grateful. They even congratulated me on my recent promotion: "I can see why you got it" was really nice to hear. Because they had a home, their kids never stopped believing Santa would find them on Christmas Eve.
 
 Not all claims ended so well. I must admit I cherish this memory.
 
 As we journey to better solve our problems by updating our self-identity, I want this story to put you in a unique frame of mind. One far away from the fighting so prevalent in our politics, or the angst of everyday life. I want you to remember the childish glee you had when holding a present for your birthday, graduation, or favorite holiday.
 
-Then I want to put you in the mind of the parent who fears her kids won't be getting the wonder that new things give a growing mind. 
+Then I want to put you in the mind of the parent whose kids are upstairs, asleep, with dreams only a new toy can make real. Soon, they'll be running downstairs, and you fear Santa won't have much this year. It wasn't the Grinch. Or perhaps it was. After weeks of uncertainty with rumors of "restructuring," your fears have only grown louder.
 
-Soon, your kids will be waking up and running downstairs hoping to connect their hopes and dreams with a new toy. And you have nothing. It wasn't the Grinch. Or perhaps it was. Weeks of uncertainty as another round of layoffs has hit.
+Every day for weeks now, you've been digging up old memories of when the DVD business vanished. Your experience and youthful energy landed you a string of jobs, from TV production to selling soap. As your unemployment benefits ran out, you found a career in telecommunications distribution, fiber-optic cable mostly. It wasn't your beloved stories, but you find solace in knowing you help move more movies than MGM ever did.
 
-The first time, it was DVDs. You picked yourself up and regrouped. With youth and experience, you found a new career in telecommunications distribution, fiber-optic cable mostly. With everyone watching on phones and televisions, you often joke that you're moving more movies than MGM ever did.
+Your main customers were regional construction companies wiring new and old homes. Then, the AI boom sent data centers sprouting everywhere, and demand for fiber soared. But now AI software does much of the routing and order-taking you got so good at. With the fiber laid and the software humming, the company is—rumor has it—announcing layoffs in the new year.
 
-Your customers were regional construction companies wiring new and old homes. Then, seemingly out of nowhere, the AI boom sent data centers sprouting everywhere, and demand for fiber soared. But now AI software does the routing and order-taking you got so good at. With the fiber laid and the software humming, the company is announcing layoffs.
+You are Maria, with three kids, one still young enough to believe in Santa, one smart enough to still fill out her list, and one kind enough to keep pretending.
 
-You are Maria, and now you have three kids, two still young enough to believe in Santa and one kind enough to keep pretending.
+Carols play on the television, soft enough not to wake the kids upstairs. You sit at the kitchen table, buried in gifts and wrapping paper, a plate of milk and cookies for Santa by your side.
 
-Carols play on the television, and the kids sleep upstairs. You sit at the kitchen table, buried in gifts and wrapping paper, a plate of milk and cookies set out for Santa. But what will he leave your beautiful kids?
+You wrap and wrap, hoping a few last-minute bargain-bin toys, padded with socks and shirts, are worthy of the milk and cookies you're now sipping and nibbling.
 
-You wrap and wrap, hoping a few last-minute bargain-bin toys, padded with socks and shirts, are worthy of the milk and cookies you're now sipping and nibbling yourself.
+You feel like a failure. You try not to wonder who did this to you again. It's not the season for that. Or is it? As the sound of ripping tape fills the silence, you can't help wondering. Who is your enemy? Luck? Fate? Conservatives, or progressives? Government incompetence, corporate greed? Or is it you?
 
-You feel like a failure. You try not to wonder who is to blame, or who did this to you again. It's not the season for that. Or is it? You can't help wondering. The sound of the ripping tape fills the silence.
+Someone must be. Only an enemy would drag you back into despair: the pretend confidence during yet another interview, the coupon clipping, the gig work when times are extra tight. You climbed out once, but something brought you back down again. Now you're in it with three souls waiting to smile, hoping socks and colored pencils can pass as gifts from Santa.
 
-You snap out of the melancholy and hear the carols again.
+Then you see some striking box art: Earth as a spiral, showing the history of your planet. Across the top, it reads _Game of Life_. You smile for the first time in days. So many memories with the spinner, the little plastic cars, the hours of smiles and laughter over so many birthdays and holidays. 
 
-Then you see some striking box art: Earth as a spiral, showing the history of our planet. Across the top, it reads "Game of Life." You open it. Inside, you find a rulebook, a gameboard, a sandclock, clay, a scoreboard, a booklet, and a pencil.
+The carols come back into focus.
+
+But this box is heavier than you remember, and the art is different. You'd grabbed it at a closing hobby store, assuming it was a knockoff of the classic. Now you're not so sure.
+
+You open the box. Inside are a rulebook, a gameboard, a sandclock, clay, a scoreboard, a playbook, and a pencil.
 
 Will this make them smile?
 
-Curious, you pick up the rulebook...
+Hopeful, you pick up the rulebook...
 
 ## Chapter 2—Rulebook: The Rules to the Game
 
