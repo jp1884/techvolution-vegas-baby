@@ -6834,3 +6834,7 @@ If you want it to, it may. If you don't, it still may. When and where is either 
 Take the tasks your job is made of and try them with AI. Where it does a task faster and cheaper, that task will likely go, the way the drive to the video store went. That can hurt, but it isn't the end of you. It's energy freed up. The label on your job may expire, but the role underneath it, getting food, warmth, transport, or stories to people, doesn't. And where AI can't do the task, you've found the part of your job the board still needs from you. A defended label has a limited lifespan. A role in the energy flow never expires. Our understanding of gravity, the stars, and life itself kept improving because people let old labels go.
 
 ===
+
+Some of these playbooks are brilliant, but all are imperfect, and none fits every field of play.
+
+===

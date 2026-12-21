@@ -430,7 +430,7 @@ Hopeful, you pick up the rulebook...
 
 ## Chapter 2—Rulebook: The Rules of the Game
 
-In large black letters the first page says "These are the Rules of the Game."
+In large black letters the first page says "The Rules of the Game."
 
 You flip the page.
 
@@ -444,9 +444,9 @@ You look at your kids' pictures. Instead of the tears you feared, you feel resol
 
 "Like moving your finger on the fridge, 2D beings have no depth perception and so must feel an object to know its characteristics. Four lines and angles make a square, five a pentagon, six a hexagon, and so on into great variety. Similarly, buildings have roofs, windows, and doors that must be felt to be known."
 
-You use one magnet to feel the others. Indeed, four lines and angles make a square. That's interesting, you think, as you keep reading.
+You close your eyes, and use one magnet to feel the others. Indeed, four lines and angles make a square. It's interesting, you think, to imagine this other world, and you keep reading.
 
-"Take this to be the rules. To know truth is to touch it. To fail is to investigate. To change is to live."
+"There are no rules written here. But you can learn them: To know truth is to touch it. To fail is to investigate. To change is to live."
 
 Unsure of the meaning, you open up your phone and search.
 
@@ -461,6 +461,8 @@ And it was!
 When 2D creatures get lost, they must feel around to re-orient themselves and hopefully find the highway. The point is if your Square magnet was lost on the fridge, you could see its problem, because your higher perspective gives your brain more information. But, to identify our problems in the 3D world, we can't travel to the fourth dimension, rather we must change the way our brains interpret our environment. 
 
 That means when there's an error between our expectations and our reality, we have a choice. To trust the stories and knowledge already in our brains, or treat being lost as an invitation to investigate; to touch the environment again, input new data into our brains, and make a change.
+
+In other words: read the field, make your play, and when it fails, learn and try again.
 
 Games like chess have rules written on paper. The Game of Life does not and never will. There is no lost scroll to find. No obelisk with the secrets written in stone. Thus the only way we can know the rules of our game is the same way a square learns about Flatland. Investigate nature to see what rules we can find. And when our expectations are broken, we put our finger on the fridge, investigate nature, and find a better rule.
 
@@ -480,7 +482,7 @@ If our identities embraced these rules we wouldn't be using fear, echo chambers,
 
 Unlike anything else in the universe (that we know of), lifeforms grow, learn, and pass on genes, and sometimes lessons, to the next generation. Humans differ only in perspective. We play the same game, by the same rules. A squirrel feels the cold and builds a nest; we feel it too, but we can ask why, notice it comes every winter, and prepare not just for the one coming, but for all of them. It isn't a different game, just a different view of the same one.
 
-On a blank part of the page, someone has written neatly in pencil.
+On a blank part of the page, someone has written neatly in pencil:
 
 _Here's what I've learned so far:_
 
@@ -490,7 +492,9 @@ _Here's what I've learned so far:_
 - _Pleasure and pain teach what works._
 - _Remembering what works lets anyone evolve deliberately._
 
-Who wrote these notes? The factory? The maker? The pencil is sharp. Maybe someone played this game and returned it. Whoever it was, if these are the rules, then every way of playing, every ideology, business plan, tradition, or strategy, has to answer to them. Some playbooks are brilliant, but all are imperfect, and none fits every field of play.
+The rulebook gave the simple way to learn the rules. These seem to be the first lessons.
+
+Who wrote these notes? The factory? The maker? The pencil is sharp. Maybe someone played this game and returned it. Whoever it was, if these lessons hold, then every way of playing, every ideology, business plan, tradition, or strategy, has to answer to them. 
 
 Who is your enemy? You think of your list of suspects again: luck, fate, conservatives, progressives, yourself. If nature's laws don't care what anyone believes, maybe your enemy isn't on that list at all.
 
@@ -498,61 +502,65 @@ You set the rulebook down and unfold the gameboard.
 
 ## Chapter 3—Gameboard: The Emergent Environment
 
-_Flatland_ has more lessons to give. 
+You go back to the kitchen table, sit down, and pick up your cookie. Taking a bite, you notice the treat tastes better.
 
-The book starts with a Square explaining his 2D existence to the reader. There are various houses, workplaces, and people. Everyone knows each other by the number of angles they have. Having more angles brings a better job and higher social status.
+Now, you reach for the gameboard. Moving some wrapping paper and socks aside, you unfold it over the table. It's blank but for simple instructions: "close your eyes."
 
-One day a Sphere shows up.
+You reach out and touch it, and something appears in your mind.
 
-The curious Square asks this alien what he is and where he comes from. Even though the Square had previously envisioned a 1D world of dots living along a single line, comprehending the higher third dimension escapes him.
+Just like _Flatland_, you realize.
 
-So, the Sphere takes the Square to the 3D world, called Spaceland. The Square sees depth in action, where height gives people and places features and eyes can sense them without needing touch. The enlightened Square returns home and tells his people about the amazing discovery. Like so many intellectual pioneers, the Square isn't met with a happy reception. Trapped in a 2D world, he can't show others, so he remains the only one to know the third dimension is real.
+You open your eyes and open your phone again. You read more about the work. In the novel, the Square can picture a 1D world of dots living along a single line, but not a world above his own, until a Sphere shows up and lifts him into 3D Spaceland. In this alien world he sees depth for the first time. When he goes home and tells his people, nobody believes him. He is imprisoned because he can’t show them the truth.
 
-As is so often the case, seeing is the only path to believing in Flatland.
+As is so often the case, in _Flatland_, seeing is the only path to believing.
 
-The playing surface of checkers, chess, and go is a flat two dimensional existence. These games have vast choices requiring much study to master, but each game starts exactly the same and the gameboard is easy to see and navigate in our 3D world. Our gameboard is not 2D. It has hidden valleys, ocean depths, crashing earthquakes, and fog of war. There is no way to see the entire board because it is far more complex, ever-changing, and wholly unique every day.
+The playing surface of checkers, chess, and go is a flat two-dimensional existence. These games take years to master, but always start exactly the same way and are easy for us to navigate in our 3D world. This gameboard is not 2D. 
 
-The laws of physics, chemistry, geology make the stars and sunlight, hydrogen and helium, planets and volcanoes. As the rulebook makes clear, these Rules of the Game are not written down like a cookbook. Instead they are embedded in the very fabric of existence.
+With eyes open you move your finger, and nothing happens. You close your eyes, and a hidden world appears: every board you've ever played on. Mountain valleys from family vacations, the stage of a school play, the minor earthquakes of dangerous times. There is no way to see the entire board because it is far more complex, ever-changing, and wholly unique wherever you touch it.
 
-The laws of nature are rather simple but they create endlessly complex results. The land, sea, and sky make our playing field, and the laws of nature constantly remake it.
+You return to the rulebook and find more notes written in its pages:
 
-Consider our Moon—not merely a celestial object that happens to fly across our sky. It is the result of cosmic collision and gravitational interaction. According to the leading theory, about 4.5 billion years ago, a Mars-sized planetary body called Theia collided with the early Earth.
+_The laws of physics, chemistry, geology make the stars and sunlight, hydrogen and helium, planets and volcanoes. These are not written down like a cookbook. Instead they are embedded in the very fabric of existence._
 
-The violent collision ejected massive amounts of molten rock and debris into Earth's orbit. Earth's heavier stuff like iron and gold was already nearer the core, so most of what was ejected was minerals rich in oxygen, silicon, and magnesium.
+You remember some of your undergraduate lectures. The laws of nature are rather simple but they create endlessly complex results. The land, sea, and sky make our playing field, and the laws of nature constantly remake it.
 
-The Moon, in a sense, is built from Earth's cast-off skin. Gravity pulled these fragments together. Over time, these fragments coalesced, cooling and solidifying into what we now know as the Moon.
+Pondering this, you look outside. The street's lights are still on, but the bright moonlight floods the area. What a peaceful sight. You once watched a documentary on the Moon—it's there in the sky for a reason. It is the result of collision and gravity, likely formed about 4.5 billion years ago, when a Mars-sized planetary body collided with the early Earth.
 
-Yet, despite its massive size, this collision was controlled by the same natural laws at work as I write these words and you read them.
+The huge collision blasted molten debris from both worlds into orbit, where gravity slowly pulled it together into our Moon. Yet, despite its massive size, this collision was controlled by the same natural laws at work right now, in this kitchen.
 
-And this is vital to note. There are many moons in the solar system. Our Moon is significant because of our interactions with it. It causes our oceans' tides, illuminates the night, has mysterious phases, and could be colonized. These opportunities and obstacles in our path transform it from a distant object into a factor in our survival.
+You close your eyes and touch the gameboard, and the Moon appears in your mind. There are many moons in the solar system. Our Moon is significant because of our interactions with it. It moves our tides, lights the night, helped our ancestors keep time, and could one day be colonized. These opportunities and obstacles in our path transform it from a distant object into a factor in our survival.
 
 Our interaction with the Rules of the Game turns these abstract natural laws into our gameboard.
 
-That's what makes the gameboard emergent. It doesn't exist until you meet it. No two people stand on the same board: the same tornado can flatten one house and leave its neighbor untouched. No one caused it. There's no one to blame for the hail or a cold winter night either. They just happen, on everyone's board.
-
-Only when you encounter the universe does your specific board appear. Even if the mixture of obstacles and opportunities can be similar, they are always unique.
+That’s what makes the gameboard emergent, in two ways. Simple laws build a complex world, and that world becomes your board only when you meet it. No two people stand on the same board: the same tornado can flatten one house and leave its neighbor untouched. No one caused it. There's no one to blame for the hail or a cold winter night either. They just happen, on everyone's board and as any claims adjuster can confirm, they are always unique and often surprising.
 
 The gameboard is not just about what is close to us in space or time.
 
-Some of the gameboard's biggest moves happen unimaginably far away. A recent study suggested that two of Earth's mass extinctions, the Ordovician about 445 million years ago and the Late Devonian about 372 million years ago, may have been triggered by nearby stars exploding as supernovas. The blasts could have thinned the ozone layer that shields Earth, leaving life exposed to the Sun's harmful ultraviolet light.
+Your mind flutters around some more trivia from some recent podcasts. Some of the gameboard's biggest moves happen unimaginably far away. There's a 2025 study suggesting that two of Earth's mass extinctions, the Ordovician about 445 million years ago and the Late Devonian about 372 million years ago, may have been triggered by nearby stars exploding as supernovas. The blasts could have thinned the ozone layer that shields Earth, leaving life exposed to the Sun's harmful ultraviolet light.
 
 Imagine that.
 
-One of those twinkling lights might be too far away to ever matter. Or it could kill almost everything on Earth and send life back to near the starting line.
+One of those twinkling lights shining in the night sky might be too far away to ever matter. Or it could kill almost everything on Earth and send life back towards the starting line.
 
-The gameboard is variable. It could be a supernova trillions of kilometers away, peat moss from ancient decaying plants, or it could be the cold of night closing in on a lost traveler who thought he was enjoying a country ride.
+The gameboard is variable. It could be a supernova trillions of kilometers away, peat from ancient swamp forests, the start of the coal we still burn, or it could be the cold of night closing in on a lost traveler who thought she was enjoying a country ride home from a construction site.
 
 In a vast, perhaps infinite universe, the factors that can shape our survival are nearly endless. That's why our ability to perceive our environment, our gameboard, matters so much.
 
-This brings us back to Flatland. Your board is unique, and so is everyone else's. We can't assume anyone knows ours; we have to explain it. In that sense, we will forever be a Square trying to describe a world only we can see.
+This brings you back to Flatland. Your board is unique, and so is everyone else's. We can't assume anyone knows ours; we have to explain it. In that sense, we will forever be a Square trying to describe a world only we can see.
 
-What we already know was shaped by older boards. It's a starting point, not a map. The creatures that survive keep sensing the board in front of them in space and time. Maria knew the last board brilliantly; but what carries over to a new board isn't the plays, it's the fundamentals and she didn't investigate the one the future was giving her.
+And hopefully we can communicate it so others take us seriously.
 
-Perhaps she would have, if she'd realized all games, especially the Game of Life, come with clocks.
+What we already know was shaped by older boards. It's a starting point, not a map. The creatures that survive keep sensing the board in front of them in space and time. You knew the last board brilliantly. But what carries over to a new board isn’t the plays, it’s the fundamentals, and no one had taught you to investigate the one the future was giving you.
+
+The pain of making this mistake again, of being caught off guard by another job loss, brings back your grief. You touch the board again and see a mixture of presents, trees, school dances, road trips, and your most beloved memory: making popcorn, cuddling up, and picking a DVD for movie night. But the memories fade, one by one, and the board goes quiet. They were real. But they're boards from the past, ones your kids will never share.
+
+Eyes open, you look back at the fridge, at your three kids' faces. On the stove behind them, the clock reads past midnight.
+
+Perhaps you wouldn't be so wounded and fearful again if you'd realized that all games, especially the Game of Life, come with clocks.
 
 ## Story—The Job
 
-I thought learning the rules of insurance claims would be enough. I was wrong.
+Back in my first months, I thought learning the rules of insurance claims would be enough. I was wrong.
 
 An insurance adjuster must do three things on every claim:
 
@@ -562,11 +570,11 @@ An insurance adjuster must do three things on every claim:
 
 Simple, right?
 
-I wish. Few people know what to do after a crash. May I ask, have you prepared for it? Do know which repair shop you trust, know to take photos of the other car, tell your insurance company, know which rules apply?
+I wish. Few people know what to do after a crash. If I may ask, have you prepared for it? Do know which repair shop you trust, know to take photos of the other car, how to tell your insurance company, know which rules apply?
 
 I hope so but doubt it. Then one day, at random you're in the situation, at the side of the road, it's dark, and you're being tested. 
 
-Every person has different behavior after a crash. So, adjusters looking to answer three simple questions have no standard process. No production line. The answers arrived in a constant, random stream of intermixed calls, emails, voicemails from people who don't want to be at fault and really need their cars.
+I don't blame anyone for it, but every person has different behavior after a crash. So, adjusters looking to answer three simple questions have no standard process. No production line. The answers arrived in a constant, random stream of intermixed calls, emails, voicemails from people who don't want to be at fault and really need their cars.
 
 "Why am I at fault?"
 _Because you hit a freaking tree!_
@@ -584,7 +592,7 @@ Sometimes people call from the crash scene. Sometimes they disappear for weeks. 
 
 - Day 1, the crash, what adjusters call the "Date of Loss".
 
-- Day 3, The other insurer calls. "Do you have a claim open? No."
+- Day 3, The other insurer calls. "Do you have a claim open?" _No._
 
 - Day 4, Insured calls. “Somebody hit me at a light." Insured has collision coverage. Okay to proceed with claim.
 
@@ -602,9 +610,9 @@ Sometimes people call from the crash scene. Sometimes they disappear for weeks. 
 
 - Day 23, Insured leaves voicemail. “Why am I 50% at fault!? And, I'm taking a rental extension.”
 
-- Day 26, Another adjuster gives the extension and sends the file to payment processing. I hope the insured didn't use up too much time arguing the fault determination.
+- Day 26, Another adjuster gives the extension and sends the file to payment processing. I hope the insured didn't use up too much time arguing they the cops were wrong in police report.
 
-Over several weeks, this claim information was intermixed with the thousands of others our department had open. This is what made insurance claims a nervous center of our economy. We wanted to answer the three question so badly but that meant feeling so many pain points. Drivers did so many random things. Every state, county, and city had different regulations, laws, contact information. Sometimes other other insurance was a giant corporation, small mutual, or was government run. All this meant different tow truck regulations, agreeing on rental car payments, tracking down car repair parts in a global supply chain.
+Over several weeks, this claim information was intermixed with the thousands of others our department had open. This is what made insurance claims a nervous center of our economy. We wanted to answer the three question so badly but that meant feeling so many pain points. Every state, county, and city had different regulations, laws, contact information. Sometimes other other insurance was a giant corporation, small mutual, or was government run. All this meant different tow truck regulations, agreeing on rental car payments, tracking down car repair parts in a global supply chain.
 
 All the while many people have the idea that "the insurance company", me, is somehow suppose to answer all this easily. 
 
