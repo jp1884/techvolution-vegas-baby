@@ -395,29 +395,29 @@ The parents were very grateful. They even congratulated me on my recent promotio
 
 Not all claims ended so well. I must admit I cherish this memory.
 
-As we journey to better solve our problems by updating our self-identity, I want this story to put you in a unique frame of mind. One far away from the fighting so prevalent in our politics, or the angst of everyday life. I want you to remember the childish glee you had when holding a present for your birthday, graduation, or favorite holiday.
+As we journey to better solve our problems by updating our self-identity, I want this story to put you in a unique frame of mind. One far away from the fighting so prevalent in our politics, or the worry about keeping our jobs. I want you to remember the childish glee you had when holding a present for your birthday, graduation, or favorite holiday.
 
 Then I want to put you in the mind of the parent whose kids are upstairs, asleep, with dreams only a new toy can make real. Soon, they'll be running downstairs, and you fear Santa won't have much this year. It wasn't the Grinch. Or perhaps it was. After weeks of uncertainty with rumors of "restructuring," your fears have only grown louder.
 
-Every day for weeks now, you've been digging up old memories of when the DVD business vanished. Your experience and youthful energy landed you a string of jobs, from TV production to selling soap. As your unemployment benefits ran out, you found a career in telecommunications distribution, fiber-optic cable mostly. It wasn't your beloved stories, but you find solace in knowing you help move more movies than MGM ever did.
+Every day for weeks now, you've been digging up old memories of when the DVD business vanished. Your experience and youthful energy landed you a string of jobs, from local TV production to selling soap. As your unemployment benefits ran out, you found a career in telecommunications distribution, fiber-optic cable mostly. It wasn't your beloved stories, but you find solace in knowing you help move more movies than MGM ever did.
 
 Your main customers were regional construction companies wiring new and old homes. Then, the AI boom sent data centers sprouting everywhere, and demand for fiber soared. But now AI software does much of the routing and order-taking you got so good at. With the fiber laid and the software humming, the company is—rumor has it—announcing layoffs in the new year.
 
-You are Maria, with three kids, one still young enough to believe in Santa, one smart enough to still fill out her list, and one kind enough to keep pretending.
+You are Maria, with three kids asleep in their beds. One still young enough to believe in Santa, one smart enough to still fill out her list, and one kind enough to keep pretending.
 
-Carols play on the television, soft enough not to wake the kids upstairs. You sit at the kitchen table, buried in gifts and wrapping paper, a plate of milk and cookies for Santa by your side.
+Carols play softly on the television. You sit at the kitchen table, buried in gifts and wrapping paper, a plate of milk and cookies for Santa by your side.
 
-You wrap and wrap. Not the new smartphone, the 3D printer, or the college tuition on the Santa lists still stuck to your fridge. Instead, a few last-minute bargain-bin toys, padded with socks and shirts. You hope they're worthy of the milk and cookies you're now sipping and nibbling.
+You wrap and wrap. Not the new smartphone, the 3D printer, or robotics kit your kids listed on their Santa lists still stuck to your fridge. Instead, a few last-minute bargain-bin toys, padded with socks and shirts. You hope they're worthy of the milk and cookies you're now sipping and nibbling.
 
 You feel like a failure. You try not to wonder who did this to you again. It's not the season for that. Or is it? As the sound of ripping tape fills the silence, you can't help wondering. Who is your enemy? Luck? Fate? Conservatives, or progressives? Government incompetence, corporate greed? Or is it you?
 
-Someone must be. Only an enemy would drag you back into despair: the pretend confidence during yet another interview, the coupon clipping, the thankless gig work when times are extra tight. You climbed out once, but something keeps pulling you back down. Now you're in it with three souls waiting to smile, hoping socks and colored pencils can pass as gifts from Santa.
+Someone must be. Only an enemy would drag you back into despair: the pretend confidence during yet another interview, the coupon clipping, the thankless gig work when times are extra tight. You climbed out once, but something keeps pulling you back down. Now you're in it hoping socks and colored pencils can pass as gifts from Santa.
 
 Then you see some striking box art: Earth as a spiral, showing the history of your planet. Across the top, it reads _Game of Life_. You smile for the first time in days. So many memories with the spinner, the little plastic cars, the hours of smiles and laughter over so many birthdays and holidays. 
 
 The carols come back into focus.
 
-But this box is heavier than you remember, and the art is different. You'd grabbed it at the closing sale of a hobby store, assuming it was a knockoff of the classic. Now you're not so sure. You hadn't wanted anything new. But maybe you're ready for it.
+But this box is heavier than you remember, and the art is different. You'd grabbed it at the closing sale of a hobby store, assuming it was a knockoff of the classic. Now you're not so sure. You hadn't wanted anything too novel and weird. But maybe you're ready for it.
 
 You open the box. Inside are a rulebook, a gameboard, a sandclock, clay, a scoreboard, a playbook, and a pencil.
 
@@ -438,51 +438,53 @@ You flip the page.
 
 "You will forever feel lost in this 2D world. But that doesn't mean you cannot understand it. There are laws of nature, just like the 3D universe you already know. To feel them, go to your fridge."
 
-You set a cookie on the plate and quietly rise. You slip a few wrapped presents under the tree, then go to the fridge. You clear away the grocery lists, the old artwork, and the Santa lists you couldn't fill, until only your kids' school pictures remain, each in a geometric magnetic frame on the blank white door.
+You set your cookie on a plate and quietly rise. You carry a few of the presents you've wrapped to the tree, then go to the fridge. You clear away the grocery lists, the old artwork, and the Santa lists you couldn't fill, until only your kids' school pictures remain, each in a geometric magnetic frame on the blank white door.
 
-You look at your kids' pictures. Instead of the tears you feared, you feel resolve. Now you return to the rulebook. 
+You take a breath, and after a long exhale look at your kids' pictures. So little. They'll always be this size, filled with innocence. Instead of the tears you feared would arise, you feel resolve. You return to the rulebook. 
 
-"Like moving your finger on the fridge, 2D beings have no depth perception and so must feel an object to know its characteristics. Four lines and angles make a square, five a pentagon, six a hexagon, and so on into great variety. Similarly, buildings have roofs, windows, and doors that must be felt to be known."
+"Like moving your finger on the fridge, 2D beings have no depth perception and so must feel an object to know its characteristics. Four lines and angles make a square, five a pentagon, six a hexagon, and so on into great variety. Similarly, 2D buildings have roofs, windows, and doors but like anything else, they must be felt to be known."
 
-You close your eyes, and use one magnet to feel the others. Indeed, four lines and angles make a square. It's interesting, you think, to imagine this other world, and you keep reading.
+You close your eyes, and use one magnet to feel the others. Indeed, four lines and angles make a square. Six angles make a hexagon. You play around with the magnets while imagining this other world. You go back to reading.
 
 "There are no rules written here. But you can learn them: To know truth is to touch it. To fail is to investigate. To change is to live."
 
-Unsure of the meaning, you open up your phone and search.
+That's it? Unsure of the meaning, you open up your phone and search.
 
-You find out this 2D world comes from the 1884 novel _Flatland: A Romance of Many Dimensions_. The author, Edwin A. Abbott, invited readers into an alien world with different rules, to expose the rigid hierarchy of his own Victorian society. In Flatland, a shape's rank is fixed by its number of sides, from laboring triangles to noble polygons and priestly circles. The narrator is simply called A Square.
+You find out this 2D world comes from the 1884 novel _Flatland: A Romance of Many Dimensions_. You know the book but never read it. The author, Edwin A. Abbott used it to mock the rigid hierarchy of Victorian society. In Flatland, more sides mean higher rank, from lowly triangles up to priestly circles, and the narrator is simply called A Square. Abbott's joke: Flatlanders treated their ranks as a law of nature, when they'd simply made them up.
 
-It’s used here to help you better see the Rules of the Game of Life.
-
-You feel lost. When was the last time you felt this way? That one time you took a wrong turn on country back roads and stood outside your car with little gas left, watching night fall. With no data coverage, you were disoriented and a little scared. Maybe it was bad directions, maybe a needless construction site visit. Whatever the reason, you were here. So what did you do? You looked around. Your old compass found north. Since the river was behind you, you reasoned the highway must be west.
+You feel lost. When was the last time you felt this way? You remember that one time you took a wrong turn on country back roads and stood outside your car with little gas left, watching night fall. With no data coverage, you were disoriented and a little scared. Maybe it was bad directions, maybe a needless construction site visit. Whatever the reason, you were lost. So what did you do? You looked around. Your old compass found north. Since the river was behind you, you reasoned the highway must be west.
 
 And it was!
 
-When 2D creatures get lost, they must feel around to re-orient themselves and hopefully find the highway. The point is if your Square magnet was lost on the fridge, you could see its problem, because your higher perspective gives your brain more information. But, to identify our problems in the 3D world, we can't travel to the fourth dimension, rather we must change the way our brains interpret our environment. 
+When 2D creatures get lost, they must feel around to re-orient themselves and hopefully find the highway. The point is if your Square magnet was lost on the fridge, it would need to do the same. But you could simply open your eyes. Your higher perspective gives your brain more information, so you'd see its problem at once.
 
-That means when there's an error between our expectations and our reality, we have a choice. To trust the stories and knowledge already in our brains, or treat being lost as an invitation to investigate; to touch the environment again, input new data into our brains, and make a change.
+But in your 3D world, there's no fourth dimension to escape to. No one can lift you off the fridge to see where you went wrong. To open your eyes, you'd have to change how you read the world around you.
+
+Easier said than done.
+
+You thought your job was safe. Fiber-optic cable is the backbone of the internet! But, when your expectations and reality don't match, you have a choice. You can trust the stories already in your head, or you can treat being lost as an invitation: touch the world again, take in what's new, and change course.
 
 In other words: read the field, make your play, and when it fails, learn and try again.
 
-Games like chess have rules written on paper. The Game of Life does not and never will. There is no lost scroll to find. No obelisk with the secrets written in stone. Thus the only way we can know the rules of our game is the same way a square learns about Flatland. Investigate nature to see what rules we can find. And when our expectations are broken, we put our finger on the fridge, investigate nature, and find a better rule.
+The rulebook now says, "Compare this game to any other, like chess, and you'll notice a key difference."
 
-That’s the secret of the rulebook in the box. Read past the first page and it tells you to find the rules yourself. Nature never cares about our input, ideas, or feedback. Only by investigating the environment can we uncover these rules, and there is always another layer to master.
+You open your living room bench. Inside are some games like chess and snakes and ladders. You find their little booklets. The paper is thin and the print tiny, but the rules are all there. Just a few sentences. People made these games up, so people could write down every rule.
 
-When huge waves move across an ocean, a visitor sees the wonders of nature and marvels at its beauty. A sailor sees an "angry sea," and uses years of experience to guide his sails. A scientist sees the Sun's radiation heating an area, causing warming air to rise and a rush of cooler air to replace it as wind that drags across the water and lifts the waves.
+The rulebook adds, "The Game of Life has no written rules, and never will. There is no lost scroll to find. No obelisk with the secrets written in stone. This game is about investigation, not following rules. When your expectations are broken, you put your finger on the problem and investigate again and again until you find your way."
 
-Each is sensing rules they need to play the Game of Life.
+So that's the difference. Rules people make up, like a board game's or Flatland's ranks, can be written down. Nature's can only be discovered.
 
-Touching around in the darkness turns our senses—touch, smell, sight—into crude teachers. Success brings pleasure, failure brings pain, and slowly these experiences guide us to repeat what works and avoid what doesn't. No creature can jump off the fridge and see the board from above. But when we know the rules of the game, we can evolve on purpose.
+You've felt this. You never thought of it as betting your whole career on DVDs. It just felt so wonderful to research, share, and move stories. Watching your stores go empty hurt so bad. Like watching a friend go to a different table in the cafeteria. 
 
-We need to.
+But nature doesn't care. It never asks for your input, and it never waits for your feedback. Only by investigating and feeling the pain do you uncover these rules, and there's always another layer to master.
 
-If this sounds obvious, contrast it with the growing political hatred and rising economic uncertainty today. There are countless examples of humans trying to make reality fit their beliefs and stories. Energy demand from cars, homes, and now AI data centers keeps climbing. Our road trips, home renovations, and AI summaries will need new energy sources, or we’ll have to use less. Today, who gets that energy is decided more by whoever tells the most persuasive story than by anyone measuring what's needed. A biologist studying a forest is like you looking at the fridge: able to see problems coming that the players themselves never will.
+You'll need to learn this game, you think. Maybe everyone does.
 
-If our identities embraced these rules we wouldn't be using fear, echo chambers, and debt to respond to our problems. We'd investigate nature and evolve solutions. 
+When a biologist assesses a forest beside one of your construction sites, she's like you looking down at the fridge: she measures the water, the soil, and the wildlife, and sees problems coming that the players never will. At your company, decisions about who stays and who goes seem to come from rumors, stock prices, or whoever talks loudest in meetings. Nobody seems to be measuring anything as reliably as a biologist does.
 
-Unlike anything else in the universe (that we know of), lifeforms grow, learn, and pass on genes, and sometimes lessons, to the next generation. Humans differ only in perspective. We play the same game, by the same rules. A squirrel feels the cold and builds a nest; we feel it too, but we can ask why, notice it comes every winter, and prepare not just for the one coming, but for all of them. It isn't a different game, just a different view of the same one.
+There don't seem to be many out-of-work squirrels. Those little buggers in your backyard feel the cold and build their nests. You feel it too, but you have to wonder if you'll still have a home in a few months to keep it out.
 
-On a blank part of the page, someone has written neatly in pencil:
+You're looking at a blank part of the page. Someone has written something in pencil:
 
 _Here's what I've learned so far:_
 
@@ -492,11 +494,11 @@ _Here's what I've learned so far:_
 - _Pleasure and pain teach what works._
 - _Remembering what works lets anyone evolve deliberately._
 
-The rulebook gave the simple way to learn the rules. These seem to be the first lessons.
+The rulebook gave you a simple way to learn the rules. These seem to be the first lessons of the game.
 
 Who wrote these notes? The factory? The maker? The pencil is sharp. Maybe someone played this game and returned it. Whoever it was, if these lessons hold, then every way of playing, every ideology, business plan, tradition, or strategy, has to answer to them. 
 
-Who is your enemy? You think of your list of suspects again: luck, fate, conservatives, progressives, yourself. If nature's laws don't care what anyone believes, maybe your enemy isn't on that list at all.
+Who is your enemy? You think of your list of suspects again: luck, fate, conservatives, progressives, government, corporations, yourself. If nature's laws don't care what anyone believes, maybe your enemy isn't on that list at all.
 
 You set the rulebook down and unfold the gameboard.
 
@@ -504,23 +506,23 @@ You set the rulebook down and unfold the gameboard.
 
 You go back to the kitchen table, sit down, and pick up your cookie. Taking a bite, you notice the treat tastes better.
 
-Now, you reach for the gameboard. Moving some wrapping paper and socks aside, you unfold it over the table. It's blank but for simple instructions: "close your eyes."
+Now, you reach for the gameboard. Moving some wrapping paper and socks aside, you unfold it over the table. It's blank but for simple instructions: "close your eyes and investigate."
 
 You reach out and touch it, and something appears in your mind.
 
-Just like _Flatland_, you realize.
+Just like the fridge. Just like _Flatland_, you realize.
 
-You open your eyes and open your phone again. You read more about the work. In the novel, the Square can picture a 1D world of dots living along a single line, but not a world above his own, until a Sphere shows up and lifts him into 3D Spaceland. In this alien world he sees depth for the first time. When he goes home and tells his people, nobody believes him. He is imprisoned because he can’t show them the truth.
+You open your eyes and open your phone again. You read more about the book. In the novel, the Square can picture a 1D world of dots living along a single line, but not a world above his own, until a Sphere shows up and lifts him into 3D Spaceland. In this alien world he sees depth for the first time. When he goes home and tells his people, nobody believes him. He is imprisoned because he can’t show them the truth.
 
 As is so often the case, in _Flatland_, seeing is the only path to believing.
 
-The playing surface of checkers, chess, and go is a flat two-dimensional existence. These games take years to master, but always start exactly the same way and are easy for us to navigate in our 3D world. This gameboard is not 2D. 
+The playing surface of checkers, chess, and go is a flat two-dimensional existence. These games take years to master, but always start exactly the same way and are easy for you to navigate in our 3D world. This gameboard of life is not 2D. 
 
-With eyes open you move your finger, and nothing happens. You close your eyes, and a hidden world appears: every board you've ever played on. Mountain valleys from family vacations, the stage of a school play, the minor earthquakes of dangerous times. There is no way to see the entire board because it is far more complex, ever-changing, and wholly unique wherever you touch it.
+With eyes open you move your finger aross the blankness, and nothing happens. So, you close your eyes, and a hidden world appears: every board you've ever played on streams across your mind. Mountain valleys from family vacations, the stage of a school play, the minor earthquakes of so scary times. You can't make sense of it all. 
 
 You return to the rulebook and find more notes written in its pages:
 
-_The laws of physics, chemistry, geology make the stars and sunlight, hydrogen and helium, planets and volcanoes. These are not written down like a cookbook. Instead they are embedded in the very fabric of existence._
+_The laws of physics, chemistry, geology make the stars and sunlight, hydrogen and helium, planets and volcanoes. These are not written down like a cookbook. Instead they are embedded in the very fabric of existence There is no way to see the entire board because it is far more complex, ever-changing, and wholly unique wherever you touch it._
 
 You remember some of your undergraduate lectures. The laws of nature are rather simple but they create endlessly complex results. The land, sea, and sky make our playing field, and the laws of nature constantly remake it.
 
@@ -532,7 +534,7 @@ You close your eyes and touch the gameboard, and the Moon appears in your mind. 
 
 Our interaction with the Rules of the Game turns these abstract natural laws into our gameboard.
 
-That’s what makes the gameboard emergent, in two ways. Simple laws build a complex world, and that world becomes your board only when you meet it. No two people stand on the same board: the same tornado can flatten one house and leave its neighbor untouched. No one caused it. There's no one to blame for the hail or a cold winter night either. They just happen, on everyone's board and as any claims adjuster can confirm, they are always unique and often surprising.
+That’s what makes the gameboard emergent, in two ways. Simple laws build a complex world, and that world becomes your board only when you meet it. No two people stand on the same board: the same tornado can flatten one house and leave its neighbor untouched. No one caused it. There's no one to blame for the hail or a cold winter night either. They just happen, on everyone's board, they are always unique and often surprising.
 
 The gameboard is not just about what is close to us in space or time.
 
@@ -540,13 +542,13 @@ Your mind flutters around some more trivia from some recent podcasts. Some of th
 
 Imagine that.
 
-One of those twinkling lights shining in the night sky might be too far away to ever matter. Or it could kill almost everything on Earth and send life back towards the starting line.
+One of those twinkling lights shining in the night sky might be too far away to ever matter. Or it could kill so many species, life moves back towards the starting line.
 
 The gameboard is variable. It could be a supernova trillions of kilometers away, peat from ancient swamp forests, the start of the coal we still burn, or it could be the cold of night closing in on a lost traveler who thought she was enjoying a country ride home from a construction site.
 
-In a vast, perhaps infinite universe, the factors that can shape our survival are nearly endless. That's why our ability to perceive our environment, our gameboard, matters so much.
+In a vast, perhaps infinite universe, the factors that can shape human survival are nearly endless. That's why our ability to perceive our environment, our gameboard, matters so much.
 
-This brings you back to Flatland. Your board is unique, and so is everyone else's. We can't assume anyone knows ours; we have to explain it. In that sense, we will forever be a Square trying to describe a world only we can see.
+This brings you back to Flatland. If your board is unique, so is everyone else's. Nobody should assume to knows anyone elses situation; we have to explain it. In that sense, each person will forever be a Square trying to describe a world only we individually can see.
 
 And hopefully we can communicate it so others take us seriously.
 
