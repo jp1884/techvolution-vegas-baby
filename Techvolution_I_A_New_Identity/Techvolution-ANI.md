@@ -510,55 +510,55 @@ Now, you reach for the gameboard. Moving some wrapping paper and socks aside, yo
 
 You reach out and touch it, and something appears in your mind.
 
-Just like the fridge. Just like _Flatland_, you realize.
+Just like the fridge. Just like _Flatland_.
 
-You open your eyes and open your phone again. You read more about the book. In the novel, the Square can picture a 1D world of dots living along a single line, but not a world above his own, until a Sphere shows up and lifts him into 3D Spaceland. In this alien world he sees depth for the first time. When he goes home and tells his people, nobody believes him. He is imprisoned because he can’t show them the truth.
+You open your eyes and open your phone again. You read more about the book. In the novel, the Square can picture a 1D world of dots living along a single line, but not a world above his own, until a Sphere shows up and lifts him into 3D Spaceland. In this alien world he sees depth for the first time. When he goes home and tells his people, nobody believes him. He is imprisoned for heresy because he can’t show them the truth.
 
 As is so often the case, in _Flatland_, seeing is the only path to believing.
 
-The playing surface of checkers, chess, and go is a flat two-dimensional existence. These games take years to master, but always start exactly the same way and are easy for you to navigate in our 3D world. This gameboard of life is not 2D. 
+With eyes open you move your finger across the blankness, and nothing happens. The surface of checkers, chess, or go is flat. You never have to imagine it, because you're the Sphere, seeing the entire playing field, all at once.
 
-With eyes open you move your finger aross the blankness, and nothing happens. So, you close your eyes, and a hidden world appears: every board you've ever played on streams across your mind. Mountain valleys from family vacations, the stage of a school play, the minor earthquakes of so scary times. You can't make sense of it all. 
+So, you close your eyes, and a hidden world appears: every board you've ever played on races across your mind. The gorgeous mountain valleys from family vacations, the eagerness of school play backstages, the fear and relief after minor earthquakes. There are so many memories, some you can control while others pop in and out of your mind.
 
-You return to the rulebook and find more notes written in its pages:
+With eyes open, you return to the rulebook and find more notes written in its pages:
 
-_The laws of physics, chemistry, geology make the stars and sunlight, hydrogen and helium, planets and volcanoes. These are not written down like a cookbook. Instead they are embedded in the very fabric of existence There is no way to see the entire board because it is far more complex, ever-changing, and wholly unique wherever you touch it._
+_The laws of physics, chemistry, geology are embedded in the very fabric of existence. They make everything, from stars, to atoms, to volcanoes. There is no way to see the entire board because it is far more complex, ever-changing, and wholly unique wherever you touch it._
 
-You remember some of your undergraduate lectures. The laws of nature are rather simple but they create endlessly complex results. The land, sea, and sky make our playing field, and the laws of nature constantly remake it.
-
-Pondering this, you look outside. The street's lights are still on, but the bright moonlight floods the area. What a peaceful sight. You once watched a documentary on the Moon—it's there in the sky for a reason. It is the result of collision and gravity, likely formed about 4.5 billion years ago, when a Mars-sized planetary body collided with the early Earth.
+Pondering this, you look outside. The street's lights are still on, but the bright moonlight floods the area. What a peaceful sight. You once watched a great documentary on the Moon—it's there in the sky for a reason. It likely formed about 4.5 billion years ago, when a Mars-sized planetary body collided with the early Earth.
 
 The huge collision blasted molten debris from both worlds into orbit, where gravity slowly pulled it together into our Moon. Yet, despite its massive size, this collision was controlled by the same natural laws at work right now, in this kitchen.
 
-You close your eyes and touch the gameboard, and the Moon appears in your mind. There are many moons in the solar system. Our Moon is significant because of our interactions with it. It moves our tides, lights the night, helped our ancestors keep time, and could one day be colonized. These opportunities and obstacles in our path transform it from a distant object into a factor in our survival.
+You drop a pair of socks on the table. Same law, same kitchen. Someday, mothers on the Moon will be up this late too, you're sure of it. It makes you smile. You're not totally alone.
 
-Our interaction with the Rules of the Game turns these abstract natural laws into our gameboard.
+You close your eyes again and touch the gameboard, and the Moon appears in your mind. You know there are many moons in the solar system. Ours is significant because of our interactions with it. It moves our tides, lights the night, helped our ancestors keep time, and could one day be colonized. These opportunities and obstacles in our path transform it from a distant object into a factor in our survival.
 
-That’s what makes the gameboard emergent, in two ways. Simple laws build a complex world, and that world becomes your board only when you meet it. No two people stand on the same board: the same tornado can flatten one house and leave its neighbor untouched. No one caused it. There's no one to blame for the hail or a cold winter night either. They just happen, on everyone's board, they are always unique and often surprising.
+That’s what makes the gameboard emergent. Simple natural laws build a complex world, and that world becomes your board when you interact with it. That's why no two people stand on the same board: the same tornado can flatten one house and leave its neighbor untouched. No one caused it. There's no one to blame for the hail or a cold winter night either. Every gameboard is unique and often surprising.
 
-The gameboard is not just about what is close to us in space or time.
+Your mind flutters around some more trivia from some recent podcasts. Some of the gameboard's biggest moves happen unimaginably far away. There's a 2025 study suggesting that two of Earth's mass extinctions, about 445 million years ago and 372 million years ago, may have been triggered by nearby stars exploding as supernovas. The blasts could have thinned the ozone layer that shields Earth, leaving life exposed to the Sun's harmful ultraviolet light.
 
-Your mind flutters around some more trivia from some recent podcasts. Some of the gameboard's biggest moves happen unimaginably far away. There's a 2025 study suggesting that two of Earth's mass extinctions, the Ordovician about 445 million years ago and the Late Devonian about 372 million years ago, may have been triggered by nearby stars exploding as supernovas. The blasts could have thinned the ozone layer that shields Earth, leaving life exposed to the Sun's harmful ultraviolet light.
+You stare at the blank white gameboard, then look through your window again.
 
-Imagine that.
+One of those twinkling lights shining in the night sky might be too far away to ever matter. Or it could wipe out most species on Earth, sending life back many spaces toward the game's starting line.
 
-One of those twinkling lights shining in the night sky might be too far away to ever matter. Or it could kill so many species, life moves back towards the starting line.
+The gameboard is variable. It could be a supernova trillions of kilometers away, a home kitchen you still need to clean up, or it could be the cold of night closing in on you on a dark country road.
 
-The gameboard is variable. It could be a supernova trillions of kilometers away, peat from ancient swamp forests, the start of the coal we still burn, or it could be the cold of night closing in on a lost traveler who thought she was enjoying a country ride home from a construction site.
+In a vast universe, the factors that can shape human survival are nearly endless. That's why our ability to perceive our environment, our gameboard, matters so much.
 
-In a vast, perhaps infinite universe, the factors that can shape human survival are nearly endless. That's why our ability to perceive our environment, our gameboard, matters so much.
+This brings you back to Flatland. Your board is unique, and so is everyone else's. No one can know your situation unless you explain it, so in a way, you'll always be a Square describing a world only you can see. But first, you'd have to be your own Sphere and see your board clearly.
 
-This brings you back to Flatland. If your board is unique, so is everyone else's. Nobody should assume to knows anyone elses situation; we have to explain it. In that sense, each person will forever be a Square trying to describe a world only we individually can see.
+You see another note in the rulebook:
 
-And hopefully we can communicate it so others take us seriously.
+_What we already know was shaped by older boards. The past is a starting point, not a map to the future. The creatures that survive keep sensing the board in front of them._
 
-What we already know was shaped by older boards. It's a starting point, not a map. The creatures that survive keep sensing the board in front of them in space and time. You knew the last board brilliantly. But what carries over to a new board isn’t the plays, it’s the fundamentals, and no one had taught you to investigate the one the future was giving you.
+You think right away how you knew the last board brilliantly. You had the world on a string in your DVD warehouses.
 
-The pain of making this mistake again, of being caught off guard by another job loss, brings back your grief. You touch the board again and see a mixture of presents, trees, school dances, road trips, and your most beloved memory: making popcorn, cuddling up, and picking a DVD for movie night. But the memories fade, one by one, and the board goes quiet. They were real. But they're boards from the past, ones your kids will never share.
+Now, the pain of making this mistake again, of being caught off guard by another job loss, brings back your grief. You close your eyes and touch the board again. You see shopping trips, decorating trees, school dances, road trips, and your most beloved memory: making popcorn, cuddling up, and picking a DVD for movie night. But the memories fade, one by one, and the board goes quiet. They were real but are now just a mixture of painful and happy memories; boards from the past your kids will never share.
 
-Eyes open, you look back at the fridge, at your three kids' faces. On the stove behind them, the clock reads past midnight.
+With eyes open, you look back at the fridge, at your three kids' faces. On the stove behind them, the clock reads one hour before midnight. You're not ready to even think of facing the morning.
 
-Perhaps you wouldn't be so wounded and fearful again if you'd realized that all games, especially the Game of Life, come with clocks.
+You reach into the game box again and pull out another piece. 
+
+Looking at it, you think that perhaps you're so wounded and fearful again because all games, especially the Game of Life, come with clocks.
 
 ## Story—The Job
 
@@ -628,21 +628,35 @@ How did they go so fast? How do I hurry up?
 
 ## Chapter 4—Sandclock: The Ever-Present Timer
 
-You fold the gameboard and put it back in the box. Air rushes up as it settles. You know it's just displaced air, but for a second it feels like the board came to life.
+By the time you finish wrapping and clean up it'll be well past midnight, and you must get some sleep. Your little monsters will be up at dawn, you know it. But now you're curious about this new piece.
 
-Now you wonder, how is this gameboard made? I mean, volcanoes, stars, everything, is made up of atoms. So how do these countless tiny atoms come together into such unique objects? Does nature have a "make a volcano" button?
+First, the table is a mess. Trying to make some space, you fold the gameboard and put it back in the box. Air rushes up as it settles in. You know it's just displaced air, but for a second it feels like the board came to life.
 
-No. Mythologies and video games have these shortcuts; reality does not. Instead, to make anything in the universe requires concentrated energy. This useful kind of energy happens when gravity, nuclear forces, and electromagnetism interact with each other and matter. When these natural forces concentrate enough matter, they can transform it, and create pockets of useful energy; like water behind a dam or ions inside a charged battery.
+You twirl the gamepiece in your hands. It's a sandclock or hourglass, but it doesn't look like it can last an hour. 
 
-But forces don't act chaotically. They follow strict rules called natural laws, which govern how energy and matter flow, concentrate, and disperse. Understanding both the forces and the laws is how we understand how nature makes everything.
+You flip it over and place it on the table. You'll go to bed when it runs out. 
 
-For example, volcanoes exist when gravity packs rock into a planet's interior, where leftover heat from its formation and radioactive decay keep it hot. Lighter, molten rock rises, finds weak points in the crust, and erupts as a volcano. In a star, gravity squeezes hydrogen so intensely that nuclear forces fuse it into helium and release immense electromagnetic radiation.
+But you wonder, how do countless tiny atoms come together into such unique objects of the universe? After all, nature doesn't have a "make a volcano" button. Mythologies, video games, and Hollywood backlots have these shortcuts; reality does not.
 
-The cycle of natural forces gathering matter, transforming, and releasing energy happens over and over according to the natural laws. Across the entire universe, that's how planets, stars, continents, and the rest of our gameboard, down to the atoms themselves, are made. 
+Everyone has bills to pay. You know that for sure. How does the universe pay for the energy to make itself?
 
-But concentrated useful energy only lasts so long. A brilliant volcano's heat slowly seeps away until it goes dormant and cold. When a mighty star burns through its fuel, it will eventually collapse, explode, or slowly fade. Natural forces organize matter, but over time matter and energy disorganize.
+You return to the rulebook to see if there are any more notes:
 
-And understanding how objects disarrange is effectively our game clock; just like an hourglass, it tells us how much time our gameboard has left.
+_When gravity, nuclear forces, and electromagnetism interact with each other and atoms, they can concentrate matter, transform it, and create pockets of useful energy. Gravity brings hydrogen together to form a star. But in doing so, it powers the nuclear fusion that creates sunlight. In nature, matter cycles endlessly, while energy flows one way, from concentrated to dispersed. That's why you always need more energy._
+
+Always another bill to pay. Sounds right to you.
+
+When you visited Hawaii, the tour guide said volcanoes exist when gravity packs rock into a planet's interior, where it's very hot. Lighter, molten rock rises, finds weak points in the crust, and erupts as a volcano. Across the universe, gravity gathering matter is how planets, stars, and continents form. 
+
+But concentrated useful energy only lasts so long. The Hawaii guide said each island drifts away from the hot spot that built it, and its volcano slowly goes cold. When a mighty star burns through its fuel, it will eventually collapse, explode, or slowly fade. Natural forces organize matter, but over time, what's organized breaks down and its energy spreads out.
+
+You look at the sandclock again and see its grains of sand slowly falling to the bottom.
+
+_Energy gets used up and things fall apart. That is the game's clock. Just like a sandclock, it tells you how much time is left._
+
+You try to make sense of this.
+
+You enter it into search and find out more details.
 
 Science calls this the second law of thermodynamics. Its measure is entropy, a quantity that describes nature's one-way tendency: energy disperses, structures break down, and things fade away over time.
 
