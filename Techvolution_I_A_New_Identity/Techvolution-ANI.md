@@ -387,7 +387,7 @@ Yet, while listening to the parents, it was clear they only cared about one thin
 
 Time to fight the Grinch and spread some cheer! 
 
-So, instead of the typical hotel stay, I got them a furnished condo with ample space for Christmas decorations. I also expedited the claim payments to quickly replace their stolen presents.
+So, instead of the typical hotel stay, I got them a furnished condo with ample space for seasonal decorations. I also expedited the claim payments to quickly replace their stolen presents.
 
 Within a few days, the family had warm bedrooms, full kitchen, glistening tree, wrapped gifts, even milk and cookies for the big guy. Everything needed to make Hallmark memories. It felt a little like I helped create the ending of _Home Alone 2_ when the McCallister family woke up to many presents in their nice hotel room.
 
@@ -399,25 +399,25 @@ As we journey to better solve our problems by updating our self-identity, I want
 
 Then I want to put you in the mind of the parent whose kids are upstairs, asleep, with dreams only a new toy can make real. Soon, they'll be running downstairs, and you fear Santa won't have much this year. It wasn't the Grinch. Or perhaps it was. After weeks of uncertainty with rumors of "restructuring," your fears have only grown louder.
 
-Every day for weeks now, you've been digging up old memories of when the DVD business vanished. Your experience and youthful energy landed you a string of jobs, from local TV production to selling soap. As your unemployment benefits ran out, you found a career in telecommunications distribution, fiber-optic cable mostly. It wasn't your beloved stories, but you find solace in knowing you help move more movies than MGM ever did.
+Every day for weeks, you've been waiting for the email to arrive from HR. A few people we'rent there anymore and you never even heard why. With each passing hour, more memories surface of when the DVD business vanished. Back then your experience and youthful energy landed you a string of jobs, from local TV production to selling soap. After your unemployment benefits ran out, you found a career in telecommunications distribution, fiber-optic cable mostly. It wasn't your beloved stories, but you find solace in knowing you help move more movies than MGM ever did.
 
-Your main customers were regional construction companies wiring new and old homes. Then, the AI boom sent data centers sprouting everywhere, and demand for fiber soared. But now AI software does much of the routing and order-taking you got so good at. With the fiber laid and the software humming, the company is—rumor has it—announcing layoffs in the new year.
+Your main customers were regional construction companies wiring new and old homes. Then, the AI boom sent data centers sprouting everywhere, and demand for fiber soared. But now AI-powered software does much of the routing and order-taking you got so good at. With the fiber laid and the software humming, the company is—rumor has it—announcing layoffs for the new year.
 
 You are Maria, with three kids asleep in their beds. One still young enough to believe in Santa, one smart enough to still fill out her list, and one kind enough to keep pretending.
 
 Carols play softly on the television. You sit at the kitchen table, buried in gifts and wrapping paper, a plate of milk and cookies for Santa by your side.
 
-You wrap and wrap. Not the new smartphone, the 3D printer, or robotics kit your kids listed on their Santa lists still stuck to your fridge. Instead, a few last-minute bargain-bin toys, padded with socks and shirts. You hope they're worthy of the milk and cookies you're now sipping and nibbling.
+You wrap and wrap. Not the new smartphone, 3D printer, or robotics kit your kids listed on the Santa lists still stuck to your fridge.Your savings are too thin, and the future too uncertain, to put all that on credit. Instead, you got a few last-minute bargain-bin toys, padded with socks and shirts. You hope they're worthy of the milk and cookies you're now sipping and nibbling.
 
-You feel like a failure. You try not to wonder who did this to you again. It's not the season for that. Or is it? As the sound of ripping tape fills the silence, you can't help wondering. Who is your enemy? Luck? Fate? Conservatives, or progressives? Government incompetence, corporate greed? Or is it you?
+You feel like a failure. You try not to wonder who did this to you again. It's not the season for that. Or is it? As the sound of ripping tape and folding paper fills the silence, you can't help wondering. Who is your enemy? Luck? Fate? Conservatives, or progressives? Government incompetence? Corporate greed? Or is it you?
 
-Someone must be. Only an enemy would drag you back into despair: the pretend confidence during yet another interview, the coupon clipping, the thankless gig work when times are extra tight. You climbed out once, but something keeps pulling you back down. Now you're in it hoping socks and colored pencils can pass as gifts from Santa.
+Someone must be. Only an enemy would drag you back into despair: the pretend confidence during yet another interview, the coupon clipping, the thankless gig work when times are extra tight. You climbed out once, but something keeps pulling you back down. And this time there are three kids to house, feed, and educate, and you're hoping socks and colored pencils can pass as gifts from Santa.
 
 Then you see some striking box art: Earth as a spiral, showing the history of your planet. Across the top, it reads _Game of Life_. You smile for the first time in days. So many memories with the spinner, the little plastic cars, the hours of smiles and laughter over so many birthdays and holidays. 
 
 The carols come back into focus.
 
-But this box is heavier than you remember, and the art is different. You'd grabbed it at the closing sale of a hobby store, assuming it was a knockoff of the classic. Now you're not so sure. You hadn't wanted anything too novel and weird. But maybe you're ready for it.
+This box is heavier than you remember, and the art is different. You'd grabbed it at the closing sale of a hobby store, assuming it was a knockoff of the classic. Now you're not so sure. You hadn't wanted anything too novel and weird. But maybe something strange and new is what this Christmas needs.
 
 You open the box. Inside are a rulebook, a gameboard, a sandclock, clay, a scoreboard, a playbook, and a pencil.
 
@@ -432,59 +432,67 @@ Hopeful, you pick up the rulebook...
 
 In large black letters the first page says "The Rules of the Game."
 
-You flip the page.
+Next page.
 
 "Imagine you are a person in a perfectly flat world. A flatland where everything is two-dimensional. This is a 2D existence. A place where you can move left, right, up, or down, but you can never jump over or drop underneath anything. In this world, there's no depth."
 
-"You will forever feel lost in this 2D world. But that doesn't mean you cannot understand it. There are laws of nature, just like the 3D universe you already know. To feel them, go to your fridge."
+"You will forever feel foreign in this 2D world. But that doesn't mean you cannot understand it. There are laws of nature, just like the 3D universe you already know. To feel them, go to your fridge."
 
 You set your cookie on a plate and quietly rise. You carry a few of the presents you've wrapped to the tree, then go to the fridge. You clear away the grocery lists, the old artwork, and the Santa lists you couldn't fill, until only your kids' school pictures remain, each in a geometric magnetic frame on the blank white door.
 
-You take a breath, and after a long exhale look at your kids' pictures. So little. They'll always be this size, filled with innocence. Instead of the tears you feared would arise, you feel resolve. You return to the rulebook. 
+You take a breath, and after a long exhale look at your kids' pictures. So little. They'll always be this size, all innocence and smiles. You expect tears, and not just over the mediocre gifts. Their future is so uncertain now. You know what that means and it sucks and it's unfair. Some tears come. But this time, you also feel resolve.
 
-"Like moving your finger on the fridge, 2D beings have no depth perception and so must feel an object to know its characteristics. Four lines and angles make a square, five a pentagon, six a hexagon, and so on into great variety. Similarly, 2D buildings have roofs, windows, and doors but like anything else, they must be felt to be known."
+You return to the rulebook.
 
-You close your eyes, and use one magnet to feel the others. Indeed, four lines and angles make a square. Six angles make a hexagon. You play around with the magnets while imagining this other world. You go back to reading.
+"Like moving your finger on the fridge, 2D beings have no depth perception and so must feel an object to know its characteristics. Four lines and angles make a square, five a pentagon, six a hexagon, and so on into great variety. Similarly, 2D buildings have roofs, windows, and doors but like everything else, they must be felt to be known."
 
-"There are no rules written here. But you can learn them: To know truth is to touch it. To fail is to investigate. To change is to live."
+You close your eyes, and use one magnet to feel the others. Indeed, four lines and angles make a square. Six angles make a hexagon. You play around with the magnets while imagining this 2D world. You go back to reading.
+
+"There are no rules written here. This is how you learn them: To know truth is to touch it. To fail is to investigate. To change is to live."
 
 That's it? Unsure of the meaning, you open up your phone and search.
 
-You find out this 2D world comes from the 1884 novel _Flatland: A Romance of Many Dimensions_. You know the book but never read it. The author, Edwin A. Abbott used it to mock the rigid hierarchy of Victorian society. In Flatland, more sides mean higher rank, from lowly triangles up to priestly circles, and the narrator is simply called A Square. Abbott's joke: Flatlanders treated their ranks as a law of nature, when they'd simply made them up.
+You find out this 2D world comes from the 1884 novel _Flatland: A Romance of Many Dimensions_. You know the book but never read it. The author, Edwin A. Abbott, used it to mock the rigid hierarchy of Victorian society. In Flatland, more sides mean higher rank, from lowly triangles up to priestly circles, and the narrator is simply called A Square. Abbott's joke: Flatlanders treated their social ranks as a law of nature, when they'd simply made them up.
 
-You feel lost. When was the last time you felt this way? You remember that one time you took a wrong turn on country back roads and stood outside your car with little gas left, watching night fall. With no data coverage, you were disoriented and a little scared. Maybe it was bad directions, maybe a needless construction site visit. Whatever the reason, you were lost. So what did you do? You looked around. Your old compass found north. Since the river was behind you, you reasoned the highway must be west.
+Looking over all the pieces, you feel lost. They're heavy and well made. Someone put a lot of thought into this, but you're not getting it.
+
+You've felt this way before. Maybe the worst was the time you took a wrong turn on country back roads and stood outside your car with little gas left, watching night fall. With no data coverage, you were disoriented and scared. Maybe it was bad directions, maybe a needless construction site visit. Whatever the reason, you were lost, and you'd seen too many movies not to imagine what could happen next.
+
+So what did you do? You yelled out the anxiety. Inside your car, of course. Then you searched the car and found an old compass. It showed you north. Since the river was behind you, you reasoned the highway must be west.
 
 And it was!
 
-When 2D creatures get lost, they must feel around to re-orient themselves and hopefully find the highway. The point is if your Square magnet was lost on the fridge, it would need to do the same. But you could simply open your eyes. Your higher perspective gives your brain more information, so you'd see its problem at once.
+If your Square magnet were lost on the fridge, you'd see its problem at once from your 3D world. The Square, though, would have to feel its way back to the highway.
 
-But in your 3D world, there's no fourth dimension to escape to. No one can lift you off the fridge to see where you went wrong. To open your eyes, you'd have to change how you read the world around you.
+But there's no fourth dimension you can rise to. No one can lift you off the fridge to see where you went wrong. You, too, must feel around, take in what's new, and change how you see the world around you.
 
-Easier said than done.
+You can't help but return to your job. You thought your work life was safe. Fiber-optic cable is the backbone of the internet! But you're lost again, looking for the highway, and this time there's no compass in the car.
 
-You thought your job was safe. Fiber-optic cable is the backbone of the internet! But, when your expectations and reality don't match, you have a choice. You can trust the stories already in your head, or you can treat being lost as an invitation: touch the world again, take in what's new, and change course.
+If this game is saying anything, it's this: read the field, make your play, and when it fails, learn and try again.
 
-In other words: read the field, make your play, and when it fails, learn and try again.
+Next page.
 
 The rulebook now says, "Compare this game to any other, like chess, and you'll notice a key difference."
 
-You open your living room bench. Inside are some games like chess and snakes and ladders. You find their little booklets. The paper is thin and the print tiny, but the rules are all there. Just a few sentences. People made these games up, so people could write down every rule.
+You open your living room bench. Inside are some games like snakes and ladders, checkers, and chess. You find their little booklets. The paper is thin and the print tiny, but the rules are all there. Just a few sentences.
 
-The rulebook adds, "The Game of Life has no written rules, and never will. There is no lost scroll to find. No obelisk with the secrets written in stone. This game is about investigation, not following rules. When your expectations are broken, you put your finger on the problem and investigate again and again until you find your way."
+The rulebook adds, "The Game of Life has no written rules, and never will. There is no lost scroll to find. No obelisk with the secrets written in stone. This game is about investigation. When your expectations are broken, you put your finger on the problem and investigate again and again until you find your way."
 
-So that's the difference. Rules people make up, like a board game's or Flatland's ranks, can be written down. Nature's can only be discovered.
+So that's the difference. Rules people make up, like a board game's or Flatland's ranks, can be written down. This game's rules, like nature's, can only be discovered.
 
-You've felt this. You never thought of it as betting your whole career on DVDs. It just felt so wonderful to research, share, and move stories. Watching your stores go empty hurt so bad. Like watching a friend go to a different table in the cafeteria. 
+You've felt this. You never thought of it as betting your whole career on DVDs, but you did. It just felt so wonderful to research, share, and move stories through a society obsessed with watching them. Then, just when everything seemed safe, your stores emptied and close friends moved on. It hurt, like watching your friend from elementary school pick a different table in the high school cafeteria.
 
-But nature doesn't care. It never asks for your input, and it never waits for your feedback. Only by investigating and feeling the pain do you uncover these rules, and there's always another layer to master.
+Back to the rulebook:
 
-You'll need to learn this game, you think. Maybe everyone does.
+"The game never asks for your input, and it never waits for your feedback. Only by investigating and feeling pain do you uncover these rules, and there's always another layer to master."
 
-When a biologist assesses a forest beside one of your construction sites, she's like you looking down at the fridge: she measures the water, the soil, and the wildlife, and sees problems coming that the players never will. At your company, decisions about who stays and who goes seem to come from rumors, stock prices, or whoever talks loudest in meetings. Nobody seems to be measuring anything as reliably as a biologist does.
+This game feels so real to you. You should learn it, you think.
 
-There don't seem to be many out-of-work squirrels. Those little buggers in your backyard feel the cold and build their nests. You feel it too, but you have to wonder if you'll still have a home in a few months to keep it out.
+It reminds you of how the biologist talks. The one who assesses the land before a construction site gets a permit. She studies her maps the way you looked down at the fridge. She measures the water, the soil, and the wildlife, and sees problems coming that the players never will. Meanwhile, at your company, decisions about who stays and who goes seem to come from rumors, stock prices, or whoever talks loudest in meetings. Nobody seems to be measuring anything as reliably as a biologist does.
 
-You're looking at a blank part of the page. Someone has written something in pencil:
+You look outside. There are squirrel nests in several of the large trees. There don't seem to be many out-of-work squirrels. Those little buggers in your backyard feel the cold and build their nests. You feel it too, but you have to wonder if you'll still have a home in a few months to keep it out.
+
+At the bottom of this page, someone has written something in pencil:
 
 _Here's what I've learned so far:_
 
@@ -500,65 +508,77 @@ Who wrote these notes? The factory? The maker? The pencil is sharp. Maybe someon
 
 Who is your enemy? You think of your list of suspects again: luck, fate, conservatives, progressives, government, corporations, yourself. If nature's laws don't care what anyone believes, maybe your enemy isn't on that list at all.
 
-You set the rulebook down and unfold the gameboard.
+With pages still to read, you set the rulebook down. You want to see what the game looks like. Where did you put that gameboard?
 
 ## Chapter 3—Gameboard: The Emergent Environment
 
-You go back to the kitchen table, sit down, and pick up your cookie. Taking a bite, you notice the treat tastes better.
+You go back to the kitchen table, sit down, and pick up your cookie. You take a bite and notice the treat tastes better.
 
-Now, you reach for the gameboard. Moving some wrapping paper and socks aside, you unfold it over the table. It's blank but for simple instructions: "close your eyes and investigate."
+You move the wrapping paper, ribbons, and socks aside and find the gameboard. You unfold it over the cramped table and take it in. You flip it over several times. 
 
-You reach out and touch it, and something appears in your mind.
+It's blank? Looking around the board you find a sentence: "Close your eyes. Investigate. See what emerges."
 
 Just like the fridge. Just like _Flatland_.
 
-You open your eyes and open your phone again. You read more about the book. In the novel, the Square can picture a 1D world of dots living along a single line, but not a world above his own, until a Sphere shows up and lifts him into 3D Spaceland. In this alien world he sees depth for the first time. When he goes home and tells his people, nobody believes him. He is imprisoned for heresy because he can’t show them the truth.
+You think about closing your eyes, reaching out, touching it, but decide to open your phone again. You read more about the book. In the novel, the Square can imagine a 1D world of dots living along a single line, but cannot imagine a higher dimension. Then a Sphere shows up and lifts him into Spaceland. In this alien world he sees the depth of a third dimension. When he goes home and tells his people, nobody believes him. He is imprisoned for heresy because he can’t show them the truth.
 
-As is so often the case, in _Flatland_, seeing is the only path to believing.
+As is so often the case, in _Flatland_ and everywhere else, experiencing is the only path to believing.
 
-With eyes open you move your finger across the blankness, and nothing happens. The surface of checkers, chess, or go is flat. You never have to imagine it, because you're the Sphere, seeing the entire playing field, all at once.
+With eyes open, you move your finger across the blank gameboard, and nothing happens. You look back at checkers and chess. They're like the fridge: flat worlds you can stand above and see all at once. This one shows you nothing.
 
-So, you close your eyes, and a hidden world appears: every board you've ever played on races across your mind. The gorgeous mountain valleys from family vacations, the eagerness of school play backstages, the fear and relief after minor earthquakes. There are so many memories, some you can control while others pop in and out of your mind.
+You close your eyes and move your finger slowly and in many directions.
 
-With eyes open, you return to the rulebook and find more notes written in its pages:
+A hidden world appears: many places race across your mind. The gorgeous mountain valleys from family vacations, frantic school play backstages, the fear and relief after minor earthquakes. There are so many memories, some you can control while others pop in and out of your mind as your finger continues to move on the board.
 
-_The laws of physics, chemistry, geology are embedded in the very fabric of existence. They make everything, from stars, to atoms, to volcanoes. There is no way to see the entire board because it is far more complex, ever-changing, and wholly unique wherever you touch it._
+Eyes open. That was neat. You return to the rulebook and find more notes written in its pages:
 
-Pondering this, you look outside. The street's lights are still on, but the bright moonlight floods the area. What a peaceful sight. You once watched a great documentary on the Moon—it's there in the sky for a reason. It likely formed about 4.5 billion years ago, when a Mars-sized planetary body collided with the early Earth.
+_The laws of physics, chemistry, geology are embedded in the very fabric of existence. Always on. Always interacting. They make everything, from stars, to atoms, to volcanoes. There is no gameboard to see because it is too complex, ever-changing, and wholly unique wherever a single person touches it._
 
-The huge collision blasted molten debris from both worlds into orbit, where gravity slowly pulled it together into our Moon. Yet, despite its massive size, this collision was controlled by the same natural laws at work right now, in this kitchen.
+Pondering this, you look outside. The street's lights are still on, but the bright moonlight floods the area. What a peaceful sight. You once watched a great documentary on the Moon. It likely formed something like 4.5 billion years ago, when a Mars-sized planetary body collided and merged with the early Earth.
 
-You drop a pair of socks on the table. Same law, same kitchen. Someday, mothers on the Moon will be up this late too, you're sure of it. It makes you smile. You're not totally alone.
+The huge collision blasted molten debris from both worlds into orbit, where gravity slowly pulled it together into our Moon. 
 
-You close your eyes again and touch the gameboard, and the Moon appears in your mind. You know there are many moons in the solar system. Ours is significant because of our interactions with it. It moves our tides, lights the night, helped our ancestors keep time, and could one day be colonized. These opportunities and obstacles in our path transform it from a distant object into a factor in our survival.
+You toss two bundles of socks at each other, and they ricochet in different directions. A tiny collision, but the same laws are in action.
 
-That’s what makes the gameboard emergent. Simple natural laws build a complex world, and that world becomes your board when you interact with it. That's why no two people stand on the same board: the same tornado can flatten one house and leave its neighbor untouched. No one caused it. There's no one to blame for the hail or a cold winter night either. Every gameboard is unique and often surprising.
+Universal laws are comforting. Someday, mothers on the Moon will be up this late too, you're sure of it. It makes you smile. You're not totally alone.
 
-Your mind flutters around some more trivia from some recent podcasts. Some of the gameboard's biggest moves happen unimaginably far away. There's a 2025 study suggesting that two of Earth's mass extinctions, about 445 million years ago and 372 million years ago, may have been triggered by nearby stars exploding as supernovas. The blasts could have thinned the ozone layer that shields Earth, leaving life exposed to the Sun's harmful ultraviolet light.
+You close your eyes again and touch the gameboard, and the Moon appears in your mind. You know there are many moons in the solar system. Ours is significant because it moves our tides, lights the night, helped our ancestors keep time, and is set to be colonized.
 
-You stare at the blank white gameboard, then look through your window again.
+The Moon touches you, the way you touch the board. The way these socks touch the table. The way this cookie touches your taste buds. Still soft and yummy.
 
-One of those twinkling lights shining in the night sky might be too far away to ever matter. Or it could wipe out most species on Earth, sending life back many spaces toward the game's starting line.
+That’s what makes the gameboard emergent. Simple natural laws build a complex world of homes, volcanoes, moons, and that world becomes your board when you interact with it. No two people stand on the same board. The same earthquake can crack one house and leave its neighbor untouched. No one sent it. That's why the gameboard is blank. It's unique and different for everyone.
 
-The gameboard is variable. It could be a supernova trillions of kilometers away, a home kitchen you still need to clean up, or it could be the cold of night closing in on you on a dark country road.
+Your mind flutters around some more trivia from some recent podcasts. Some of the gameboard's biggest moves happen unimaginably far away. There's a study suggesting that two of Earth's mass extinctions hundreds of millions of years ago may have been triggered by supernovas that thinned the ozone layer that shields Earth, leaving life exposed to the Sun's harmful ultraviolet light.
 
-In a vast universe, the factors that can shape human survival are nearly endless. That's why our ability to perceive our environment, our gameboard, matters so much.
+You stare at the blank white gameboard, then look through your window again. Talk about perspective and not knowing what's to come.
 
-This brings you back to Flatland. Your board is unique, and so is everyone else's. No one can know your situation unless you explain it, so in a way, you'll always be a Square describing a world only you can see. But first, you'd have to be your own Sphere and see your board clearly.
+One of those twinkling lights shining in the night sky might be too far away to ever matter. Or it could kill so many species that life moves back toward the starting line.
+
+The gameboard could be a supernova trillions of kilometers away, the cold of night closing in on you on a dark country road, or a home kitchen you still need to clean up.
+
+The gameboard could be anything. That's why our ability to perceive our environment, our gameboard, matters so much.
+
+The rulebook's words come back to you:
+
+"To know truth is to touch it. To fail is to investigate. To change is to live."
+
+You think about Flatland again. Living in the same dimension doesn't mean others will see what you see. Your board is unique, and so is everyone else's. In a way, you'll always be a Square describing a world only you can see.
 
 You see another note in the rulebook:
 
-_What we already know was shaped by older boards. The past is a starting point, not a map to the future. The creatures that survive keep sensing the board in front of them._
+_Our knowledge was shaped by older boards. The past is a starting point. The creatures that survive sense the board in front of them._
 
-You think right away how you knew the last board brilliantly. You had the world on a string in your DVD warehouses.
+You think right away about your DVD warehouses. You knew them so well. And didn't understand how fast they went away.
 
 Now, the pain of making this mistake again, of being caught off guard by another job loss, brings back your grief. You close your eyes and touch the board again. You see shopping trips, decorating trees, school dances, road trips, and your most beloved memory: making popcorn, cuddling up, and picking a DVD for movie night. But the memories fade, one by one, and the board goes quiet. They were real but are now just a mixture of painful and happy memories; boards from the past your kids will never share.
 
-With eyes open, you look back at the fridge, at your three kids' faces. On the stove behind them, the clock reads one hour before midnight. You're not ready to even think of facing the morning.
+With eyes open, you look back at the fridge, at your three kids' faces. On the stove behind them, the clock says it's almost midnight. You're not ready to even think of facing them in the morning.
+
+This game seems fun. It's interesting. If you keep learning it, you can play it with them. But there isn't much time left to clean this messy house, wrap the gifts, and learn all of it.
 
 You reach into the game box again and pull out another piece. 
 
-Looking at it, you think that perhaps you're so wounded and fearful again because all games, especially the Game of Life, come with clocks.
+Holding this new piece, you think that perhaps you're so wounded and fearful again because all games, especially the Game of Life, come with countdowns.
 
 ## Story—The Job
 
@@ -628,29 +648,25 @@ How did they go so fast? How do I hurry up?
 
 ## Chapter 4—Sandclock: The Ever-Present Timer
 
-By the time you finish wrapping and clean up it'll be well past midnight, and you must get some sleep. Your little monsters will be up at dawn, you know it. But now you're curious about this new piece.
+Your little monsters will be up at dawn, you know it. But what's this new piece of the game?
 
-First, the table is a mess. Trying to make some space, you fold the gameboard and put it back in the box. Air rushes up as it settles in. You know it's just displaced air, but for a second it feels like the board came to life.
+First, the table is a mess. Trying to make some space, you fold the gameboard and put it back in the box. Air rushes up as it settles in. You know it's just moving air, but for a second it feels like the board came to life.
 
-You twirl the gamepiece in your hands. It's a sandclock or hourglass, but it doesn't look like it can last an hour. 
+You twirl the piece in your hands. It's a sandclock, an hourglass, but it doesn't look like it could last an hour. You flip it over and set it on the table. You'll go to bed when it runs out.
 
-You flip it over and place it on the table. You'll go to bed when it runs out. 
-
-But you wonder, how do countless tiny atoms come together into such unique objects of the universe? After all, nature doesn't have a "make a volcano" button. Mythologies, video games, and Hollywood backlots have these shortcuts; reality does not.
-
-Everyone has bills to pay. You know that for sure. How does the universe pay for the energy to make itself?
+Watching the sand fall, you wonder how countless tiny atoms come together to make a timepiece, or to make and remake your gameboard. Nature doesn't have a "make a volcano" button. Mythologies, video games, and Hollywood backlots have those shortcuts; reality does not. So where does the universe get the energy to make itself? Everyone has bills to pay, you know that for sure. What powers the Game of Life?
 
 You return to the rulebook to see if there are any more notes:
 
-_When gravity, nuclear forces, and electromagnetism interact with each other and atoms, they can concentrate matter, transform it, and create pockets of useful energy. Gravity brings hydrogen together to form a star. But in doing so, it powers the nuclear fusion that creates sunlight. In nature, matter cycles endlessly, while energy flows one way, from concentrated to dispersed. That's why you always need more energy._
+_Useful energy, like fire, is rare. So is organized matter, like a volcano. Nature's forces have to pull matter together to make either one. Neither lasts forever because energy flows one way, from concentrated to spread out. Up close, a star is blazing sunlight that can spread warmth and illuminate a planet. From far away, that same light is only a twinkle in a black sky. To make a volcano, a building, or a person, and to keep it going, you need a constant supply of new energy._
 
 Always another bill to pay. Sounds right to you.
 
-When you visited Hawaii, the tour guide said volcanoes exist when gravity packs rock into a planet's interior, where it's very hot. Lighter, molten rock rises, finds weak points in the crust, and erupts as a volcano. Across the universe, gravity gathering matter is how planets, stars, and continents form. 
-
-But concentrated useful energy only lasts so long. The Hawaii guide said each island drifts away from the hot spot that built it, and its volcano slowly goes cold. When a mighty star burns through its fuel, it will eventually collapse, explode, or slowly fade. Natural forces organize matter, but over time, what's organized breaks down and its energy spreads out.
+You've seen it happen. On your trip to Hawaii, the guide said the islands ride slowly over a hot spot deep in the Earth. While an island sits above it, lava keeps building the mountain. Once it drifts past, the deliveries of energy stop. The volcano goes cold, and the wind and waves start wearing it down.
 
 You look at the sandclock again and see its grains of sand slowly falling to the bottom.
+
+The rulebook note continues:
 
 _Energy gets used up and things fall apart. That is the game's clock. Just like a sandclock, it tells you how much time is left._
 
@@ -658,29 +674,36 @@ You try to make sense of this.
 
 You enter it into search and find out more details.
 
-Science calls this the second law of thermodynamics. Its measure is entropy, a quantity that describes nature's one-way tendency: energy disperses, structures break down, and things fade away over time.
+A Wikipedia article comes up for the second law of thermodynamics. Its measurement is entropy, a quantity that describes nature's one-way tendency: energy disperses, structures break down, and things fade away over time.
 
-In a way, entropy is the other half of the universe's accounting of energy. If we imagine that gravity and nuclear forces gather energy, we can think of entropy as spending it. Nothing forbids atoms from staying arranged as mountains or sandcastles. But as time passes and wind storms, ocean waves, and car crashes happen, there are vastly more ways for atoms to scatter than stay organized. There are only a few ways for sand to make a castle, but nearly infinite ways to arrange sand on a beach. Anything that stays organized is beating staggering odds but ultimately will lose the fight.
+Done reading that, you click the first search article "Explaining Entropy".
 
-To see what those odds do to a whole planet, compare these two.
+"Think of nature's forces as gathering matter until it releases energy, the way gravity gathers hydrogen to make a star. Entropy is that energy being spent. Nothing forbids a star from lasting forever, or sandcastle from standing forever. But as time passes and wind storms, ocean waves, and car crashes happen and there are only a few ways for sand to make a castle, but nearly infinite ways to arrange sand on a beach. So without fresh energy to hold it together the star, the sandcastle, anything organized falls apart over time."
 
-Earth and Mars were once about the same. Their cores were molten. They had protective magnetospheres. Their atmospheres were thick with gases. Liquid water flowed in rivers as volcanoes shaped the landscape. Unlike some planets Mars and Earth were far from bland or boring. Each had the energy to organize objects into cool physical, chemical and geological features like mountains, lakes, and atmosphere. The forces of nature created two relatively similar planets.
+You say the words "over time" while looking at the sand dropping in the sandclock. Your getting a clearer picture of the Game of Life. That's why the sandclock is glass. It organizes sand to make it useful as a clock.
 
-But entropy is always there, so it went to work on both.
+You click another article "The Tale of Two Entropy's":
 
-On the surface, freezing water and windstorms wear down mountains, and sunlight dries up wetlands. Deep below, the core slowly loses its heat, and its molten metal eventually stops churning. Once it cools enough, the planet's magnetic shield fails, and the solar wind strips away its atmosphere. All of this turns a planet still and motionless, like Mars today. The Red Planet is much smaller than Earth, so its core cooled faster, its shield failed many eons ago, and its atmosphere was all but washed away. There are little to no volcanic eruptions because there is not enough heat in the core to build up the energy for it.
+"To see entropy at work compare these two planets.
 
-Mars shows a world of increasing uniformity and less organization. But Earth still has much of everything because our core is still very hot, so it gives us the heat and magnetic protection from the Sun's damaging charged particles. Billions of years from now, the heat will run out, the magnetosphere will die, and the natural forces via wind, rust, and radiation will grind it down. Long before that, and a billion years from now, the Sun's rising brightness will make Earth unlivable anyway.
+Four billion years ago, Earth and Mars could have passed for siblings. Both had hot, churning cores. Both had volcanoes shaping the land, thick air overhead, and rivers cutting through valleys. Each could supply the energy to keep building and rebuilding its mountains, valleys, oceans, and lakes.
 
-The point is, neither Mars nor Earth will ever return to its former glory.
+Entropy is everywhere and so went to work on both. Mars is much smaller, so it lost its heat faster. As its core slowed, its magnetic shield failed, and allowed solar wind to strip most Martian air away. The rivers dried up. The volcanoes went quiet. With little energy left to build new mountains, wind and dust have been wearing down the old ones ever since. Mars is nearly dead now and will only get deader over time.
 
-That is why entropy is often associated with the arrow of time. Events in the universe can only happen once. Meaning a volcano's explosive eruption will never spontaneously reverse itself, the same way a pot of coffee will never un-mix to its original milk, bean, and sugar parts.
+Not Earth. Our planet is still hot inside, so it keeps its volcanoes, its shield, and its oceans. Poor Mars. It didn't do anything wrong. But it is boring and lifeless while Earth has another billions years of energy ahead.
 
-All this means there is no going back. So, every place in the universe is unique because every moment will never be repeated.
+This is why entropy is often called the arrow of time. A volcano never un-erupts. A pot of coffee never un-mixes into coffee, milk, and sugar. There's no going back, so every moment happens only once. Put that one-way time together with the three dimensions of space, and physicists call it spacetime."
 
-Physicists call the board and the clock together spacetime. This term combines the three dimensions of space we saw in Spaceland (length, width, height) with the dimension of time into a single, interconnected four-dimensional continuum.
+You look at Santa's plate. Those crumbs won't be turning back into cookies, either.
 
-While the gameboard can tell you where you are, the game clock says when you exist. Combining the two makes every second you live, whether it's a walk in the park or reading this page, totally unique. The gameboard and game clock are forever emergent and relative to where and when you exist in the universe.
+That's it!
+
+That's the other reason the gameboard was blank. The board can show you where you are. Only the clock can tell you when. Put them together and you get this kitchen, on this Christmas Eve, and never again will you be in this moment.
+
+Now looking at the tree. Now looking at the half-empy pantry. Now looking at the...raccoon outside. 
+
+Everything has a clock running out of sand.
+
 
 The arrow of time is what Maria needed to learn. She was surrounded by awards, titles, mind share, and other elements of human mythology. These made it seem the DVD business was solid. The physics said its moment in time was always going to be limited.
 
@@ -705,6 +728,8 @@ Unlike in chess, our board is always changing under our feet. Time itself is a c
 And this reveals the ultimate puzzle: in a universe that disperses the energy forming planets and stars, what kind of thing can work against this tide? What kind of thing can harvest energy faster than entropy removes it?
 
 The answer is something the universe had not produced before—until it did.
+
+- she turns the sandclock over to reverse entropy and give herself more time.
 
 ## Chapter 5—Clay: What Life Is, The Creator of Players
 

@@ -6838,3 +6838,7 @@ Take the tasks your job is made of and try them with AI. Where it does a task fa
 Some of these playbooks are brilliant, but all are imperfect, and none fits every field of play.
 
 ===
+
+But, this game is saying when your expectations and reality don't match, you have a choice. You can trust the stories already in your head, or you can treat being lost as an invitation: touch the world again, take in what's new, and change course.
+
+===
