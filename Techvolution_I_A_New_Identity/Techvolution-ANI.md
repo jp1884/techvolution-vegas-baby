@@ -652,86 +652,94 @@ Your little monsters will be up at dawn, you know it. But what's this new piece 
 
 First, the table is a mess. Trying to make some space, you fold the gameboard and put it back in the box. Air rushes up as it settles in. You know it's just moving air, but for a second it feels like the board came to life.
 
-You twirl the piece in your hands. It's a sandclock, an hourglass, but it doesn't look like it could last an hour. You flip it over and set it on the table. You'll go to bed when it runs out.
+You twirl the piece in your hands. It's a sandclock, an hourglass, but smaller. You flip it over and set it on the table. You'll go to bed whenever it runs out.
 
-Watching the sand fall, you wonder how countless tiny atoms come together to make a timepiece, or to make and remake your gameboard. Nature doesn't have a "make a volcano" button. Mythologies, video games, and Hollywood backlots have those shortcuts; reality does not. So where does the universe get the energy to make itself? Everyone has bills to pay, you know that for sure. What powers the Game of Life?
+Watching the sand fall, you wonder how countless tiny atoms come together to make a timepiece, or for that matter, to make and remake your entire gameboard. Nature doesn't have a "make a volcano" button any more than it has a "make a home" button. Mythologies, video games, and Hollywood backlots have those shortcuts; reality does not. So where does the universe get the energy to make itself? What powers the Game of Life?
 
 You return to the rulebook to see if there are any more notes:
 
-_Useful energy, like fire, is rare. So is organized matter, like a volcano. Nature's forces have to pull matter together to make either one. Neither lasts forever because energy flows one way, from concentrated to spread out. Up close, a star is blazing sunlight that can spread warmth and illuminate a planet. From far away, that same light is only a twinkle in a black sky. To make a volcano, a building, or a person, and to keep it going, you need a constant supply of new energy._
+_A star's blazing sunlight can warm and light an entire planet. But from far away, that same light is only a twinkle in a black sky. That's because energy flows one way, from concentrated and useful to spread out and useless. So useful energy is rare. And never forget: it takes energy to make anything, whether a volcano, a building, or a person, and more energy to keep it going. Because energy is rare, so is anything made with it. That's why you always need a new supply of energy, and it's never easy to get._
 
-Always another bill to pay. Sounds right to you.
+Even the universe has bills to pay. Sounds about right to you.
 
-You've seen it happen. On your trip to Hawaii, the guide said the islands ride slowly over a hot spot deep in the Earth. While an island sits above it, lava keeps building the mountain. Once it drifts past, the deliveries of energy stop. The volcano goes cold, and the wind and waves start wearing it down.
+You've seen this before. On your trip to Hawaii, the guide said the islands ride slowly over a hot spot deep in the Earth. Lava spews up until it makes an island. Once the island drifts past, the deliveries of energy stop. The volcano goes cold, and the wind and waves start wearing the once mighty island down.
 
-You look at the sandclock again and see its grains of sand slowly falling to the bottom.
+You look at the sandclock again. The rulebook note continues:
 
-The rulebook note continues:
+_As energy gets used up, things fall apart. That is the game's clock. Just like a sandclock, it tells you how much time is left._
 
-_Energy gets used up and things fall apart. That is the game's clock. Just like a sandclock, it tells you how much time is left._
+You search up this phrase "how much time is left." A Wikipedia article comes up for the second law of thermodynamics. Its measurement is entropy, which describes nature's one-way tendency to dismantle: energy disperses, structures break down, and things fade away over time.
 
-You try to make sense of this.
+Done reading that summary, you click the first search article "Explaining Entropy".
 
-You enter it into search and find out more details.
+"Think of a nice sandcastle on a beach. Somebody put energy into this sand to turn it into a castle. Nothing forbids the sand from staying that way. But as time progresses and the wind blows and the waves roll in it will eventually turn back into a beach. It turns out, over time, there are only a few ways for sand to make a castle, but nearly endless ways for it to make a beach. So without fresh energy, like somebody coming to repair it to hold it together, anything organized falls apart over time."
 
-A Wikipedia article comes up for the second law of thermodynamics. Its measurement is entropy, a quantity that describes nature's one-way tendency: energy disperses, structures break down, and things fade away over time.
+"Over time," you say aloud, watching the grains drop in the sandclock. The glass makes sense now. It keeps the sand organized, so it can work as a clock.
 
-Done reading that, you click the first search article "Explaining Entropy".
+You click another article, "The Tale of Two Planets and One Entropy":
 
-"Think of nature's forces as gathering matter until it releases energy, the way gravity gathers hydrogen to make a star. Entropy is that energy being spent. Nothing forbids a star from lasting forever, or sandcastle from standing forever. But as time passes and wind storms, ocean waves, and car crashes happen and there are only a few ways for sand to make a castle, but nearly infinite ways to arrange sand on a beach. So without fresh energy to hold it together the star, the sandcastle, anything organized falls apart over time."
+"Four billion years ago, Earth and Mars could have passed for siblings. Both had hot, churning cores, volcanoes, thick air, and rivers cutting through valleys. But Mars is much smaller, so it lost its heat faster. Its core stopped churning, its magnetic shield failed, and the solar wind stripped most of its air away. Its rivers dried up. Its volcanoes went quiet. Mars is nearly dead now and will only get deader over time. Earth is still hot inside, with another billion good years ahead."
 
-You say the words "over time" while looking at the sand dropping in the sandclock. Your getting a clearer picture of the Game of Life. That's why the sandclock is glass. It organizes sand to make it useful as a clock.
+Poor Martians, you think.
 
-You click another article "The Tale of Two Entropy's":
+The article goes on: "This is why entropy is often called the arrow of time. A volcano never un-erupts. A pot of coffee never un-mixes into coffee, milk, and sugar. There's no going back, so every moment happens only once. Put that one-way time together with the three dimensions of space, and physicists call it spacetime."
 
-"To see entropy at work compare these two planets.
+Spacetime. It sounds like Spaceland. So there is a fourth dimension after all.
 
-Four billion years ago, Earth and Mars could have passed for siblings. Both had hot, churning cores. Both had volcanoes shaping the land, thick air overhead, and rivers cutting through valleys. Each could supply the energy to keep building and rebuilding its mountains, valleys, oceans, and lakes.
-
-Entropy is everywhere and so went to work on both. Mars is much smaller, so it lost its heat faster. As its core slowed, its magnetic shield failed, and allowed solar wind to strip most Martian air away. The rivers dried up. The volcanoes went quiet. With little energy left to build new mountains, wind and dust have been wearing down the old ones ever since. Mars is nearly dead now and will only get deader over time.
-
-Not Earth. Our planet is still hot inside, so it keeps its volcanoes, its shield, and its oceans. Poor Mars. It didn't do anything wrong. But it is boring and lifeless while Earth has another billions years of energy ahead.
-
-This is why entropy is often called the arrow of time. A volcano never un-erupts. A pot of coffee never un-mixes into coffee, milk, and sugar. There's no going back, so every moment happens only once. Put that one-way time together with the three dimensions of space, and physicists call it spacetime."
-
-You look at Santa's plate. Those crumbs won't be turning back into cookies, either.
+You look at Santa's plate. Those crumbs won't be turning back into cookies. Making more takes energy and willpower you don't have tonight.
 
 That's it!
 
-That's the other reason the gameboard was blank. The board can show you where you are. Only the clock can tell you when. Put them together and you get this kitchen, on this Christmas Eve, and never again will you be in this moment.
+The sandclock isn't only counting minutes, like the clock on your stove. The sand on top can still fall. It is useful. The sand at the bottom is done and useless. The clock is showing you how much useful energy is left to spend.
 
-Now looking at the tree. Now looking at the half-empy pantry. Now looking at the...raccoon outside. 
+Time is energy. And like money, it's always running out.
+
+That's the other reason the gameboard was blank. The board can show you where you are. Only the clock can tell you when. Put them together and you get this kitchen, on this Christmas Eve, and you'll never be in this moment again.
+
+Now you're looking at the tree. Now at the half-empty pantry. Now at the...raccoon outside.
 
 Everything has a clock running out of sand.
 
+And now is the only place you can ever stand. You can't rise above it to see what's coming. You can't travel forward or back in time. You're stuck inside it, and like the Square in Flatland, you can only feel your way forward.
 
-The arrow of time is what Maria needed to learn. She was surrounded by awards, titles, mind share, and other elements of human mythology. These made it seem the DVD business was solid. The physics said its moment in time was always going to be limited.
+Darn it.
 
-Like everything else, the DVD was an arrangement held together by constant work—pressing plants running, trucks moving, shelves restocked, stores staffed, customers visiting. Stop pouring energy into any of it and the whole thing comes apart. Streaming carried the same movie for less work. One example, Blockbuster alone had 60,000 workers with thousands of rental stores. Netflix has about 15,000 workers and runs on multiple contracted huge data centers. Lots of work to create and maintain, but still far less than the DVD. Such is the difference between physical transport versus digital.
+This is a weird way of thinking of your life. Just feeling your way forward. But it's also honest. Sobering. Like your doctor talking about your blood test.
 
-In a universe where energy is limited, the thing that takes up less has a far better chance of existing into the future.
+It is what it is.
 
-The game clock runs on every arrangement we build. A coal town is a town because coal is worth digging; the school, the diner, and the hardware store are all downstream of coal's ability to energize a nation. A local newspaper was printing presses, delivery routes, and classified ads that paid for the newsroom, until the lucrative classifieds moved online and the newsroom lost what fed it.
+Keeping DVDs alive took constant work: pressing plants running, trucks moving, shelves restocked, stores staffed. Stop pouring energy into any of it, and the whole thing comes apart. Streaming delivered the same movie with far less work. But all you saw were the award shows, the next big release, and the nice bonus checks.
 
-None of these were destroyed in an attack. The energy holding them together either ran out, like a star, or found an easier path, like lava finding a new vent.
+Nobody attacked the DVD. Nobody attacked the horse and carriage or the steamship, either. The energy just found an easier path, like hot lava finding a new weak spot in Earth's crust.
 
-Remember the question we started with: who is our common true enemy? Not the other party, the other job, or the other side. It's the sandclock. Entropy is the one law of nature that puts a timer on everything we build and everyone we love. It can never be argued with. It's what gives our choice its consequence.
+It was what it was.
 
-That clock is running on your arrangement too. So run the test. What does it cost in energy to keep your lifestyle running: the roadways, the car, the commute, the office, the house? And what would it cost something else, perhaps AI, or something else entirely, to do the same job?
+You think of your suspects. Conservatives, progressives, the government, your company. Every one of them is racing the same sand.
 
-You don't need a prediction. You need the number: the energy it takes to build, run, and repair each arrangement. How much energy does a day of driving to the office burn, compared with the other options? Add up one month: gas, electricity, heating, transit fares. That's a first rough count of what your arrangement costs to keep running. Businesses take inventory of their equipment and track its lifespan and value. Homeowners don't do it often enough, and workers rarely do it for the skills and tools their paycheck depends on.
+So this is who you've been playing against. This little glass thing on your kitchen table. The clock on your stove while you're trying to make lunches before the bus shows up. Finding enough fiber in the warehouse to meet the delivery in time. The sandclock is always there, putting a timer on everything you build and everyone you love.
 
-So, will today's power-hungry AI take your job? Compare what it costs AI to do your work with what it costs you, and you'll get a clearer answer than hope or fear can give you, especially since AI chips may well follow the same efficiency gains that moved massive computers onto desks, then laps, and finally into pockets.
+Everything only has so many grains of sand left.
 
-Unlike in chess, our board is always changing under our feet. Time itself is a constraint: organized structures—volcanoes, sandcastles, pyramids, tanks of gas—disperse unless energy is invested to maintain them. We can emulate this game clock with sandclocks or timepieces. Each tells us how much time we have before entropy disperses the order if no work is done to maintain it.
+You look at the sandclock again. It's run out. That was the deal. Time to quickly wrap everything and go to bed.
 
-And this reveals the ultimate puzzle: in a universe that disperses the energy forming planets and stars, what kind of thing can work against this tide? What kind of thing can harvest energy faster than entropy removes it?
+But something bothers you. If everything runs down, why are you here? Why are three kids asleep upstairs? Something must be able to gather energy faster than it slips away.
 
-The answer is something the universe had not produced before—until it did.
+You have a bit more energy now. It must be the milk and cookies. You reach into the jar for more. Empty. Your little monsters got to them first. They always do. You smile.
 
-- she turns the sandclock over to reverse entropy and give herself more time.
+A mother of three can whip up a batch in minutes. Out come the bowls, whisk, flour, eggs, and this time, some vanilla and chocolate chips. You hear the carols again.
+
+You want more time to figure this game out. You reach over and turn the sandclock.
+
+The sand begins to fall again.
+
+Soon, the dough is coming together in your hands. Soft. Shapeless. You look over at the next piece in the box.
+
+You chuckle. You already know this game piece quite well.
 
 ## Chapter 5—Clay: What Life Is, The Creator of Players
+
+- "The answer is something the universe had not produced before—until it did."
+
 
 You twirl the small sandclock in your hand. Sand goes from one side to the other. You realize just how many grains of sand there are, and just how many variations of "sand" there really are.
 
