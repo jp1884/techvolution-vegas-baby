@@ -6842,3 +6842,10 @@ Some of these playbooks are brilliant, but all are imperfect, and none fits ever
 But, this game is saying when your expectations and reality don't match, you have a choice. You can trust the stories already in your head, or you can treat being lost as an invitation: touch the world again, take in what's new, and change course.
 
 ===
+
+Most people know Albert Einstein's equation E = mc². This revolutionary equation says "Energy equals mass times the speed of light squared", which when doing the math means even a small amount of matter (mass) stores an enormous amount of energy. More importantly, this equation says in the right circumstance (like inside stars), matter and energy can be converted into each other.
+
+Scientifically there is no direct link between entropy and Einstein's equation, but noting mass and energy equivalency helps us understand a crucial point. As entropy degrades objects into uniformity, energy is never created or destroyed, but just moved around into different states of radiation (light) or matter.
+
+===
+
