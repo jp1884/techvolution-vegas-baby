@@ -450,7 +450,7 @@ You close your eyes, and use one magnet to feel the others. Indeed, four lines a
 
 "There are no rules written here. This is how you learn them: To know truth is to touch it. To fail is to investigate. To change is to live."
 
-That's it? Unsure of the meaning, you open up your phone and search.
+That's it? Unsure of the meaning, you open up your tablet and search.
 
 You find out this 2D world comes from the 1884 novel _Flatland: A Romance of Many Dimensions_. You know the book but never read it. The author, Edwin A. Abbott, used it to mock the rigid hierarchy of Victorian society. In Flatland, more sides mean higher rank, from lowly triangles up to priestly circles, and the narrator is simply called A Square. Abbott's joke: Flatlanders treated their social ranks as a law of nature, when they'd simply made them up.
 
@@ -520,7 +520,7 @@ It's blank? Looking around the board you find a sentence: "Close your eyes. Inve
 
 Just like the fridge. Just like _Flatland_.
 
-You think about closing your eyes, reaching out, touching it, but decide to open your phone again. You read more about the book. In the novel, the Square can imagine a 1D world of dots living along a single line, but cannot imagine a higher dimension. Then a Sphere shows up and lifts him into Spaceland. In this alien world he sees the depth of a third dimension. When he goes home and tells his people, nobody believes him. He is imprisoned for heresy because he can’t show them the truth.
+You think about closing your eyes, reaching out, touching it, but decide to open your tablet again. You read more about the book. In the novel, the Square can imagine a 1D world of dots living along a single line, but cannot imagine a higher dimension. Then a Sphere shows up and lifts him into Spaceland. In this alien world he sees the depth of a third dimension. When he goes home and tells his people, nobody believes him. He is imprisoned for heresy because he can’t show them the truth.
 
 As is so often the case, in _Flatland_ and everywhere else, experiencing is the only path to believing.
 
@@ -853,38 +853,133 @@ You sign it the same way: "6, 9, 15."
 You put the pencil down, turn the sandclock, and reach for the scoreboard.
 
 
-
 <!-- idea: integrate life turns regular mass to biomass, to increase the field of play, and players. so, life can never use water, but only make-use of, or make-waste, and therefore expand its range or see it dwindle. input the concept of equilibrium. This virus is an example. It succeeded in finding a host, replicating itself, and so will be in the future. While you may complain, that hot chicken soup you're about to have was once a lifeform, and you're using it to stay alive and keep your genes around to hopefully pass your genes into the future. Hopefully that poultry had kids, or close cousins, before it died for you. (implement in later chapter in ecosystem expansion, technomass, or the transition from biology to technology) -->
+
 
 ## Chapter 6—Scoreboard: What Evolution Is, The Editor of Players
 
-You've got the Game of Life at your feet. The pieces look different to you now. The rulebook, gameboard, sandclock, and modeling clay are no longer gifts filled with wonder, but objects animated by the energy of purpose.
+You close the oven door. Looking at the new batch you tell yourself they'll be even better this time.
 
-You want to play it. Are you ready? Let's press the start button!
+Taking a long breath, you assess your home while drinking the last of Santa's milk. Twenty years of work and you made this place yourself. Not too bad, you think.
 
-Not so fast. Playing isn't winning. Before you venture onto your gameboard, let's learn what puts creatures on the scoreboard.
+The natural tree is glowing. The smell of evergreen is wonderful, especially mixed with fresh cookie aroma. The banisters have the lights and ribbons. Add the carols, and it's a Hallmark set.
 
-Just now you cough. It's small and almost goes unnoticed like a blink, breath, or other autonomic function. But alarm bells ring with this cough because it comes with a scratchy pain in your throat.
+Well, there's the general terrible mess of course. You have a real family so it's hard to meet the movie magic exactly. There's the shoe pile at the door, sports bags in the "place" in the corner, the kitchen table still has too many unwrapped gifts on it. You grab another shirt and belt to wrap. By now, you can do this blindfolded, so while ripping tape and folding paper, you are actually looking at the gamepieces.
 
-You know right away. Excitement kept you up too late last night. With so little sleep your immune system couldn't keep infection at bay. And now you're sick.
+You want to play with them.
 
-Viruses are tiny little things. Some biologists don't consider them to even be alive, still they are not much different from any other player in our understanding of the Game of Life. They are still bits of clay looking for the energy needed to stay in the game. Their strategy is simpler than most: forgo reproductive parts and instead invade another creature and hijack its cells in order to self-replicate.
+Just now you cough. It's small and almost goes unnoticed like a sneeze, but alarm bells ring because this cough comes with a scratchy pain in your throat.
 
-Viruses are far smaller, and simpler, than the animals, plants, even bacteria they exploit. Even with this difference in size and abilities, your virus got itself on the scoreboard at your expense.
+You know right away. Anxiety has kept you up too late for too many nights. And now you're getting sick. You think, fricking viruses. Little parasites, living off your energy.
 
-Why?
+Wait. They need energy, too. They're tiny and simple, but also playing the game.
 
-Not because it hurt you. Viruses don't want to harm their hosts; it just happens when a host can't replace its lost cells faster than the virus copies itself. Your virus scored because of that cough. Every cough sends its copies out to find new hosts. That's what counts: not a short feast, but kids that carry on with a good chance of doing it all over again.
+You reflect as you put the kettle on for tea and honey, find the zinc and vitamin C, and wash your hands. When you organize the game pieces, you see the scorecards and wonder: how does a virus score?
 
-Kids are the points that put players on the scoreboard in the Game of Life.
+You pick up and read the scorecard.
 
-Usually kids means direct offspring like progeny virions for viruses, saplings for trees, and children for mammals. But many species support the next generation in other ways via cooperative breeding (wolf packs, human extended families) or eusociality (ant colonies, bee hives).
+The first sheet has one line: "Players score points with kids."
 
-Kids are valuable because of the other game pieces. The gameboard always changes while the game clock always ticks away. To overcome these challenges, life, the creator of players, continually needs new ones.
+You fight a cough down as you flip through the rest. They all say the same thing.
 
-And new doesn't just mean more. The recipe for every player's clay is written in genes, made of DNA or its simpler cousin, RNA. When kids are made, genes get shuffled, and now and then one mutates, so almost every kid carries a new combination.
+Not happiness, title, wealth? Kids are points? How does that work?
 
-This is pivotal. We know every time and place in the universe is unique, that's why life shuffles its genes, grows novel forms, and travels the environment. The Game of Life is about matching the unique requirements of the environment with the unique abilities of a lifeform.
+You look in the rulebook notes:
+
+_The game doesn't score like a teacher. It only counts. For a virus, copies are kids. For a tree, kids are saplings. For you, they're children. And some players score by helping raise the family's young, like a worker bee, a wolf in the pack, or a devoted aunt._
+
+So that's how life tells a good cookie from a bad one. It doesn't taste them. Like in a good bakery, the good ones just get made more often.
+
+So you have three points? Then your mom has seven, counting grandkids. By morning, the virus in your throat could have millions.
+
+Not if you can help it. Your kids may be getting a bad Christmas, but they won't be sick. You clear the table fast and start disinfecting. Save the points for Team Maria!
+
+Spray. Wipe. Rinse. Repeat.
+
+Spray. Wipe. Rinse. Repeat.
+
+When you're done, you look at your home again. It's nice now. The baking things are washed and drying. All that's left is the sandclock. The top is full. You must have turned it at some point without even realizing.
+
+You look at the disinfectant. Kills 99.9% of germs.
+
+What happens to the other 0.1%?
+
+You search it on your tablet. A video comes up from Harvard Medical School: a petri dish the size of a coffee table.
+
+You watch as bacteria start at both ends and spread. You can tell the gel has several sections. The bacteria stop spreading when they hit this faint line. This is where the gel has more concentrated antibiotic.
+
+Wow. One gets through. And it procreates like crazy, until its kids hit the next line. Then it happens again, and again, and again, until the whole dish is full.
+
+A comment says, "It's the mutants who survive and thrive. This is natural selection in action."
+
+Nobody picked those mutants. The rest just didn't make it to the next part of the gameboard.
+
+You go to the fridge and scatter the magnets across the door. You take a small square picture frame, close your eyes, and slide it between them, like the Square making his way through Flatland.
+
+Bump. Is that a magnet? You trace its angles with a finger. A hexagon. A nobleman, you think. You imagine saying sorry to this executive, then jackass under your breath. You proceed. Bump. A triangle. A tradesman. Someone you appreciate. You keep sliding, and this time nothing stops you. You've found a gap and can proceed straight.
+
+That's what happened in the dish. The bacteria didn't know where they were going. Most of the ones that hit the antibiotic died. The few that found a gap had kids, and the kids started from there.
+
+That bacteria don't know anything of course. Even if they had known, it wouldn't change the score. Points are still kids.
+
+You grab the pencil, open the rulebook, and look for a space to write that down. There's already a note:
+
+_Nobody sees the whole board. Players bump into it. Some know where to look. Some get lucky. Whoever finds enough energy to have kids gives the next players a new place to start. Virus kids need hosts. Saplings need sunlight. And human kids need all kinds of support._
+
+They sure do.
+
+You look up at the ceiling. Three kids are asleep up there, all from the same two recipe books. One has your mother's eyes. One has your anxiety. One laughs like nobody you've ever met. Same recipes, shuffled three ways.
+
+You add your own note:
+
+_Natural selection is like a movie editor picking takes, or a coach picking players. Except nobody's picking. Some are just better._
+
+So how does life avoid waste?  Your question's still there in the rulebook, right where you wrote it. It must have something to do with kids.
+
+You'll research this later. This has been fun, and you know more than enough to interest the little monsters. You'll discover the rest together. You'll wait for the cookies, wrap up the game, and go to bed. 1:45 isn't so bad.
+
+But first, a picture. The tree, the presents, this wacky game. You find your phone on the couch and move to the corner of the kitchen to get a wide shot.
+
+It's been on mute all night. There are several messages.
+
+"Check your email." That's Lauren. Robin sent the same thing. Your work sisters.
+
+Chills, everywhere at once.
+
+You already know what it says.
+
+The jackass noblemen did it now. On Christmas Eve. Clean books for the new year.
+
+Nobody picked those mutants. But somebody picked our names. Dead in the gel. Some are just worse.
+
+You can't look. Not now. You can't sleep. You fight off the tears. The sandclock has run out.
+
+You flip it over. You grab the rulebook, this wacky, wonderfully distracting thing, and turn to the next note:
+
+_Who are your boardmates?_
+
+## Chapter 7—Boardmates: Team plays
+
+Staring through the stove, heat pressing against you, you look at your new cookies rise.
+
+When you put these inside you were apprehensive about maybe losing your job next _year._ And it's not like the company is dying, there's plenty of other places to go you hoped.
+
+And now, as you open this door, you're out of work again. Experienced in campfires when the world has stoves. Instead of the energy of youth you have the need to feed three growing. 
+
+Then you ask, so why did that one dot of bacteria get through?
+
+You search again. You see the "Ask AI" and swear at it in your mother tongue.
+
+The article is a science one. 
+
+"The methods of selection are...genotype, phenotype, extended phenotype. Speciation, etc....
+
+
+
+- so what is life editing for
+- why are there many species?
+- i know that there is an coach, what does the team look like?
+
 
 Lifeforms try to make that match through the bodies they grow, like a tree growing its branches whichever way the light is. But one genotype can only become so many phenotypes. Eventually an animal gets too thirsty, or a tree can't find enough sunlight.
 
@@ -892,7 +987,7 @@ To match lifeform and environment over generations, something has to sort the pl
 
 That's natural selection. Think of it as a coach who keeps the best-scoring players. Really, no one is choosing. Players whose kids go on to have kids of their own simply fill the next roster. Everything else a player does is how it affords them: energy saved finding water or food is energy freed up for more kids, or better-fed ones.
 
-This strategy works very well against rising entropy. Not only because natural selection enabled life to evolve from single-cell organisms to populate the planet. But also because it's allowed life to recover from five mass extinctions to do it all over again. Notably, no extinct species has ever come back. Life persists in whatever form the gameboard happens to favor.
+Not only because natural selection enabled life to evolve from single-cell organisms to populate the planet. Notably, no extinct species has ever come back. Life persists in whatever form the gameboard happens to favor.
 
 Prioritizing offspring is how life turns a scarce energy budget into more specialized players. If life creates the many different variations in lifeforms, natural selection edits from among them to evolve new species as the board changes.
 
