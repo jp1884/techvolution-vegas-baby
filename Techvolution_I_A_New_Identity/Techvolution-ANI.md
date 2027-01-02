@@ -860,21 +860,23 @@ You put the pencil down, turn the sandclock, and reach for the scoreboard.
 
 You close the oven door. Looking at the new batch you tell yourself they'll be even better this time.
 
-Taking a long breath, you assess your home while drinking the last of Santa's milk. Twenty years of work and you made this place yourself. Not too bad, you think.
+Taking a long breath, you assess your home while drinking the last of Santa's milk. Twenty years of work and you have this place. Not too bad, you think.
 
-The natural tree is glowing. The smell of evergreen is wonderful, especially mixed with fresh cookie aroma. The banisters have the lights and ribbons. Add the carols, and it's a Hallmark set.
+The natural tree is glowing. The smell of evergreen is wonderful, especially because it's mixed with fresh cookie aroma. The banisters have the iconic lights and ribbons. Add the carols, and it's a Hallmark set that gives you some happiness.
 
-Well, there's the general terrible mess of course. You have a real family so it's hard to meet the movie magic exactly. There's the shoe pile at the door, sports bags in the "place" in the corner, the kitchen table still has too many unwrapped gifts on it. You grab another shirt and belt to wrap. By now, you can do this blindfolded, so while ripping tape and folding paper, you are actually looking at the gamepieces.
+Well, you have a family so it's hard to meet the movie magic exactly. There's the shoe pile at the door, sports bags in their "place" in the corner, the kitchen table still has too many unwrapped gifts on it. You grab another shirt and belt to wrap. By now, you can do this blindfolded, so while ripping tape and folding paper, you are actually looking at the gamepieces.
 
 You want to play with them.
 
-Just now you cough. It's small and almost goes unnoticed like a sneeze, but alarm bells ring because this cough comes with a scratchy pain in your throat.
+Just now you cough. It's small and would go almost unnoticed like a sneeze, but alarm bells ring because this cough comes with a scratchy pain in your throat.
 
 You know right away. Anxiety has kept you up too late for too many nights. And now you're getting sick. You think, fricking viruses. Little parasites, living off your energy.
 
-Wait. They need energy, too. They're tiny and simple, but also playing the game.
+Wait. They need energy, too. They're tiny and simple, but also playing the game like you.
 
-You reflect as you put the kettle on for tea and honey, find the zinc and vitamin C, and wash your hands. When you organize the game pieces, you see the scorecards and wonder: how does a virus score?
+You go through the list from the Dr. Andrea, your savior influencer. She's gotten you through years of fevers and rashes, sixty seconds at a time. She says, kettle on for tea and honey. Zinc tablets and vitamin C. Wash your hands often.
+
+After your list is done, you organize the game pieces, see the scorecards and wonder: who's winning, the virus or me?
 
 You pick up and read the scorecard.
 
@@ -892,132 +894,196 @@ So that's how life tells a good cookie from a bad one. It doesn't taste them. Li
 
 So you have three points? Then your mom has seven, counting grandkids. By morning, the virus in your throat could have millions.
 
-Not if you can help it. Your kids may be getting a bad Christmas, but they won't be sick. You clear the table fast and start disinfecting. Save the points for Team Maria!
+Not if you can help it. Your kids may be getting a bad Christmas, but they won't be sick for it. You clear the table fast and start disinfecting. Save the points for Team Maria!
 
 Spray. Wipe. Rinse. Repeat.
 
 Spray. Wipe. Rinse. Repeat.
 
-When you're done, you look at your home again. It's nice now. The baking things are washed and drying. All that's left is the sandclock. The top is full. You must have turned it at some point without even realizing.
+When you're done, you look at your home again. It's nice now. Well, there's still the sports bags and shoes and stuff, but the baking things are washed and drying, the table is mostly cleared of paper and gifts. What stands out most is the sandclock on the countertop. The top of the clock is full. You must have turned it at some point without even realizing.
 
 You look at the disinfectant. Kills 99.9% of germs.
 
-What happens to the other 0.1%?
+You ask, what happens to the other 0.1%?
 
-You search it on your tablet. A video comes up from Harvard Medical School: a petri dish the size of a coffee table.
+You search it on your tablet. A video comes up from Harvard Medical School: "The Evolution of Bacteria on a 'Mega-Plate' Petri Dish."
 
-You watch as bacteria start at both ends and spread. You can tell the gel has several sections. The bacteria stop spreading when they hit this faint line. This is where the gel has more concentrated antibiotic.
+The dish is the size of a coffee table, filled with gel and divided into sections. Bacteria start at both ends and spread until they hit a line. Past it, the gel has antibiotics. They stop.
 
-Wow. One gets through. And it procreates like crazy, until its kids hit the next line. Then it happens again, and again, and again, until the whole dish is full.
+Nothing happens. The bacteria can't move on.
+
+Then, wow. A few get through. They procreate like crazy until their kids hit the next line, where there's even more antibiotic. They stop. A few get through again.
+
+By the end, the whole dish is full. Some bacteria are living in 1,000 times the antibiotics that stopped the first ones.
 
 A comment says, "It's the mutants who survive and thrive. This is natural selection in action."
 
-Nobody picked those mutants. The rest just didn't make it to the next part of the gameboard.
+Nobody picked those mutants. The rest just didn't make it to the next part of the gameboard. You're still not sure about the 0.1%, but that was cool. You just watched evolution happen on a gameboard.
 
-You go to the fridge and scatter the magnets across the door. You take a small square picture frame, close your eyes, and slide it between them, like the Square making his way through Flatland.
+You go to the fridge and scatter the magnets across the door. You take a square picture frame, close your eyes, and slide it between them, like the Square making his way through Flatland.
 
-Bump. Is that a magnet? You trace its angles with a finger. A hexagon. A nobleman, you think. You imagine saying sorry to this executive, then jackass under your breath. You proceed. Bump. A triangle. A tradesman. Someone you appreciate. You keep sliding, and this time nothing stops you. You've found a gap and can proceed straight.
+Bump. Is that a magnet? You trace its angles with one of your square's edges. A hexagon. A nobleman, you think. You imagine saying sorry to this executive, then jackass under your breath. You proceed. Bump. Trace it again. A triangle. A tradesman. Someone you appreciate. You keep sliding, and this time nothing stops you. You've found a gap and can proceed straight.
 
-That's what happened in the dish. The bacteria didn't know where they were going. Most of the ones that hit the antibiotic died. The few that found a gap had kids, and the kids started from there.
+That's what happened in the dish. The bacteria didn't know where they were going. Most of the ones that hit the antibiotic died. The few that found a gap had kids, and the kids kept going.
 
-That bacteria don't know anything of course. Even if they had known, it wouldn't change the score. Points are still kids.
+The bacteria don't know anything of course. Even if they did, it wouldn't change the score. Points are still kids.
 
 You grab the pencil, open the rulebook, and look for a space to write that down. There's already a note:
 
-_Nobody sees the whole board. Players bump into it. Some know where to look. Some get lucky. Whoever finds enough energy to have kids gives the next players a new place to start. Virus kids need hosts. Saplings need sunlight. And human kids need all kinds of support._
+_Nobody sees the whole board. Players bump into it. Some know where to look. Some get lucky. Whoever finds enough energy has kids, and the kids take it from there. Virus kids need hosts. Saplings need sunlight. And human kids need all kinds of support._
 
 They sure do.
 
-You look up at the ceiling. Three kids are asleep up there, all from the same two recipe books. One has your mother's eyes. One has your anxiety. One laughs like nobody you've ever met. Same recipes, shuffled three ways.
+You look up at the ceiling. Three kids are asleep up there. One loves adventures. One has your anxiety. One laughs like nobody you've ever met. Same recipes, shuffled three ways. You always wanted your kids to have more than you had.
+
+Your eyes land on the movie shelf, your beloved collection of classics, award winners, family, and popcorn flicks. The favorites are in front, at eye level, their cases cracked from use. The rest have drifted to the back, collecting dust. You realize you used to love organizing them, but now, who has the time? The good ones just kept getting watched.
+
+You pull out _The Lord of the Rings_, the extended edition boxset. They shot over a thousand hours of film for this 12 hours. That sounds like 1% was used. The cast and crew, from Billy and Miranda to Jamie and Cynthia worked their hardest on it all. 99% still didn't make the movie.
+
+Same with the sports bags in the corner. Soccer's on top because it gets used the most. Hockey's at the bottom. Somebody didn't make the team.
 
 You add your own note:
 
-_Natural selection is like a movie editor picking takes, or a coach picking players. Except nobody's picking. Some are just better._
+_Natural selection is like a movie editor picking better takes, or a coach picking better players. Except nobody's picking. Some get more energy and have more kids...because some are just better._
 
-So how does life avoid waste?  Your question's still there in the rulebook, right where you wrote it. It must have something to do with kids.
+So how does life avoid waste? Your question's still there in the rulebook, right where you wrote it.
 
-You'll research this later. This has been fun, and you know more than enough to interest the little monsters. You'll discover the rest together. You'll wait for the cookies, wrap up the game, and go to bed. 1:45 isn't so bad.
+The thousand hours nobody will ever see. The bag at the bottom. The bacteria that never made it past the line.
 
-But first, a picture. The tree, the presents, this wacky game. You find your phone on the couch and move to the corner of the kitchen to get a wide shot.
+It cuts the kids.
 
-It's been on mute all night. There are several messages.
+You look up at the ceiling again. Not yours, it doesn't.
 
-"Check your email." That's Lauren. Robin sent the same thing. Your work sisters.
+Okay. Enough for one night. You know more than enough about this game to interest the little monsters, and the Dr. Andrea says you need sleep. You'll wait for the cookies, wrap up the game, and go to bed. 1:45 isn't so bad.
+
+But first, a picture. The tree, the presents, this wacky game. You look around and find your phone on the couch and move to the corner of the kitchen to get a wide shot.
+
+It's been on mute. There are several messages from Lauren and Robin. Your work sisters.
+
+"Can you login to work?" 
 
 Chills, everywhere at once.
 
 You already know what it says.
 
-The jackass noblemen did it now. On Christmas Eve. Clean books for the new year.
+The jackass noblemen did it now. On Christmas break. Clean books for the new year.
 
-Nobody picked those mutants. But somebody picked our names. Dead in the gel. Some are just worse.
+Nobody picked those mutants in the gel to win or lose. But somebody picked our names. Now you're dead in the gel. Some people are just worse.
 
-You can't look. Not now. You can't sleep. You fight off the tears. The sandclock has run out.
+You can't look. Not now. You put the phone above the fridge, out of sight.
 
-You flip it over. You grab the rulebook, this wacky, wonderfully distracting thing, and turn to the next note:
+Now what? You can't sleep. Your lip quivers. Your eyes moisten. The sandclock has run out.
+
+You flip it over. You grab the rulebook of this wacky, wonderfully distracting game, because your kids need to have more than you have.
+
+The next note is:
 
 _Who are your boardmates?_
 
 ## Chapter 7—Boardmates: Team plays
 
-Staring through the stove, heat pressing against you, you look at your new cookies rise.
+You stare through the oven window, heat pressing against you, and watch the new cookies rise.
 
-When you put these inside you were apprehensive about maybe losing your job next _year._ And it's not like the company is dying, there's plenty of other places to go you hoped.
+When you put these in, you were worried about maybe losing your job next _year_. It's not like the company is dying, and there are plenty of other departments. That always gave you hope.
 
-And now, as you open this door, you're out of work again. Experienced in campfires when the world has stoves. Instead of the energy of youth you have the need to feed three growing. 
+And now, as you open this door, you're not just out of work, but out of a career. Experienced in campfires when the world has stoves. No more energy of youth, but with three to keep growing in the gel, on the gameboard.
 
-Then you ask, so why did that one dot of bacteria get through?
+You realize you haven't said anything out loud in hours. It's just been a messy room, cheap gifts, and a stream of thoughts. What do you say to make it official?
 
-You search again. You see the "Ask AI" and swear at it in your mother tongue.
+"I don't want to be here again."
 
-The article is a science one. 
+You take the cookies out. Placing the sheet on the stovetop, you take in the smell, then taste a tiny corner. "Yep. Tastes good." You do what you always do, and place a cloth over the cookies so they'll stay warm without getting soggy. Good Mom stuff.
 
-"The methods of selection are...genotype, phenotype, extended phenotype. Speciation, etc....
+For someone who isn't one.
+
+You fight back tears again.
+
+You go to the sandclock. There's not much energy left in it. Frick it, you want a cookie. You snap a tree in half and eat the top. Now you turn the clock over. You will keep going.
+
+The rulebook is open and you re-read the last note _Who are your boardmates?_
+
+What is a boardmate? Is it someone who can help you? Lauren and Robin are in the same boat. All of you are looking now.
+
+What did the good bacteria have?
+
+You search again on your tablet. You see "Ask AI" and swear at it in your mother tongue.
+
+Articles pop up, most of them about natural selection. You scroll down until one looks accessible enough.
+
+"Plant Branches. Plant Trunks. And the Tree of Life."
+
+You click and start reading.
+
+"Turn a flowerpot, and within days the leaves will bend back toward the window. That's how a plant adapts. It can't change its recipe of genes (its genotype), but it can change some of how it grows (its phenotype).
+
+But it can only bend so far. In the shade of a taller plant, no amount of bending will reach the light. It makes fewer seeds, or none at all.
+
+Now say one seedling is born a little taller. It gets more sun, so it makes more seeds, and many of those grow tall, too. After enough generations, most of the forest is taller. That's how life adapts. And it's called natural selection.
+
+When one group changes so much that it stops breeding with the rest, that's a new species, and a new branch on the tree of life."
+
+The good bacteria were just born that way. Lucky kids. You've had to bend. Twenty years toward the window, from one job to the next. How much farther can you go?
+
+That's no help at all.
+
+But, boardmates. It sounds nice. You keep scrolling and see, "One Bear, Two Species". You already know brown and polar bears can interbreed but are still very different.
+
+They are different because their gameboards are different. You keep scrolling. Boardmates...boardmates.
+
+So why not mass-produce one winner?
+
+You know there's only so much energy, usually sunlight, in an ecosystem.
+
+You change your search and find something.
+
+"Every ecosystem has an energy budget. It helps set the 'carrying capacity': how many creatures a place can support. No single creature can use all of it. So life does two things at once. It makes more of what works, and it makes different kinds."
+
+You know this! You have every _Planet Earth_ series on your shelf, you used to watch it with the kids all the time. Reefs, rainforests, grasslands. All those animals fighting over the same sunlight and the same grass. The article is right. They never agreed to anything. But step back far enough, and it looks like teamwork.
+
+You flip through the rulebook and find a list:
+
+Positions:
+Producers, like plants, catch the sunlight.
+Plant-eaters, like deer, eat the producers.
+Predators, like lions, keep the plant-eaters from eating everything.
+Scavengers, like vultures, eat the dead.
+Decomposers, like mushrooms, turn what's left into food for new plants.
+Testers, like viruses, probe everyone's defenses.
+Generalists, like raccoons, do a bit of everything.
+
+You cough. Tester. The salty cookies are in the compost. Decomposers. And the darn raccoon got into the garbage last week again and is definitely a generalist.
+
+We're all made of the same atoms, used again and again. Like the sand in the clock. It's never new sand. Somebody just has to keep turning it over.
+
+So that's how life avoids waste. Somebody always wants the leftovers.
+
+But who hands these jobs out? No one. No one did in the petri dish, either. They're open jobs, and an open job is unclaimed energy. Sooner or later, something evolves to take it, like the next section of the gel.
+
+An open job. You read that again.
+
+So that's a boardmate. Not a friend, exactly. Just someone else on the board who helps...who helps...harvest the energy to turn the sandclock over to keep the Game of Life alive!
+
+"I'm going to put it on."
+
+You rush to your DVDs and kneel down to get _Planet Earth_ in its big box. It still has your old company's stickers on it. You can't help but run your fingers over them. You open your old trusty DVD player and put in a disc. On comes the majestic music of the DVD menu.
+
+It's been a while since you watched one of your old DVDs. So many memories. Ben. Annie-M. Moe. Michael. You wonder where they all are now.
+
+No ads. No buffering. No data centers. Consistent image quality. We made them way better but we should have made discs way cheaper somehow. This campfire still works just fine.
+
+You need to see the series again. You want to see the game in action.
+
+You press play.
+
+===
 
 
 
-- so what is life editing for
-- why are there many species?
-- i know that there is an coach, what does the team look like?
 
 
-Lifeforms try to make that match through the bodies they grow, like a tree growing its branches whichever way the light is. But one genotype can only become so many phenotypes. Eventually an animal gets too thirsty, or a tree can't find enough sunlight.
 
-To match lifeform and environment over generations, something has to sort the players whose genes fit from those whose genes don't.
 
-That's natural selection. Think of it as a coach who keeps the best-scoring players. Really, no one is choosing. Players whose kids go on to have kids of their own simply fill the next roster. Everything else a player does is how it affords them: energy saved finding water or food is energy freed up for more kids, or better-fed ones.
 
-Not only because natural selection enabled life to evolve from single-cell organisms to populate the planet. Notably, no extinct species has ever come back. Life persists in whatever form the gameboard happens to favor.
-
-Prioritizing offspring is how life turns a scarce energy budget into more specialized players. If life creates the many different variations in lifeforms, natural selection edits from among them to evolve new species as the board changes.
-
-For example, brown bears are nearly identical to polar bears. They can even interbreed. By giving points to offspring, evolution slowly turned brown bears with lighter coats, living near the frigid Arctic, into polar bears. After enough points (kids), speciation happens, meaning a new bear species is made, one with a white coat, bigger paws, strong swimming, and a taste for seals. And the differences aren't only physical—speciation also shows up in behavior, like making sure to breed in line with the brief Arctic spring or knowing which seal-breathing holes to wait beside.
-
-The great benefit of speciation is like an insurance policy. With two large bear species playing the game, if the gameboard gets hotter or colder, life already has a winner waiting.
-
-The equilibrium between lifeforms, environment, and natural selection is not a truce. Every creature takes all it can when it can. Weather, competitors, distance, and time keep any one player from taking too much. Over generations, players that do more with less tend to come out ahead.
-
-The coach doesn't just keep players. It needs creatures who can survive and prosper in the gameboard.
-
-No one intends it, but what happens as a result looks like cooperation inside an ecosystem: a community of plants and animals sharing in the work to harvest an area's resources. BBC's _Planet Earth_ shows them well—rainforests, grasslands, coral reefs are each a web of creatures that know each other's sights and smells, often compete for the same sunlight, travel for the same grass, and yet never agreed to anything.
-
-So here is what evolution is: new species arising as natural selection keeps the players best able to harvest their environment and reliably raise kids. But why are there so many different kinds? Why not mass-produce one winner?
-
-Life already had one. Remember, for more than a billion years, cyanobacteria filled the seas. This simple, robust, ubiquitous creature filled the world, but one creature couldn't use all the energy on the board.
-
-There's only so much energy, usually sunlight but sometimes volcanic heat too, available in an ecosystem. This energy budget is a major factor in an environment's "carrying capacity": the maximum population an environment's food, water, and habitat can sustain.
-
-A single creature can never harness all this available energy. Solar intensity, water temperatures, atmospheric chemistry, and the other gameboard factors change too often. And once energy is stored in living things, in leaves, in meat, even in the sore throat of a kid who stayed up too late, each becomes a meal for someone else.
-
-So, to overcome every obstacle and harness all available energy, the coach came to favor mass-production, and diversity, to collect creatures into what we call ecosystems. Each new category helped keep the others from using too much energy or found an untapped source of energy like dead wood.
-
-Every ecosystem has the same fundamental jobs. Producers, like plants and phytoplankton, use sunlight to build biomass. Plant-eaters, like caterpillars and deer, eat the producers, fertilize the soil, and sometimes spread their seeds. Predators, like lions and barracuda, keep the plant-eaters from overeating. Scavengers, like vultures and flies, eat the dead. Decomposers, like mushrooms and bacteria, break down what's left to feed new plants. Testers, like viruses and other germs, probe everyone's defenses and thereby carry new material from one player to another. (Testers is my simplified term for this complex area.) Lastly, there are generalists like squirrels and raccoons that cross over many roles depending on what's around.
-
-Nobody is assigned these roles. They're open jobs, and an open job is unclaimed energy. So something eventually evolves to fill it, not out of duty, but because an empty role is the easiest living on the board.
-
-Remember, life doesn't create matter. It keeps matter organized and useful. The same atoms get used again and again, in leaves, in deer, in soil. But energy is different. It enters as sunlight, passes through each player once, and leaves as heat. 
-
-This means there's a never-ending energy flow through lifeforms.
 
 Follow the sunlight that lands on a meadow. Grass captures only about one percent of it and locks that into leaves. A deer eats the grass and keeps about a tenth of that energy; the rest powers its walking, warms its body, and drifts off as heat. A wolf eats the deer and keeps a tenth again. Entropy takes its cut every step in the energy flow. A million units of sunlight become ten thousand in the grass, a thousand in the deer, a hundred in the wolf.
 
@@ -1066,6 +1132,12 @@ Now that you know how the rulebook, gameboard, sandclock, modeling clay, and sco
 Now you know how the rulebook, gameboard, sandclock, clay, and scoreboard work together. But one piece is still in the box: the booklet. You hold it and realize there's more inside and then realize it's pages are entirely blank.
 
 Why is it blank?
+
+
+- so what is life editing for
+- why are there many species?
+- i know that there is an coach, what does the team look like?
+
 
 ## Story—The Bell
 

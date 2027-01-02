@@ -6849,3 +6849,9 @@ Scientifically there is no direct link between entropy and Einstein's equation, 
 
 ===
 
+"Polar bears and brown bears are close cousins. One stayed on land, eating berries, fish, and whatever else it could find. The other moved onto the ice to hunt seals, and over time its paws grew bigger and its teeth sharper. They can still have cubs together, though they rarely do.
+
+Two kinds of bear are harder to wipe out than one. If the ice melts, the brown bear could carry on. If the cold returns, the polar bear has the edge. It's an insurance policy neither bear knows it has. Whole ecosystems work this way. The more kinds of players there are, the harder it is to wipe them all out."
+
+===
+
